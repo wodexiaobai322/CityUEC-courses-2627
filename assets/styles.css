@@ -1473,50 +1473,12 @@ main {
   margin-top: 14px;
 }
 
-.source-item {
-  display: block;
-  padding: 14px;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  background: white;
-  text-decoration: none;
-}
-
-.source-item:hover {
-  border-color: var(--green);
-}
-
-.source-item strong {
-  display: block;
-  font-size: 12px;
-}
-
-.source-item span,
-.source-item p {
-  color: var(--muted);
-  font-size: 10px;
-}
-
-.source-item span {
-  display: block;
-  margin-top: 4px;
-}
-
-.source-item p {
-  margin: 8px 0 0;
-  line-height: 1.6;
-}
-
 .source-section-intro {
   max-width: 760px;
   margin: -6px 0 16px;
   color: var(--muted);
   font-size: 11px;
   line-height: 1.7;
-}
-
-.official-source {
-  background: #fbfcfb;
 }
 
 .source-review {

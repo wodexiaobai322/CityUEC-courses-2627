@@ -88,11 +88,6 @@
           <section class="detail-section source-section">
             <h2>原始来源与评价原文</h2>
             <p class="source-section-intro">以下内容按课程从原始帖子中摘录，保留原作者信息与措辞，仅整理换行和标点；无关课程、话题标签和无关评论未收录。</p>
-            <a class="source-item official-source" href="${MSEC.escapeHtml(data.source_url)}" target="_blank" rel="noreferrer">
-              <strong>CityU Class Schedule</strong>
-              <span>官方课表 · 新窗口打开</span>
-              <p>课程班次、时间、教师、名额与注册限制的原始查询入口。</p>
-            </a>
             ${sources.length ? `<div class="source-list">${sources.map((source) => `
               <article class="source-review">
                 <div class="source-review-header">
@@ -103,7 +98,7 @@
                   <a class="source-review-link" href="${MSEC.escapeHtml(source.url)}" target="_blank" rel="noreferrer">查看原文</a>
                 </div>
                 <p>${MSEC.escapeHtml(source.review)}</p>
-              </article>`).join("")}</div>` : '<div class="notice source-empty">除官方课表外，本地资料暂未找到可核对的学生评价来源。</div>'}
+              </article>`).join("")}</div>` : '<div class="notice source-empty">本地资料暂未找到可核对的学生评价来源。</div>'}
             <div class="notice source-notice"><strong>阅读提示：</strong>学生经验对应往届课程，考核方式、教师与难度可能变化。当前班次事实来自 2026-07-28 的课表快照。</div>
           </section>
         </div>

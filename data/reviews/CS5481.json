@@ -2,7 +2,7 @@
   "course_code": "CS5481",
   "level": "strong",
   "verdict": "优先考虑",
-  "summary": "多份经验认为作业与项目难度可控，期末以 B+ 树、SQL、正则及概念应用为重点；考试通常闭卷。",
+  "summary": "多份经验认为作业与小组项目难度可控，历史安排为两至三次作业；期末通常闭卷，以 B+ 树、SQL、正则及概念应用为重点。",
   "tags": [
     "难度适中",
     "期末闭卷",
@@ -12,7 +12,8 @@
   "source_ids": [
     "cs_review",
     "ec_sharp",
-    "fall_review"
+    "fall_review",
+    "cs_ec_sema_review_2"
   ],
   "last_updated": "2026-07-28"
 }
