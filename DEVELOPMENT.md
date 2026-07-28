@@ -20,11 +20,7 @@
 │   ├── sections/<课程代码>.json  # 每门课的可选主课与 tutorial
 │   ├── reviews/<课程代码>.json   # 每门课的推荐等级、摘要和标签
 │   ├── sources.json              # 评价所引用的原始链接
-│   ├── source-reviews/<来源ID>.json # 每个来源按课程拆分的评价原文
-│   └── raw/                      # 原始课表和拆分前资料，只用于追溯或整体重生成
-├── scripts/
-│   ├── validate.ps1              # 数据关系、格式及关键页面功能校验
-│   └── split-data.ps1            # 从 data/raw/ 整体重生成结构化数据
+│   └── source-reviews/<来源ID>.json # 每个来源按课程拆分的评价原文
 └── .github/workflows/pages.yml   # GitHub Pages 部署工作流
 ```
 
@@ -32,7 +28,7 @@
 
 用户选择的课程和班次保存在浏览器 `localStorage` 中，键名为 `msec-planner-selections-v1`。修改课程代码或 CRN 后，旧的本地选择可能无法匹配；测试时可在页面点击“清空课表”，或在浏览器开发者工具中删除该键。
 
-## 2. 本地运行与校验
+## 2. 本地运行与检查
 
 由于页面使用 `fetch` 读取 JSON，不能直接双击 HTML 文件。请在项目根目录启动静态服务器：
 
@@ -42,16 +38,13 @@ python -m http.server 4173
 
 然后访问 <http://localhost:4173>。修改 HTML、CSS、JavaScript 或 JSON 后刷新页面即可，无需构建。
 
-提交修改前运行：
+提交修改前运行格式检查：
 
 ```powershell
-pwsh -NoLogo -NoProfile -File .\scripts\validate.ps1
 git diff --check
 ```
 
-校验脚本会检查课程与文件的对应关系、评价来源、CRN 唯一性、星期和时间格式，以及页面所需的关键交互标记。
-
-> 当前 `scripts/validate.ps1` 固定要求 20 门课程和 50 个班次。增加或删除课程、班次时，需同步修改脚本中的这两个数量，否则校验会按预期失败。
+数据关系和页面行为按本文末尾的检查清单人工核对。
 
 ## 3. 推荐的数据维护方式
 
@@ -166,7 +159,7 @@ git diff --check
 
 一门课程有多个可选时间时，把每个主课班次分别写成一个对象。首页会展示所有主课日期，并允许用户选择其中一个。Tutorial 同样逐个添加；现有代码会优先按班次数字后缀匹配主课与 tutorial，例如 `C01` 默认配对 `T01`。
 
-当前数据模型的每条班次记录只支持一个 `day` 和一个 `time`，并要求 CRN 全站唯一。如果同一个 CRN 固定跨多个星期或时段上课，不能仅靠增加重复 CRN 的对象来表示，需要先扩展班次结构、课表渲染、冲突检测和校验脚本。
+当前数据模型的每条班次记录只支持一个 `day` 和一个 `time`，并要求 CRN 全站唯一。如果同一个 CRN 固定跨多个星期或时段上课，不能仅靠增加重复 CRN 的对象来表示，需要先扩展班次结构、课表渲染和冲突检测。
 
 ### 4.3 添加初始评价
 
@@ -184,7 +177,7 @@ git diff --check
 }
 ```
 
-最后更新 `scripts/validate.ps1` 中课程总数和班次总数，运行校验，并在首页、课程库和 `course.html?code=XX5000` 三处检查显示。
+最后在首页、课程库和 `course.html?code=XX5000` 三处检查显示。
 
 ## 5. 增加或修改评价
 
@@ -263,7 +256,7 @@ git diff --check
 }
 ```
 
-一个来源涉及多门课程时，在 `course_reviews` 中继续增加课程代码字段。最后将 `new_course_review` 加到相应评价文件的 `source_ids` 数组。详情页会把链接与当前课程的原文摘录组合显示；校验脚本会拒绝不存在的来源 ID、缺少摘录文件或缺少当前课程摘录的引用。
+一个来源涉及多门课程时，在 `course_reviews` 中继续增加课程代码字段。最后将 `new_course_review` 加到相应评价文件的 `source_ids` 数组。详情页会把链接与当前课程的原文摘录组合显示；维护时必须人工确认来源 ID 存在、摘录文件同名，并包含当前课程的非空摘录。
 
 原文摘录应遵循以下规则：
 
@@ -283,37 +276,19 @@ git diff --check
 - `summary.web` 和 `summary.medium`：如果课程级汇总状态发生变化。
 - 根级 `schedule_as_of`：本次官方课表快照时间。
 
-增加或删除班次后还需同步调整 `scripts/validate.ps1` 中固定的班次总数。更改已有 CRN 会影响用户浏览器中保存的选课记录，发布说明中应提示用户重新选择该课程。
+更改已有 CRN 会影响用户浏览器中保存的选课记录，发布说明中应提示用户重新选择该课程。
 
-## 8. 从原始资料整体重生成
-
-`data/raw/` 保留了本项目建立时使用的原始资料：
-
-- `msec4_semester_a_2026_27_courses.json`：包含完整课程与 `eligible_sections` 的课表快照。
-- `recommendations.js`：拆分前的评价和来源数据。
-- `choice.txt`：最初收集的选课经验，仅用于追溯。
-
-需要整体更新学期课表时，先维护前两个文件，再运行：
-
-```powershell
-pwsh -NoLogo -NoProfile -File .\scripts\split-data.ps1
-```
-
-> **覆盖警告：** `split-data.ps1` 会重写 `data/courses/index.json`、全部对应的 `data/sections/*.json`、`data/reviews/*.json` 和 `data/sources.json`。如果结构化文件中有尚未同步回 `data/raw/` 的手工修改，运行后会丢失。`data/source-reviews/` 不会被该脚本覆盖，但重生成后仍需检查新的 `source_ids` 是否都有对应摘录。执行前先检查 `git status` 和 `git diff`，执行后再次检查差异并运行校验。
-
-脚本只会为原始课表中出现的课程写文件，不会自动清理已经不存在的旧课程文件；旧文件虽然不会被页面索引加载，但应人工确认是否需要保留。脚本还会把所有评价的 `last_updated` 写为脚本内固定日期，更新数据时应同步修改该日期逻辑。
-
-## 9. 页面开发约定
+## 8. 页面开发约定
 
 - 三个页面都先加载 `assets/shared.js`，再加载各自的页面脚本。
 - 课程详情页按“学生经验摘要 → 课程事实 → 可选班次 → 原始来源与评价原文”排列；来源板块保持在班次下方。
 - 页面输出外部数据时使用 `MSEC.escapeHtml`，避免课程资料被当作 HTML 执行。
 - 课程详情链接使用 `course.html?code=<课程代码>`。
-- 星期显示统一使用 `MSEC.DAY_NAMES`，新增星期编码时需同时更新校验脚本和课表布局。
+- 星期显示统一使用 `MSEC.DAY_NAMES`，新增星期编码时需同时更新课表布局。
 - 选课保存结构以课程代码为键，记录 `primaryCrn` 和 `tutorialCrn`；修改该结构时应更换 localStorage 键版本或提供迁移逻辑。
 - 保持项目无构建依赖；新增静态资源时使用相对路径，确保 GitHub Pages 子路径部署可用。
 
-## 10. 提交前检查清单
+## 9. 提交前检查清单
 
 - 新课程已同时加入索引、班次文件和评价文件。
 - `section_count` 等于班次文件中的对象数。
@@ -325,6 +300,6 @@ pwsh -NoLogo -NoProfile -File .\scripts\split-data.ps1
 - 首页可筛选并添加课程，多班次可以切换，课表时间位置正确。
 - 课程库和详情页能显示评价、班次与来源。
 - 桌面和窄屏下没有遮挡或溢出。
-- `scripts/validate.ps1` 和 `git diff --check` 均通过。
+- `git diff --check` 通过。
 
 GitHub Pages 工作流会在推送到 `main` 后部署静态文件。首次使用时，需要在仓库 **Settings → Pages → Source** 中选择 **GitHub Actions**。

@@ -15,7 +15,9 @@
       const matchesSearch = haystack.includes(searchTerm.toLowerCase());
       const matchesFilter = activeFilter === "all"
         || (activeFilter === "core" && course.requirement_type === "core")
-        || (activeFilter !== "core" && rec.level === activeFilter);
+        || (activeFilter === "strong" && rec.level === "strong")
+        || (activeFilter === "no-attendance" && rec.tags.includes("无考勤"))
+        || (activeFilter === "no-final" && rec.tags.includes("无期末考"));
       return matchesSearch && matchesFilter;
     });
   }
@@ -40,10 +42,10 @@
               <span class="course-code">${MSEC.escapeHtml(course.code)}</span>
               <h2><a href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.programme_title)}</a></h2>
             </div>
-            ${MSEC.recommendationBadge(rec)}
+            ${course.requirement_type === "core" ? '<span class="verdict-badge core">必修课</span>' : MSEC.recommendationBadge(rec)}
           </div>
           <p class="course-card-summary">${MSEC.escapeHtml(rec.summary)}</p>
-          <div class="tag-list">${rec.tags.map((tag) => `<span class="tag">${MSEC.escapeHtml(tag)}</span>`).join("")}</div>
+          <div class="tag-list">${rec.tags.map((tag) => `<span class="tag">${MSEC.escapeHtml(tag === "核心课" ? "必修课" : tag)}</span>`).join("")}</div>
           <div class="course-card-footer">
             <span>${course.credits} 学分 · ${primaries.length} 个主课班次<br>${MSEC.escapeHtml(schedule || "时间待定")}</span>
             <button class="button ${isAdded ? "button-quiet" : "button-primary"}" type="button" data-add="${MSEC.escapeHtml(course.code)}">${isAdded ? "已在课表" : "加入课表"}</button>

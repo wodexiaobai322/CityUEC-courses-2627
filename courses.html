@@ -33,13 +33,12 @@
           <span class="sr-only">搜索课程</span>
           <input id="catalog-search" type="search" placeholder="搜索课号、课程名或教师" autocomplete="off">
         </label>
-        <div class="filter-row">
+        <div class="filter-row" aria-label="课程标签筛选">
           <button class="filter-pill active" type="button" data-filter="all">全部</button>
-          <button class="filter-pill" type="button" data-filter="core">核心课</button>
+          <button class="filter-pill" type="button" data-filter="core">必修课</button>
           <button class="filter-pill" type="button" data-filter="strong">优先考虑</button>
-          <button class="filter-pill" type="button" data-filter="research">学术向</button>
-          <button class="filter-pill" type="button" data-filter="caution">谨慎选择</button>
-          <button class="filter-pill" type="button" data-filter="unknown">暂无评价</button>
+          <button class="filter-pill" type="button" data-filter="no-attendance">无考勤</button>
+          <button class="filter-pill" type="button" data-filter="no-final">无期末考</button>
         </div>
         <p id="catalog-result-count" class="result-count"></p>
       </section>
@@ -49,6 +48,6 @@
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script src="assets/shared.js?v=20260728"></script>
-    <script src="assets/catalog.js?v=20260728"></script>
+    <script src="assets/catalog.js?v=2026072802"></script>
   </body>
 </html>
