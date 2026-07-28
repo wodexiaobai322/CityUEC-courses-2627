@@ -17,6 +17,7 @@
   let selections = MSEC.getStoredSelections();
   let searchTerm = "";
   let activeFilter = "all";
+  let activeDay = "all";
 
   const listElement = document.getElementById("course-list");
   const selectedListElement = document.getElementById("selected-list");
@@ -33,7 +34,11 @@
       const matchesFilter = activeFilter === "all"
         || course.requirement_type === activeFilter
         || (activeFilter === "recommended" && ["strong", "good"].includes(rec.level));
-      return matchesSearch && matchesFilter;
+      const primaryDays = course.eligible_sections
+        .filter((section) => Number(section.credits) > 0)
+        .map((section) => section.day);
+      const matchesDay = activeDay === "all" || primaryDays.includes(activeDay);
+      return matchesSearch && matchesFilter && matchesDay;
     });
   }
 
@@ -271,6 +276,14 @@
       button.addEventListener("click", () => {
         activeFilter = button.dataset.filter;
         document.querySelectorAll(".filter-pill").forEach((item) => item.classList.toggle("active", item === button));
+        renderCourseList();
+      });
+    });
+
+    document.querySelectorAll(".day-filter-pill").forEach((button) => {
+      button.addEventListener("click", () => {
+        activeDay = button.dataset.dayFilter;
+        document.querySelectorAll(".day-filter-pill").forEach((item) => item.classList.toggle("active", item === button));
         renderCourseList();
       });
     });

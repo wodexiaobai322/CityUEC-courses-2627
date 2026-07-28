@@ -315,6 +315,50 @@ main {
   color: var(--green-deep);
 }
 
+.day-filter {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  margin: -3px 0 14px;
+}
+
+.day-filter > span {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.day-filter-row {
+  display: grid;
+  grid-template-columns: 1.35fr repeat(5, 1fr);
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface-soft);
+}
+
+.day-filter-pill {
+  min-width: 0;
+  min-height: 28px;
+  padding: 3px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.day-filter-pill:hover,
+.day-filter-pill.active {
+  background: white;
+  color: var(--green-deep);
+  box-shadow: 0 1px 4px rgba(28, 52, 42, 0.1);
+}
+
 .course-list,
 .selected-list {
   max-height: 655px;

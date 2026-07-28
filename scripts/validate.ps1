@@ -73,10 +73,14 @@ Assert-Check (Test-Path (Join-Path $projectRoot '.github/workflows/pages.yml')) 
 Assert-Check (Test-Path (Join-Path $projectRoot 'data/raw/choice.txt')) '缺少原始 choice.txt 副本'
 
 $plannerScript = Get-Content -Raw (Join-Path $projectRoot 'assets/planner.js')
+$plannerHtml = Get-Content -Raw (Join-Path $projectRoot 'index.html')
 Assert-Check ($plannerScript -match 'class="course-preview"') '左侧课程缺少悬停预览内容'
 Assert-Check ($plannerScript -match 'class="event-overlay-actions"') '右侧课表缺少悬停操作层'
 Assert-Check ($plannerScript -match 'data-event-remove=') '右侧课表缺少单课删除入口'
 Assert-Check ($plannerScript -notmatch 'data-remove=') '左侧已选面板不应包含删除入口'
+Assert-Check ($plannerHtml -match 'data-day-filter="M"' -and $plannerHtml -match 'data-day-filter="F"') '左侧缺少完整的星期筛选控件'
+Assert-Check ($plannerScript -match 'primaryDays\.includes\(activeDay\)') '星期筛选未覆盖课程的全部主课班次'
+Assert-Check ($plannerScript -match 'primaries\.map\(\(item\) =>') '课程行未保留全部可选日期显示'
 
 if ($failures.Count -gt 0) {
     $failures | ForEach-Object { Write-Error $_ }
