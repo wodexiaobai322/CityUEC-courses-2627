@@ -225,10 +225,17 @@
 
   function updateSummary() {
     const selectedCourses = courses.filter((course) => selections[course.code]);
-    const credits = selectedCourses.reduce((sum, course) => sum + Number(course.credits || 0), 0);
+    const coreCourses = selectedCourses.filter((course) => course.requirement_type === "core");
+    const electiveCourses = selectedCourses.filter((course) => course.requirement_type === "elective");
+    const sumCredits = (items) => items.reduce((sum, course) => sum + Number(course.credits || 0), 0);
+
+    document.getElementById("core-count").textContent = coreCourses.length;
+    document.getElementById("core-credit-count").textContent = sumCredits(coreCourses);
+    document.getElementById("elective-count").textContent = electiveCourses.length;
+    document.getElementById("elective-credit-count").textContent = sumCredits(electiveCourses);
     document.getElementById("selected-count").textContent = selectedCourses.length;
     document.getElementById("selected-tab-count").textContent = selectedCourses.length;
-    document.getElementById("credit-count").textContent = credits;
+    document.getElementById("credit-count").textContent = sumCredits(selectedCourses);
   }
 
   function renderAll() {

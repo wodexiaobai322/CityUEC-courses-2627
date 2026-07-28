@@ -231,7 +231,11 @@ main {
 }
 
 .course-sidebar {
+  display: flex;
+  min-height: 0;
   min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
   border-right: 1px solid var(--line);
   background: #fbfcfb;
 }
@@ -267,7 +271,15 @@ main {
 }
 
 .sidebar-panel {
+  min-height: 0;
   padding: 0 16px 16px;
+}
+
+.sidebar-panel:not([hidden]) {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  overflow: hidden;
 }
 
 .search-box {
@@ -361,14 +373,12 @@ main {
 
 .course-list,
 .selected-list {
-  max-height: 655px;
+  height: 0;
+  min-height: 0;
+  flex: 1 1 0;
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--line-strong) transparent;
-}
-
-.course-list {
-  min-height: 360px;
 }
 
 .course-row {
@@ -694,6 +704,28 @@ main {
   margin: 4px 0 0;
   font-size: 18px;
   letter-spacing: 0;
+}
+
+.timetable-toolbar .selection-summary {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 3px 7px;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.selection-summary-part {
+  white-space: nowrap;
+}
+
+.selection-summary-part strong {
+  font-size: 15px;
+}
+
+.selection-summary-plus {
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .toolbar-actions {
@@ -1649,13 +1681,22 @@ main {
   }
 
   .course-sidebar {
+    overflow: visible;
     border-right: 0;
     border-bottom: 1px solid var(--line);
   }
 
+  .sidebar-panel:not([hidden]) {
+    flex: none;
+    overflow: visible;
+  }
+
   .course-list,
   .selected-list {
+    height: auto;
+    min-height: 380px;
     max-height: 380px;
+    flex: none;
   }
 
   .timetable-toolbar {

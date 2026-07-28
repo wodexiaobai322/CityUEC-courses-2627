@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="CityU MSEC Semester A 2026/27 静态排课与选课参考工具">
     <title>MSEC 选课板 · Semester A 2026/27</title>
-    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/styles.css?v=20260728">
   </head>
   <body data-page="planner">
     <header class="site-header">
@@ -75,7 +75,13 @@
           <div class="timetable-toolbar">
             <div>
               <p class="eyebrow">我的课表</p>
-              <h2><span id="selected-count">0</span> 门 · <span id="credit-count">0</span> 学分</h2>
+              <h2 class="selection-summary">
+                <span class="selection-summary-part">必修 <strong id="core-count">0</strong>门 <strong id="core-credit-count">0</strong>分</span>
+                <span class="selection-summary-plus" aria-hidden="true">+</span>
+                <span class="selection-summary-part">选修 <strong id="elective-count">0</strong>门 <strong id="elective-credit-count">0</strong>分</span>
+                <span class="selection-summary-plus" aria-hidden="true">+</span>
+                <span class="selection-summary-part">总 <strong id="selected-count">0</strong>门 <strong id="credit-count">0</strong>分</span>
+              </h2>
             </div>
             <div class="toolbar-actions">
               <span id="conflict-status" class="conflict-status is-clear">暂无冲突</span>
@@ -107,7 +113,7 @@
     </main>
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
-    <script src="assets/shared.js"></script>
-    <script src="assets/planner.js"></script>
+    <script src="assets/shared.js?v=20260728"></script>
+    <script src="assets/planner.js?v=20260728"></script>
   </body>
 </html>

@@ -47,6 +47,7 @@ foreach ($course in $courses) {
     $reviewPath = Join-Path $projectRoot "data/reviews/$($course.code).json"
     Assert-Check (Test-Path $sectionPath) "$($course.code) 缺少独立班次文件"
     Assert-Check (Test-Path $reviewPath) "$($course.code) 缺少独立评价文件"
+    Assert-Check (@('core', 'elective') -contains $course.requirement_type) "$($course.code) 的课程类型必须是 core 或 elective"
     $sectionJson = Get-Content -Raw $sectionPath
     Assert-Check ($sectionJson.TrimStart().StartsWith('[')) "$($course.code) 班次文件根节点必须是数组"
     $sections = @($sectionJson | ConvertFrom-Json -Depth 20)
@@ -84,7 +85,8 @@ foreach ($htmlFile in $htmlFiles) {
 
     $localRefs = [regex]::Matches($html, '(?:src|href)="((?:assets|data)/[^"]+)"')
     foreach ($match in $localRefs) {
-        $target = Join-Path $projectRoot $match.Groups[1].Value
+        $localPath = $match.Groups[1].Value.Split('?')[0]
+        $target = Join-Path $projectRoot $localPath
         Assert-Check (Test-Path $target) "$htmlFile 引用了不存在的文件：$($match.Groups[1].Value)"
     }
 }
@@ -95,6 +97,7 @@ Assert-Check (Test-Path (Join-Path $projectRoot 'data/raw/choice.txt')) '缺少�
 $plannerScript = Get-Content -Raw (Join-Path $projectRoot 'assets/planner.js')
 $plannerHtml = Get-Content -Raw (Join-Path $projectRoot 'index.html')
 $courseScript = Get-Content -Raw (Join-Path $projectRoot 'assets/course.js')
+$styles = Get-Content -Raw (Join-Path $projectRoot 'assets/styles.css')
 Assert-Check ($plannerScript -match 'class="course-preview"') '左侧课程缺少悬停预览内容'
 Assert-Check ($plannerScript -match 'class="event-overlay-actions"') '右侧课表缺少悬停操作层'
 Assert-Check ($plannerScript -match 'data-event-remove=') '右侧课表缺少单课删除入口'
@@ -102,6 +105,11 @@ Assert-Check ($plannerScript -notmatch 'data-remove=') '左侧已选面板不应
 Assert-Check ($plannerHtml -match 'data-day-filter="M"' -and $plannerHtml -match 'data-day-filter="F"') '左侧缺少完整的星期筛选控件'
 Assert-Check ($plannerScript -match 'primaryDays\.includes\(activeDay\)') '星期筛选未覆盖课程的全部主课班次'
 Assert-Check ($plannerScript -match 'primaries\.map\(\(item\) =>') '课程行未保留全部可选日期显示'
+Assert-Check ($plannerHtml -match 'id="core-count"' -and $plannerHtml -match 'id="elective-count"' -and $plannerHtml -match 'id="selected-count"') '课表顶部缺少必修、选修或总课程统计'
+Assert-Check ($plannerScript -match 'course\.requirement_type === "core"' -and $plannerScript -match 'course\.requirement_type === "elective"') '课表统计未按必修和选修分别计算'
+Assert-Check ($plannerHtml -match 'assets/planner\.js\?v=[0-9]+' -and $plannerHtml -match 'assets/styles\.css\?v=[0-9]+') '课表静态资源缺少缓存版本号'
+Assert-Check ($styles -match '(?s)\.course-sidebar\s*\{[^}]*display:\s*flex[^}]*overflow:\s*hidden' -and $styles -match '(?s)\.sidebar-panel:not\(\[hidden\]\)\s*\{[^}]*flex:\s*1 1 0[^}]*overflow:\s*hidden') '左侧课程面板未限制在课表高度内'
+Assert-Check ($styles -match '(?s)\.course-list,\s*\.selected-list\s*\{[^}]*height:\s*0[^}]*flex:\s*1 1 0') '浏览课程和已选列表未在固定侧栏内滚动'
 Assert-Check ($courseScript -match 'data/source-reviews/' -or (Get-Content -Raw (Join-Path $projectRoot 'assets/shared.js')) -match 'data/source-reviews/') '课程详情未加载来源原文摘录'
 Assert-Check ($courseScript.IndexOf('<h2>可选班次</h2>') -lt $courseScript.IndexOf('<h2>原始来源与评价原文</h2>')) '原始来源板块必须位于可选班次下方'
 Assert-Check ($courseScript -match 'source\.review') '学生来源未展示课程对应的原文摘录'
