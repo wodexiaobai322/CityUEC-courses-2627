@@ -899,7 +899,7 @@ main {
 .event-overlay {
   position: absolute;
   z-index: 30;
-  top: calc(100% + 8px);
+  top: calc(100% - 1px);
   left: -4px;
   display: none;
   width: max-content;
@@ -923,7 +923,7 @@ main {
 
 .course-event.tooltip-up .event-overlay {
   top: auto;
-  bottom: calc(100% + 8px);
+  bottom: calc(100% - 1px);
 }
 
 .course-event.tooltip-left .event-overlay {
