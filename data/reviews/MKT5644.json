@@ -1,9 +1,16 @@
 {
   "course_code": "MKT5644",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "本地资料未提供足够的学生经验，暂不对课程体验作判断。",
-  "tags": [],
-  "source_ids": [],
+  "level": "caution",
+  "verdict": "谨慎评估组队与任务量",
+  "summary": "一份历史经验称课程包含小组作业与展示，以及每节课后的选择题；组队对体验影响较大，作业量不算少，给分评价一般。",
+  "tags": [
+    "小组作业",
+    "小组展示",
+    "课后选择题",
+    "给分一般"
+  ],
+  "source_ids": [
+    "mkt_sema_review"
+  ],
   "last_updated": "2026-07-28"
 }

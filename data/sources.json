@@ -82,5 +82,59 @@
     "url": "https://www.xiaohongshu.com/explore/677bef1a000000001800eca7",
     "platform": "小红书",
     "note": "来自本地 CityU-CS-Guide 数据，提及课程难度与考试形式。"
+  },
+  "is6400_review": {
+    "title": "香港城市大学 IS6400 测评",
+    "url": "http://xhslink.cn/o/3vAwcgkIwnp",
+    "platform": "小红书",
+    "note": "详细记录 IS6400 的课堂、tutorial、项目与期末考试体验。"
+  },
+  "ec_sema_course_review": {
+    "title": "港城 EC SemA 课程简评",
+    "url": "http://xhslink.cn/o/2QfQMpxDKX",
+    "platform": "小红书",
+    "note": "涉及 AC5803、CS5285、EC5001、IS5414 与 IS5740 的考核形式和主观推荐。"
+  },
+  "dtti_is5740_review": {
+    "title": "DTTI 选课分享（选修课）",
+    "url": "http://xhslink.cn/o/8g0oOy4XhF5",
+    "platform": "小红书",
+    "note": "介绍 IS5740 的数据分析内容、SAS Miner 实操和考核安排。"
+  },
+  "bis_sema_review": {
+    "title": "CityU BIS 就读体验与 SemA 课程分享",
+    "url": "http://xhslink.cn/o/7GioTFXeL22",
+    "platform": "小红书",
+    "note": "评价 AC5511 与 IS6523 的课程内容、教师、作业和考试安排。"
+  },
+  "pacg_2425_review": {
+    "title": "港城大 PACG 课程反馈",
+    "url": "http://xhslink.cn/o/6IYna3bgVDt",
+    "platform": "小红书",
+    "note": "简评 LW5962 的课堂体验与开卷考试难度。"
+  },
+  "pacg_25fall_review": {
+    "title": "CityU PACG(PA) 25 Fall A 学期课程经验分享",
+    "url": "http://xhslink.cn/o/1ULRW5193lA",
+    "platform": "小红书",
+    "note": "详细记录 LW5962 的授课内容、小组作业、复习资料和有限开卷期末。"
+  },
+  "mkt_sema_review": {
+    "title": "CityU MKT SemA 选课",
+    "url": "http://xhslink.cn/o/4bTA6qKmcYW",
+    "platform": "小红书",
+    "note": "简评 MKT5644 的小组任务、课后选择题、组队与给分。"
+  },
+  "ee_mit_24fall_review": {
+    "title": "CityU EE / MIT 24 Fall SemA 课程评价",
+    "url": "http://xhslink.cn/o/6N0E2OyKqeQ",
+    "platform": "小红书",
+    "note": "从 MIT 选课视角评价 IS5414 的 UML 内容、课堂提问、期末与给分。"
+  },
+  "pacg_pa_sema_feedback_2": {
+    "title": "港城 PACG（PA）SemA 课程反馈（二）",
+    "url": "http://xhslink.cn/o/14Ht36ejgm",
+    "platform": "小红书",
+    "note": "详细记录 AC5511 的教师、课程难度、评分构成、作业和考试体验。"
   }
 }

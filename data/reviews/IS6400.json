@@ -1,15 +1,17 @@
 {
   "course_code": "IS6400",
-  "level": "caution",
-  "verdict": "谨慎评估基础",
-  "summary": "本地经验将其描述为简化版机器学习，但仍是 IS 课程中相对较难的一门；已有 ML 基础时内容重合可能降低压力。",
+  "level": "good",
+  "verdict": "机器学习入门友好",
+  "summary": "详细体验认为课程以商业数据处理流程串联机器学习，数学与代码门槛不高，tutorial、每周练习和项目对零基础较友好；旧评价同时指出它在 IS 课程中相对较难，与 CS5489 内容重合较多。",
   "tags": [
-    "相对较难",
-    "机器学习",
-    "数据分析"
+    "机器学习入门",
+    "手把手 tutorial",
+    "小组项目",
+    "期末 cheat paper"
   ],
   "source_ids": [
-    "overview"
+    "overview",
+    "is6400_review"
   ],
   "last_updated": "2026-07-28"
 }

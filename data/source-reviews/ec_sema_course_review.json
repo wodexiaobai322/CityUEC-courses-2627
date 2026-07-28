@@ -1,0 +1,10 @@
+{
+  "source_id": "ec_sema_course_review",
+  "course_reviews": {
+    "AC5803": "好课，只要三次assignment+一个小组report+一次小组presentation，没有期末考试，平时上课考勤不要求，老师念PPT，assignment就是拿往年的题目改下数字。",
+    "CS5285": "好课，两次assignment占20%+一次开卷midterm占20%+一次可带双面cheatsheet的期末考试占60%，老师期末会捞人。",
+    "EC5001": "好课，一周一次简单小作业一次presentation一个小组report占50%+期末闭卷占50%，学的知识比较杂。",
+    "IS5414": "半好课，老师喜欢抽人回答问题，需要认真上课，每周一次小组作业+一次presentation占40%，期末闭卷占60%。",
+    "IS5740": "好中好课，一周一次简单quiz+简单assignment，assignment课堂上老师一步一步带着做，一次presentation和report，平时占60%，期末完全开卷40%。"
+  }
+}

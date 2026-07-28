@@ -2,18 +2,20 @@
   "course_code": "CS5285",
   "level": "core",
   "verdict": "核心课 · 认真投入",
-  "summary": "密码学与安全协议内容较硬，但课程体系成熟、教师反馈友好。通常没有小组项目；期中开卷，期末可带一张 cheat sheet。",
+  "summary": "密码学与安全协议内容较硬，但多份经验认为教师反馈和通过压力较友好。常见考核为两次作业占 20%、开卷期中占 20%，以及可带一张双面 cheat sheet 的期末占 60%。",
   "tags": [
     "难度较高",
     "核心课",
     "无小组项目",
-    "考勤宽松"
+    "考勤宽松",
+    "期中开卷"
   ],
   "source_ids": [
     "ec_summary",
     "ec_review",
     "ec_sharp",
-    "ec_update"
+    "ec_update",
+    "ec_sema_course_review"
   ],
   "last_updated": "2026-07-28"
 }
