@@ -147,6 +147,20 @@ select:focus-visible {
   color: var(--green-deep);
 }
 
+.main-nav .github-link {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  margin-left: 4px;
+  padding: 0;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.github-link svg {
+  display: block;
+}
+
 main {
   width: 100%;
 }
@@ -1611,6 +1625,12 @@ main {
   .main-nav a {
     padding: 8px 9px;
     font-size: 12px;
+  }
+
+  .main-nav .github-link {
+    width: 34px;
+    height: 34px;
+    margin-left: 0;
   }
 
   .page-intro {
