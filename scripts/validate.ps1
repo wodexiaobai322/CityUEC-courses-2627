@@ -1,0 +1,80 @@
+[Console]::InputEncoding = [System.Text.UTF8Encoding]::new($false)
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+$OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+
+$ErrorActionPreference = 'Stop'
+$projectRoot = Split-Path -Parent $PSScriptRoot
+$failures = [System.Collections.Generic.List[string]]::new()
+
+function Assert-Check {
+    param(
+        [bool]$Condition,
+        [string]$Message
+    )
+
+    if (-not $Condition) {
+        $failures.Add($Message)
+    }
+}
+
+$dataPath = Join-Path $projectRoot 'data/courses/index.json'
+$sourcesPath = Join-Path $projectRoot 'data/sources.json'
+$data = Get-Content -Raw $dataPath | ConvertFrom-Json -Depth 20
+$sources = Get-Content -Raw $sourcesPath | ConvertFrom-Json -Depth 20
+$courses = @($data.courses)
+
+Assert-Check ($courses.Count -eq 20) '课程目录数量不是 20 门'
+Assert-Check (($courses.code | Sort-Object -Unique).Count -eq $courses.Count) '课程代码不唯一'
+Assert-Check ([bool]$data.source_url) '缺少官方课表来源链接'
+
+$validDays = @('M', 'T', 'W', 'R', 'F')
+$allCrns = [System.Collections.Generic.List[string]]::new()
+foreach ($course in $courses) {
+    $sectionPath = Join-Path $projectRoot "data/sections/$($course.code).json"
+    $reviewPath = Join-Path $projectRoot "data/reviews/$($course.code).json"
+    Assert-Check (Test-Path $sectionPath) "$($course.code) 缺少独立班次文件"
+    Assert-Check (Test-Path $reviewPath) "$($course.code) 缺少独立评价文件"
+    $sectionJson = Get-Content -Raw $sectionPath
+    Assert-Check ($sectionJson.TrimStart().StartsWith('[')) "$($course.code) 班次文件根节点必须是数组"
+    $sections = @($sectionJson | ConvertFrom-Json -Depth 20)
+    $review = Get-Content -Raw $reviewPath | ConvertFrom-Json -Depth 20
+    Assert-Check ($review.course_code -eq $course.code) "$($course.code) 评价文件课号不一致"
+    foreach ($sourceId in @($review.source_ids)) {
+        Assert-Check ($null -ne $sources.PSObject.Properties[$sourceId]) "$($course.code) 引用了不存在的来源 $sourceId"
+    }
+    Assert-Check (($sections | Where-Object { [int]$_.credits -gt 0 }).Count -gt 0) "$($course.code) 缺少主课班次"
+
+    foreach ($section in $sections) {
+        Assert-Check ($validDays -contains $section.day) "$($course.code) $($section.section) 的星期字段无效"
+        Assert-Check ($section.time -match '^\d{2}:\d{2} - \d{2}:\d{2}$') "$($course.code) $($section.section) 的时间格式无效"
+        Assert-Check ([bool]$section.crn) "$($course.code) $($section.section) 缺少 CRN"
+        $allCrns.Add([string]$section.crn)
+    }
+}
+Assert-Check (($allCrns | Sort-Object -Unique).Count -eq $allCrns.Count) 'CRN 在可选班次中不唯一'
+Assert-Check ($allCrns.Count -eq 50) '班次总数不是 50'
+Assert-Check (Test-Path $sourcesPath) '缺少独立来源文件 data/sources.json'
+
+$htmlFiles = @('index.html', 'courses.html', 'course.html')
+foreach ($htmlFile in $htmlFiles) {
+    $htmlPath = Join-Path $projectRoot $htmlFile
+    $html = Get-Content -Raw $htmlPath
+    Assert-Check ($html -match '<html lang="zh-CN">') "$htmlFile 缺少中文语言声明"
+    Assert-Check ($html -match 'name="viewport"') "$htmlFile 缺少响应式 viewport"
+
+    $localRefs = [regex]::Matches($html, '(?:src|href)="((?:assets|data)/[^"]+)"')
+    foreach ($match in $localRefs) {
+        $target = Join-Path $projectRoot $match.Groups[1].Value
+        Assert-Check (Test-Path $target) "$htmlFile 引用了不存在的文件：$($match.Groups[1].Value)"
+    }
+}
+
+Assert-Check (Test-Path (Join-Path $projectRoot '.github/workflows/pages.yml')) '缺少 GitHub Pages 部署工作流'
+Assert-Check (Test-Path (Join-Path $projectRoot 'data/raw/choice.txt')) '缺少原始 choice.txt 副本'
+
+if ($failures.Count -gt 0) {
+    $failures | ForEach-Object { Write-Error $_ }
+    exit 1
+}
+
+Write-Output "Validation passed: $($courses.Count) courses, $($allCrns.Count) sections, $($htmlFiles.Count) pages."

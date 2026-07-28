@@ -1,0 +1,38 @@
+[
+  {
+    "crn": "13925",
+    "section": "SP1",
+    "credits": 3,
+    "web": "Y",
+    "available": "80",
+    "capacity": "80",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "W",
+    "time": "19:00 - 21:50",
+    "building": "YEUNG",
+    "room": "LT-7",
+    "instructor": "CHANG Wonjae",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSBISB, MSEC4"
+    ]
+  },
+  {
+    "crn": "15236",
+    "section": "SQ1",
+    "credits": 3,
+    "web": "Y",
+    "available": "80",
+    "capacity": "80",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "R",
+    "time": "19:00 - 21:50",
+    "building": "YEUNG",
+    "room": "LT-12",
+    "instructor": "CHANG Wonjae",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSBISB, MSEC4"
+    ]
+  }
+]

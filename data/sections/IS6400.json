@@ -1,0 +1,56 @@
+[
+  {
+    "crn": "14020",
+    "section": "SA1",
+    "credits": 3,
+    "web": "Y",
+    "available": "20",
+    "capacity": "20",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "M",
+    "time": "15:00 - 17:50",
+    "building": "LI",
+    "room": "3508",
+    "instructor": "LIU Junming",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  },
+  {
+    "crn": "14021",
+    "section": "SA2",
+    "credits": 3,
+    "web": "Y",
+    "available": "20",
+    "capacity": "20",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "W",
+    "time": "12:00 - 14:50",
+    "building": "YEUNG",
+    "room": "LT-18",
+    "instructor": "LIU Junming",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  },
+  {
+    "crn": "14022",
+    "section": "SP1",
+    "credits": 3,
+    "web": "Y",
+    "available": "20",
+    "capacity": "20",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "W",
+    "time": "19:00 - 21:50",
+    "building": "CMC",
+    "room": "M8051",
+    "instructor": "LIU Junming",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  }
+]

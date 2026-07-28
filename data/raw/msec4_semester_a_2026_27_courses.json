@@ -1,0 +1,1783 @@
+{
+  "programme": "MSEC4",
+  "semester": "Semester A 2026/27",
+  "schedule_as_of": "2026-07-28 16:54 Asia/Shanghai",
+  "graduation_credit_units": 33,
+  "requirement_credit_units": {
+    "core": 15,
+    "electives": 18
+  },
+  "counts": {
+    "programme_courses_total": 56,
+    "programme_core_courses": 5,
+    "programme_elective_courses": 51,
+    "listed_this_semester": 22,
+    "available_for_msec4": 20,
+    "available_core": 3,
+    "available_electives": 17,
+    "offered_but_no_msec4_section": 2,
+    "not_listed_this_semester": 34,
+    "available_courses_with_no_web_registration": [
+      "IS5414"
+    ]
+  },
+  "available_for_msec4": [
+    {
+      "requirement_type": "elective",
+      "code": "AC5511",
+      "programme_title": "Financial and Management Accounting",
+      "schedule_title": "Financial and Management Accounting",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "477",
+        "capacity": "480",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "13925",
+          "section": "SP1",
+          "credits": 3,
+          "web": "Y",
+          "available": "80",
+          "capacity": "80",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "19:00 - 21:50",
+          "building": "YEUNG",
+          "room": "LT-7",
+          "instructor": "CHANG Wonjae",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSBISB, MSEC4"
+          ]
+        },
+        {
+          "crn": "15236",
+          "section": "SQ1",
+          "credits": 3,
+          "web": "Y",
+          "available": "80",
+          "capacity": "80",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "19:00 - 21:50",
+          "building": "YEUNG",
+          "room": "LT-12",
+          "instructor": "CHANG Wonjae",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSBISB, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 6,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "AC5803",
+      "programme_title": "Financial Statement Analysis in Global Context",
+      "schedule_title": "Financial Statement Analysis in Global Context",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "AC5815 AC5870",
+      "summary": {
+        "web": "Y",
+        "available": "255",
+        "capacity": "255",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "13265",
+          "section": "S02",
+          "credits": 3,
+          "web": "Y",
+          "available": "85",
+          "capacity": "85",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "09:00 - 11:50",
+          "building": "LI",
+          "room": "1614",
+          "instructor": "WU Haibin",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4, MSF, MSFE"
+          ]
+        },
+        {
+          "crn": "11844",
+          "section": "SA1",
+          "credits": 3,
+          "web": "Y",
+          "available": "10",
+          "capacity": "10",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "12:00 - 14:50",
+          "building": "LI",
+          "room": "1503",
+          "instructor": "WU Haibin",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4, MSF, MSFE"
+          ]
+        },
+        {
+          "crn": "15580",
+          "section": "SP1",
+          "credits": 3,
+          "web": "Y",
+          "available": "10",
+          "capacity": "10",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "19:00 - 21:50",
+          "building": "LI",
+          "room": "6603",
+          "instructor": "WU Haibin",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4, MSF, MSFE"
+          ]
+        }
+      ],
+      "all_section_count": 5,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS5187",
+      "programme_title": "Vision and Image",
+      "schedule_title": "Vision and Image",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334 or CS4335",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "345",
+        "capacity": "345",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "14558",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "170",
+          "capacity": "170",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "12:00 - 13:50",
+          "building": "LI",
+          "room": "3508",
+          "instructor": "WU Dapeng",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "13030",
+          "section": "C61",
+          "credits": 3,
+          "web": "Y",
+          "available": "170",
+          "capacity": "170",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "19:00 - 20:50",
+          "building": "YEUNG",
+          "room": "LT-18",
+          "instructor": "WU Dapeng",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "14559",
+          "section": "T01",
+          "credits": 0,
+          "web": "Y",
+          "available": "170",
+          "capacity": "170",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "14:00 - 14:50",
+          "building": "LI",
+          "room": "3508",
+          "instructor": "WU Dapeng",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "13316",
+          "section": "T61",
+          "credits": 0,
+          "web": "Y",
+          "available": "170",
+          "capacity": "170",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "21:00 - 21:50",
+          "building": "YEUNG",
+          "room": "LT-18",
+          "instructor": "WU Dapeng",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 12,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS5222",
+      "programme_title": "Computer Networks and Internets",
+      "schedule_title": "Computer Networks and Internets",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "505",
+        "capacity": "505",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "14046",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "300",
+          "capacity": "300",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "11:00 - 12:50",
+          "building": "YEUNG",
+          "room": "LT-1",
+          "instructor": "CHEUNG Man Hon Michael",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "10439",
+          "section": "C61",
+          "credits": 3,
+          "web": "Y",
+          "available": "205",
+          "capacity": "205",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "19:00 - 20:50",
+          "building": "YEUNG",
+          "room": "LT-1",
+          "instructor": "CHEUNG Man Hon Michael",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "14047",
+          "section": "T01",
+          "credits": 0,
+          "web": "Y",
+          "available": "300",
+          "capacity": "300",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "13:00 - 13:50",
+          "building": "YEUNG",
+          "room": "LT-1",
+          "instructor": "TBA CS015",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "10002",
+          "section": "T61",
+          "credits": 0,
+          "web": "Y",
+          "available": "205",
+          "capacity": "205",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "21:00 - 21:50",
+          "building": "YEUNG",
+          "room": "LT-1",
+          "instructor": "TBA CS015",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 6,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "core",
+      "code": "CS5285",
+      "programme_title": "Information Security for eCommerce",
+      "schedule_title": "Introduction to Cybersecurity",
+      "title_changed": true,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "550",
+        "capacity": "550",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "11151",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "220",
+          "capacity": "220",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "15:00 - 17:50",
+          "building": "YEUNG",
+          "room": "LT-2",
+          "instructor": "HANCKE Gerhard Petrus, LU Zhenliang",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "10097",
+          "section": "C02",
+          "credits": 3,
+          "web": "Y",
+          "available": "235",
+          "capacity": "235",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "19:00 - 21:50",
+          "building": "BOC",
+          "room": "R4057",
+          "instructor": "HANCKE Gerhard Petrus, LU Zhenliang",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 5,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS5294",
+      "programme_title": "Information Security Technology Management",
+      "schedule_title": "Information Security Technology Management",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "224",
+        "capacity": "224",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "15405",
+          "section": "C61",
+          "credits": 3,
+          "web": "Y",
+          "available": "224",
+          "capacity": "224",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "20:00 - 21:50",
+          "building": "YEUNG",
+          "room": "LT-2",
+          "instructor": "ZHAO Qingchuan",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "15406",
+          "section": "T61",
+          "credits": 0,
+          "web": "Y",
+          "available": "112",
+          "capacity": "112",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "18:00 - 18:50",
+          "building": "YEUNG",
+          "room": "B7701",
+          "instructor": "ZHAO Qingchuan",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "15407",
+          "section": "T62",
+          "credits": 0,
+          "web": "Y",
+          "available": "112",
+          "capacity": "112",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "19:00 - 19:50",
+          "building": "YEUNG",
+          "room": "B7701",
+          "instructor": "ZHAO Qingchuan",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 3,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS5481",
+      "programme_title": "Data Engineering",
+      "schedule_title": "Data Engineering",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS2312",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "300",
+        "capacity": "300",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "10802",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "300",
+          "capacity": "300",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "12:00 - 13:50",
+          "building": "LI",
+          "room": "3505",
+          "instructor": "SONG Linqi",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "10823",
+          "section": "T01",
+          "credits": 0,
+          "web": "Y",
+          "available": "100",
+          "capacity": "100",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "15:00 - 15:50",
+          "building": "YEUNG",
+          "room": "G7510",
+          "instructor": "SONG Linqi",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "10810",
+          "section": "T02",
+          "credits": 0,
+          "web": "Y",
+          "available": "100",
+          "capacity": "100",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "16:00 - 16:50",
+          "building": "YEUNG",
+          "room": "G7510",
+          "instructor": "SONG Linqi",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "13416",
+          "section": "T03",
+          "credits": 0,
+          "web": "Y",
+          "available": "100",
+          "capacity": "100",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "17:00 - 17:50",
+          "building": "YEUNG",
+          "room": "G7510",
+          "instructor": "SONG Linqi",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 4,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS5486",
+      "programme_title": "Intelligent Systems",
+      "schedule_title": "Intelligent Systems",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS2468 or CS3334",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "260",
+        "capacity": "260",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "14064",
+          "section": "C61",
+          "credits": 3,
+          "web": "Y",
+          "available": "260",
+          "capacity": "260",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "19:00 - 20:50",
+          "building": "BOC",
+          "room": "R4057",
+          "instructor": "WANG Jun",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "14065",
+          "section": "T61",
+          "credits": 0,
+          "web": "Y",
+          "available": "260",
+          "capacity": "260",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "21:00 - 21:50",
+          "building": "BOC",
+          "room": "R4057",
+          "instructor": "WANG Jun",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 2,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS5488",
+      "programme_title": "Big Data Algorithms and Techniques",
+      "schedule_title": "Big Data Algorithms and Techniques",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3402 or CS5481",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "156",
+        "capacity": "156",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "10804",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "156",
+          "capacity": "156",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "11:00 - 12:50",
+          "building": "YEUNG",
+          "room": "LT-1",
+          "instructor": "WONG Ka Chun",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "12499",
+          "section": "T01",
+          "credits": 0,
+          "web": "Y",
+          "available": "78",
+          "capacity": "78",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "13:00 - 13:50",
+          "building": "YEUNG",
+          "room": "B7520",
+          "instructor": "WONG Ka Chun",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "14076",
+          "section": "T02",
+          "credits": 0,
+          "web": "Y",
+          "available": "78",
+          "capacity": "78",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "14:00 - 14:50",
+          "building": "YEUNG",
+          "room": "B7520",
+          "instructor": "WONG Ka Chun",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 3,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS5489",
+      "programme_title": "Machine Learning: Algorithms and Applications",
+      "schedule_title": "Machine Learning: Algorithms and Applications",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "376",
+        "capacity": "376",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "14272",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "148",
+          "capacity": "148",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "12:00 - 13:50",
+          "building": "YEUNG",
+          "room": "LT-2",
+          "instructor": "MA Jiawei, ZHANG Zhisong",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "14164",
+          "section": "C61",
+          "credits": 3,
+          "web": "Y",
+          "available": "228",
+          "capacity": "228",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "19:00 - 20:50",
+          "building": "YEUNG",
+          "room": "LT-2",
+          "instructor": "MA Jiawei, ZHANG Zhisong",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "14273",
+          "section": "T01",
+          "credits": 0,
+          "web": "Y",
+          "available": "74",
+          "capacity": "74",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "14:00 - 14:50",
+          "building": "YEUNG",
+          "room": "B7701",
+          "instructor": "MA Jiawei, ZHANG Zhisong",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "15456",
+          "section": "T02",
+          "credits": 0,
+          "web": "Y",
+          "available": "74",
+          "capacity": "74",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "15:00 - 15:50",
+          "building": "YEUNG",
+          "room": "B7701",
+          "instructor": "MA Jiawei, ZHANG Zhisong",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "14166",
+          "section": "T61",
+          "credits": 0,
+          "web": "Y",
+          "available": "114",
+          "capacity": "114",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "18:00 - 18:50",
+          "building": "YEUNG",
+          "room": "B7701",
+          "instructor": "MA Jiawei, ZHANG Zhisong",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        },
+        {
+          "crn": "14277",
+          "section": "T62",
+          "credits": 0,
+          "web": "Y",
+          "available": "114",
+          "capacity": "114",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "21:00 - 21:50",
+          "building": "YEUNG",
+          "room": "B7701",
+          "instructor": "MA Jiawei, ZHANG Zhisong",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 9,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "CS6382",
+      "programme_title": "Algorithm Analysis and Game Theory",
+      "schedule_title": "Algorithm Analysis and Game Theory",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334 and (CS2402 or MA2185)",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "190",
+        "capacity": "190",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "13186",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "190",
+          "capacity": "190",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "15:00 - 16:50",
+          "building": "YEUNG",
+          "room": "LT-5",
+          "instructor": "LI Minming",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        },
+        {
+          "crn": "13187",
+          "section": "T01",
+          "credits": 0,
+          "web": "Y",
+          "available": "190",
+          "capacity": "190",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "17:00 - 17:50",
+          "building": "YEUNG",
+          "room": "LT-5",
+          "instructor": "LI Minming",
+          "medium": "English",
+          "notes": [
+            "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 2,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "core",
+      "code": "EC5001",
+      "programme_title": "Introduction to eCommerce",
+      "schedule_title": "Introduction to eCommerce",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC/CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "300",
+        "capacity": "300",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "10239",
+          "section": "C61",
+          "credits": 3,
+          "web": "Y",
+          "available": "300",
+          "capacity": "300",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "19:00 - 21:50",
+          "building": "BOC",
+          "room": "LT401",
+          "instructor": "LEE Ka Chun K., BANDYOPADHYAY R.",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSCS2, MSCS3, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 1,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "core",
+      "code": "IS5414",
+      "programme_title": "Analysis and Design of ecommerce Systems",
+      "schedule_title": "Analysis and Design of ecommerce Systems",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "N",
+        "available": "236",
+        "capacity": "236",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "10801",
+          "section": "S61",
+          "credits": 3,
+          "web": "N",
+          "available": "225",
+          "capacity": "225",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "19:00 - 21:50",
+          "building": "LI",
+          "room": "3505",
+          "instructor": "CHEUNG Bryan",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4",
+            "31/08/2026 - 28/11/2026 M 19:00 - 21:50 LI 3610 CHEUNG Bryan English",
+            "only for Programme: MSEC4",
+            "31/08/2026 - 28/11/2026 M 19:00 - 21:50 LI 4307 CHEUNG Bryan English",
+            "only for Programme: MSEC4",
+            "31/08/2026 - 28/11/2026 M 19:00 - 21:50 LI 4412 CHEUNG Bryan English",
+            "only for Programme: MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 2,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "IS5540",
+      "programme_title": "Project Management and Quality Assurance",
+      "schedule_title": "Project Management and Quality Assurance",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "FB5223 FB5223A FB5223B FB5223C",
+      "summary": {
+        "web": "Y",
+        "available": "313",
+        "capacity": "313",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "11211",
+          "section": "SA1",
+          "credits": 3,
+          "web": "Y",
+          "available": "15",
+          "capacity": "15",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "13:00 - 15:50",
+          "building": "LI",
+          "room": "G600",
+          "instructor": "FUNG HONG Chia Min",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        },
+        {
+          "crn": "13424",
+          "section": "SP2",
+          "credits": 3,
+          "web": "Y",
+          "available": "15",
+          "capacity": "15",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "19:00 - 21:50",
+          "building": "LI",
+          "room": "G600",
+          "instructor": "FUNG HONG Chia Min",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 8,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "IS5740",
+      "programme_title": "Management Support and Business Intelligence Systems",
+      "schedule_title": "Management Support and Business Intelligence Systems",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "530",
+        "capacity": "530",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "11212",
+          "section": "SA1",
+          "credits": 3,
+          "web": "Y",
+          "available": "100",
+          "capacity": "100",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "15:00 - 17:50",
+          "building": "LI",
+          "room": "3508",
+          "instructor": "KWON Juhee",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 5,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "IS6335",
+      "programme_title": "Data Visualization",
+      "schedule_title": "Data Visualization",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "700",
+        "capacity": "700",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "14026",
+          "section": "SA2",
+          "credits": 3,
+          "web": "Y",
+          "available": "25",
+          "capacity": "25",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "12:00 - 14:50",
+          "building": "YEUNG",
+          "room": "LT-14",
+          "instructor": "KONG Joseph",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        },
+        {
+          "crn": "14028",
+          "section": "SB1",
+          "credits": 3,
+          "web": "Y",
+          "available": "25",
+          "capacity": "25",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "R",
+          "time": "09:00 - 11:50",
+          "building": "YEUNG",
+          "room": "LT-10",
+          "instructor": "LI Zhiyin",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        },
+        {
+          "crn": "14027",
+          "section": "SY1",
+          "credits": 3,
+          "web": "Y",
+          "available": "20",
+          "capacity": "20",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "19:00 - 21:50",
+          "building": "YEUNG",
+          "room": "LT-10",
+          "instructor": "LEE Wai Yu Zach",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 12,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "IS6400",
+      "programme_title": "Business Data Analytics",
+      "schedule_title": "Business Data Analytics",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "510",
+        "capacity": "510",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "14020",
+          "section": "SA1",
+          "credits": 3,
+          "web": "Y",
+          "available": "20",
+          "capacity": "20",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "15:00 - 17:50",
+          "building": "LI",
+          "room": "3508",
+          "instructor": "LIU Junming",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        },
+        {
+          "crn": "14021",
+          "section": "SA2",
+          "credits": 3,
+          "web": "Y",
+          "available": "20",
+          "capacity": "20",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "12:00 - 14:50",
+          "building": "YEUNG",
+          "room": "LT-18",
+          "instructor": "LIU Junming",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        },
+        {
+          "crn": "14022",
+          "section": "SP1",
+          "credits": 3,
+          "web": "Y",
+          "available": "20",
+          "capacity": "20",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "W",
+          "time": "19:00 - 21:50",
+          "building": "CMC",
+          "room": "M8051",
+          "instructor": "LIU Junming",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 8,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "IS6523",
+      "programme_title": "Information Systems Infrastructure and Security Management",
+      "schedule_title": "Information Systems Infrastructure and Security Management",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "220",
+        "capacity": "220",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "12946",
+          "section": "SP1",
+          "credits": 3,
+          "web": "Y",
+          "available": "30",
+          "capacity": "30",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "19:00 - 21:50",
+          "building": "LI",
+          "room": "1610",
+          "instructor": "TSE Woon Kwan D.",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 3,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "LW5962",
+      "programme_title": "Law Relating to Business and Companies",
+      "schedule_title": "Law Relating to Business and Companies",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "SLW",
+      "prerequisites": "Nil",
+      "exclusive_course": "LW5924 LW5942",
+      "summary": {
+        "web": "Y",
+        "available": "730",
+        "capacity": "735",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "13295",
+          "section": "C01",
+          "credits": 3,
+          "web": "Y",
+          "available": "241",
+          "capacity": "245",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "M",
+          "time": "16:00 - 18:50",
+          "building": "LAU",
+          "room": "LT-501",
+          "instructor": "WONG Hok Yan, SABAPATHY Sandy",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MAIA, MSEC4, MSPACG",
+            "only for Stream: CG, PA"
+          ]
+        },
+        {
+          "crn": "15550",
+          "section": "C02",
+          "credits": 3,
+          "web": "Y",
+          "available": "244",
+          "capacity": "245",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "T",
+          "time": "16:00 - 18:50",
+          "building": "LI",
+          "room": "3505",
+          "instructor": "WONG Hok Yan, SABAPATHY Sandy",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MAIA, MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 3,
+      "status": "available_for_msec4"
+    },
+    {
+      "requirement_type": "elective",
+      "code": "MKT5644",
+      "programme_title": "Digital Marketing",
+      "schedule_title": "Digital Marketing",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "240",
+        "capacity": "240",
+        "medium": "English"
+      },
+      "eligible_sections": [
+        {
+          "crn": "13965",
+          "section": "SP1",
+          "credits": 3,
+          "web": "Y",
+          "available": "5",
+          "capacity": "5",
+          "date": "31/08/2026 - 28/11/2026",
+          "day": "F",
+          "time": "19:00 - 21:50",
+          "building": "LI",
+          "room": "6603",
+          "instructor": "SZETO Ho Chin Irene",
+          "medium": "English",
+          "notes": [
+            "only for Programme: MSEC4"
+          ]
+        }
+      ],
+      "all_section_count": 4,
+      "status": "available_for_msec4"
+    }
+  ],
+  "offered_but_no_msec4_section": [
+    {
+      "requirement_type": "elective",
+      "code": "EF5010",
+      "programme_title": "Economics for Business",
+      "schedule_title": "Economics for Business",
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "99",
+        "capacity": "100",
+        "medium": "English"
+      },
+      "status": "offered_no_msec4_section",
+      "sections": [
+        {
+          "section": "S01",
+          "web": "Y",
+          "available": "30",
+          "capacity": "30",
+          "day": "M",
+          "time": "16:00 - 18:50",
+          "programme_restrictions": [
+            "only for Programme: MSF, MSFE"
+          ]
+        },
+        {
+          "section": "SA1",
+          "web": "Y",
+          "available": "32",
+          "capacity": "33",
+          "day": "M",
+          "time": "16:00 - 18:50",
+          "programme_restrictions": [
+            "only for Programme: MAGBM, MAIA, MSCBDA2, MSCBDA3, MSCOSCM, MSCS2, MSCS3, MSPACG"
+          ]
+        },
+        {
+          "section": "SB1",
+          "web": "Y",
+          "available": "37",
+          "capacity": "37",
+          "day": "M",
+          "time": "16:00 - 18:50",
+          "programme_restrictions": [
+            "only for Programme: MSCIE, MSEEE, MSEIE2, MSEIEBM2, MSMIT1, MSMITBM2"
+          ]
+        }
+      ]
+    },
+    {
+      "requirement_type": "elective",
+      "code": "EF5042",
+      "programme_title": "Corporate Finance",
+      "schedule_title": "Corporate Finance",
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "540",
+        "capacity": "540",
+        "medium": "English"
+      },
+      "status": "offered_no_msec4_section",
+      "sections": [
+        {
+          "section": "S01",
+          "web": "N",
+          "available": "100",
+          "capacity": "100",
+          "day": "R",
+          "time": "09:00 - 11:50",
+          "programme_restrictions": [
+            "only for Programme: MSFE"
+          ]
+        },
+        {
+          "section": "S02",
+          "web": "N",
+          "available": "50",
+          "capacity": "50",
+          "day": "M",
+          "time": "09:00 - 11:50",
+          "programme_restrictions": [
+            "only for Programme: MSFE"
+          ]
+        },
+        {
+          "section": "S03",
+          "web": "N",
+          "available": "120",
+          "capacity": "120",
+          "day": "R",
+          "time": "09:00 - 11:50",
+          "programme_restrictions": [
+            "only for Programme: MSF"
+          ]
+        },
+        {
+          "section": "S04",
+          "web": "N",
+          "available": "100",
+          "capacity": "100",
+          "day": "W",
+          "time": "15:00 - 17:50",
+          "programme_restrictions": [
+            "only for Programme: MSF"
+          ]
+        },
+        {
+          "section": "S61",
+          "web": "N",
+          "available": "110",
+          "capacity": "110",
+          "day": "M",
+          "time": "19:00 - 21:50",
+          "programme_restrictions": [
+            "only for Programme: MSF"
+          ]
+        },
+        {
+          "section": "SA2",
+          "web": "Y",
+          "available": "50",
+          "capacity": "50",
+          "day": "M",
+          "time": "09:00 - 11:50",
+          "programme_restrictions": [
+            "only for Programme: MSAE"
+          ]
+        },
+        {
+          "section": "SP1",
+          "web": "N",
+          "available": "10",
+          "capacity": "10",
+          "day": "M",
+          "time": "19:00 - 21:50",
+          "programme_restrictions": [
+            "only for Programme: MSFE"
+          ]
+        }
+      ]
+    }
+  ],
+  "not_listed_this_semester": [
+    {
+      "type": "core",
+      "code": "CS5281",
+      "title": "Internet Application Development",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "core",
+      "code": "IS5314",
+      "title": "eBusiness System Integration",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5185",
+      "title": "Multimedia Technologies and Applications",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5188",
+      "title": "Virtual Reality Technologies and Applications",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5282",
+      "title": "Practical Optimization Algorithms and Techniques",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5286",
+      "title": "Algorithms and Techniques for Web Searching",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5288",
+      "title": "Cryptography: Theory and Practice",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5293",
+      "title": "Topics on Information Security",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5296",
+      "title": "Cloud Computing: Theory and Practice",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5348",
+      "title": "Software Quality Engineering",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5483",
+      "title": "Data Warehousing and Data Mining",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5487",
+      "title": "Machine Learning: Principles and Practice",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS5491",
+      "title": "Artificial Intelligence",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6175",
+      "title": "Virtual Reality and Game-Engine Technologies",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6187",
+      "title": "Vision and Language",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6288",
+      "title": "Topics on eCommerce Technologies",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6290",
+      "title": "Privacy-enhancing Technologies",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6491",
+      "title": "Topics in Optimization and its Applications in Computer Science",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6493",
+      "title": "Natural Language Processing",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6521",
+      "title": "Research/Internship Project",
+      "credits": 6,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6534",
+      "title": "Guided Study",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "CS6538",
+      "title": "Research/Internship Project",
+      "credits": 3,
+      "remarks": "CC",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "EC6001",
+      "title": "eCommerce Project",
+      "credits": 6,
+      "remarks": "CC/CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "IS5743",
+      "title": "Information Technology Based Business Transformation",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "IS6200",
+      "title": "Blockchain Technology and Business Applications",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "IS6321",
+      "title": "Business Intelligence Applications",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "IS6640",
+      "title": "Information Systems Planning and Strategy",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "IS6921",
+      "title": "Knowledge Management",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "IS6940C",
+      "title": "Information Technology Leadership Forum",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "IS6941",
+      "title": "Machine Learning and Social Media Analytics",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "LW5643",
+      "title": "Cyber Law",
+      "credits": 3,
+      "remarks": "SLW",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "LW6113E",
+      "title": "Law and Technology",
+      "credits": 3,
+      "remarks": "SLW",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "SYE6012",
+      "title": "Technological Innovation and Entrepreneurship",
+      "credits": 3,
+      "remarks": "CENG",
+      "status": "not_listed_in_semester_schedule"
+    },
+    {
+      "type": "elective",
+      "code": "MS6721",
+      "title": "Supply Chain Management",
+      "credits": 3,
+      "remarks": "CB",
+      "status": "not_listed_in_semester_schedule"
+    }
+  ],
+  "source_url": "https://banweb.cityu.edu.hk/pls/PROD/hwscrssh_cityu.P_GetCrse",
+  "selection_rule": "A course is available_for_msec4 when it is listed in Semester A 2026/27 and at least one section either explicitly includes MSEC4 in its programme restriction or has no programme restriction.",
+  "notes": [
+    "Availability and capacity are a snapshot from the schedule timestamp and may change.",
+    "WEB=N means the section is listed but is not available for normal web registration; contact the programme or academic unit for registration arrangements.",
+    "Zero-credit section components are retained because some courses require registration in both lecture and tutorial components."
+  ]
+}
+

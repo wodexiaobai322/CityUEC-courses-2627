@@ -1,0 +1,15 @@
+{
+  "course_code": "IS6400",
+  "level": "caution",
+  "verdict": "谨慎评估基础",
+  "summary": "本地经验将其描述为简化版机器学习，但仍是 IS 课程中相对较难的一门；已有 ML 基础时内容重合可能降低压力。",
+  "tags": [
+    "相对较难",
+    "机器学习",
+    "数据分析"
+  ],
+  "source_ids": [
+    "overview"
+  ],
+  "last_updated": "2026-07-28"
+}

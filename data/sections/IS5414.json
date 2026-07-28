@@ -1,0 +1,26 @@
+[
+  {
+    "crn": "10801",
+    "section": "S61",
+    "credits": 3,
+    "web": "N",
+    "available": "225",
+    "capacity": "225",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "M",
+    "time": "19:00 - 21:50",
+    "building": "LI",
+    "room": "3505",
+    "instructor": "CHEUNG Bryan",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4",
+      "31/08/2026 - 28/11/2026 M 19:00 - 21:50 LI 3610 CHEUNG Bryan English",
+      "only for Programme: MSEC4",
+      "31/08/2026 - 28/11/2026 M 19:00 - 21:50 LI 4307 CHEUNG Bryan English",
+      "only for Programme: MSEC4",
+      "31/08/2026 - 28/11/2026 M 19:00 - 21:50 LI 4412 CHEUNG Bryan English",
+      "only for Programme: MSEC4"
+    ]
+  }
+]

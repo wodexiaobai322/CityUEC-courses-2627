@@ -1,0 +1,110 @@
+[
+  {
+    "crn": "14272",
+    "section": "C01",
+    "credits": 3,
+    "web": "Y",
+    "available": "148",
+    "capacity": "148",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "12:00 - 13:50",
+    "building": "YEUNG",
+    "room": "LT-2",
+    "instructor": "MA Jiawei, ZHANG Zhisong",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "14164",
+    "section": "C61",
+    "credits": 3,
+    "web": "Y",
+    "available": "228",
+    "capacity": "228",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "19:00 - 20:50",
+    "building": "YEUNG",
+    "room": "LT-2",
+    "instructor": "MA Jiawei, ZHANG Zhisong",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "14273",
+    "section": "T01",
+    "credits": 0,
+    "web": "Y",
+    "available": "74",
+    "capacity": "74",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "14:00 - 14:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "MA Jiawei, ZHANG Zhisong",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "15456",
+    "section": "T02",
+    "credits": 0,
+    "web": "Y",
+    "available": "74",
+    "capacity": "74",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "15:00 - 15:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "MA Jiawei, ZHANG Zhisong",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "14166",
+    "section": "T61",
+    "credits": 0,
+    "web": "Y",
+    "available": "114",
+    "capacity": "114",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "18:00 - 18:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "MA Jiawei, ZHANG Zhisong",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "14277",
+    "section": "T62",
+    "credits": 0,
+    "web": "Y",
+    "available": "114",
+    "capacity": "114",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "21:00 - 21:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "MA Jiawei, ZHANG Zhisong",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSAI, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  }
+]

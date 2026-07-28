@@ -1,0 +1,38 @@
+[
+  {
+    "crn": "11151",
+    "section": "C01",
+    "credits": 3,
+    "web": "Y",
+    "available": "220",
+    "capacity": "220",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "F",
+    "time": "15:00 - 17:50",
+    "building": "YEUNG",
+    "room": "LT-2",
+    "instructor": "HANCKE Gerhard Petrus, LU Zhenliang",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "10097",
+    "section": "C02",
+    "credits": 3,
+    "web": "Y",
+    "available": "235",
+    "capacity": "235",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "F",
+    "time": "19:00 - 21:50",
+    "building": "BOC",
+    "room": "R4057",
+    "instructor": "HANCKE Gerhard Petrus, LU Zhenliang",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  }
+]

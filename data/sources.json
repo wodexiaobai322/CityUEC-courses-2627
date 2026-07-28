@@ -1,0 +1,86 @@
+{
+  "overview": {
+    "title": "香港城市大学泛 CS / IS 系选课指北",
+    "url": "http://xhslink.cn/o/98wnU5Mazs0",
+    "platform": "小红书",
+    "note": "涵盖 MSEC 核心课、CS 学术向课程及 IS 课程的总体建议。"
+  },
+  "ec_summary": {
+    "title": "EC Semester A 安全下车",
+    "url": "http://xhslink.cn/o/4QCGDGCwma0",
+    "platform": "小红书",
+    "note": "涉及 CS5187、CS5285、EC5001、IS5414 与 IS6335。"
+  },
+  "ec_review": {
+    "title": "CityU EC Semester A 课程简评",
+    "url": "http://xhslink.cn/o/4Uxnptv3TGX",
+    "platform": "小红书",
+    "note": "记录考勤、作业、考试形式和主观推荐等级。"
+  },
+  "cs_review": {
+    "title": "CityU CS 课程评价（一）",
+    "url": "http://xhslink.cn/o/8Bf4AHZNHAi",
+    "platform": "小红书",
+    "note": "涉及 CS5481、CS5222、CS5187 与 EC5001。"
+  },
+  "ec_sharp": {
+    "title": "CityU EC Semester A 选课锐评（上）",
+    "url": "http://xhslink.cn/o/4kPz9LzXM7b",
+    "platform": "小红书",
+    "note": "详细记录 CS5222、CS5285 与 CS5481 的成绩构成。"
+  },
+  "ec_update": {
+    "title": "CityU EC 选课分享（更新中）",
+    "url": "http://xhslink.cn/o/AW3uT4JVBvr",
+    "platform": "小红书",
+    "note": "涉及 AC5803、CS5285、CS5187 与 EC5001。"
+  },
+  "fall_review": {
+    "title": "CityU 25 Fall 选课",
+    "url": "http://xhslink.cn/o/1hqntIeUFLd",
+    "platform": "小红书",
+    "note": "涉及 CS5481 与 EC5001 的考核构成。"
+  },
+  "sem_b_review": {
+    "title": "CityU MSc CS Semester B 体验与攻略",
+    "url": "http://xhslink.cn/o/1QrUqYW1LQh",
+    "platform": "小红书",
+    "note": "包含 Intelligent Systems 的学习与考试体验。"
+  },
+  "vision_review": {
+    "title": "CityU MSc CS Semester A 课程评价（下）",
+    "url": "http://xhslink.cn/o/9Gc21Gjjh6e",
+    "platform": "小红书",
+    "note": "对 CS5187 的课堂、项目、作业和考试分别评分。"
+  },
+  "cs5187_guide": {
+    "title": "CityU CS 选课血泪史 2",
+    "url": "https://www.xiaohongshu.com/explore/68960125000000002501ac81",
+    "platform": "小红书",
+    "note": "来自本地 CityU-CS-Guide 数据，评价 CS5187 的课堂和项目。"
+  },
+  "cs5486_guide": {
+    "title": "CityU CS 选课血泪史 3",
+    "url": "https://www.xiaohongshu.com/explore/6896d8f6000000002501cfe6",
+    "platform": "小红书",
+    "note": "来自本地 CityU-CS-Guide 数据，建议谨慎选择 CS5486。"
+  },
+  "cs5488_guide": {
+    "title": "CityU CS Master Semester A",
+    "url": "https://www.xiaohongshu.com/explore/695c948d000000002102ad0b",
+    "platform": "小红书",
+    "note": "来自本地 CityU-CS-Guide 数据，提及 CS5488 的难度与考试形式。"
+  },
+  "cs5489_guide": {
+    "title": "CS5489 课程体验",
+    "url": "https://www.xiaohongshu.com/explore/66bf27a800000000250322f8",
+    "platform": "小红书",
+    "note": "来自本地 CityU-CS-Guide 数据，涉及难度、作业量与给分。"
+  },
+  "cs6382_guide": {
+    "title": "CS6382 课程体验",
+    "url": "https://www.xiaohongshu.com/explore/677bef1a000000001800eca7",
+    "platform": "小红书",
+    "note": "来自本地 CityU-CS-Guide 数据，提及课程难度与考试形式。"
+  }
+}

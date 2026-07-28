@@ -1,0 +1,39 @@
+[
+  {
+    "crn": "13295",
+    "section": "C01",
+    "credits": 3,
+    "web": "Y",
+    "available": "241",
+    "capacity": "245",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "M",
+    "time": "16:00 - 18:50",
+    "building": "LAU",
+    "room": "LT-501",
+    "instructor": "WONG Hok Yan, SABAPATHY Sandy",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MAIA, MSEC4, MSPACG",
+      "only for Stream: CG, PA"
+    ]
+  },
+  {
+    "crn": "15550",
+    "section": "C02",
+    "credits": 3,
+    "web": "Y",
+    "available": "244",
+    "capacity": "245",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "16:00 - 18:50",
+    "building": "LI",
+    "room": "3505",
+    "instructor": "WONG Hok Yan, SABAPATHY Sandy",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MAIA, MSEC4"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "crn": "13186",
+    "section": "C01",
+    "credits": 3,
+    "web": "Y",
+    "available": "190",
+    "capacity": "190",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "M",
+    "time": "15:00 - 16:50",
+    "building": "YEUNG",
+    "room": "LT-5",
+    "instructor": "LI Minming",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  },
+  {
+    "crn": "13187",
+    "section": "T01",
+    "credits": 0,
+    "web": "Y",
+    "available": "190",
+    "capacity": "190",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "M",
+    "time": "17:00 - 17:50",
+    "building": "YEUNG",
+    "room": "LT-5",
+    "instructor": "LI Minming",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  }
+]

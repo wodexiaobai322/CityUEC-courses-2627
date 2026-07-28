@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CityU MSEC Semester A 2026/27 静态排课与选课参考工具">
+    <title>MSEC 选课板 · Semester A 2026/27</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body data-page="planner">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MSEC 选课板首页">
+        <span class="brand-mark">M</span>
+        <span><strong>MSEC 选课板</strong><small>Semester A · 2026/27</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a class="active" href="index.html">课程表</a>
+        <a href="courses.html">课程库</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro planner-intro">
+        <div>
+          <p class="eyebrow">MSEC4 · 选课工作台</p>
+          <h1>先把一周排明白</h1>
+          <p>选择课程和班次，冲突会直接标在课表上。点击课程块可查看评价、先修要求和原始来源。</p>
+        </div>
+        <div class="intro-stats" aria-label="课程概况">
+          <div><strong id="available-count">20</strong><span>本学期可选</span></div>
+          <div><strong>33</strong><span>毕业学分</span></div>
+          <div><strong>15 + 18</strong><span>核心 + 选修</span></div>
+        </div>
+      </section>
+
+      <section class="planner-shell" aria-label="课程表规划器">
+        <aside class="course-sidebar">
+          <div class="sidebar-head">
+            <div class="segmented-control" role="tablist" aria-label="课程面板">
+              <button class="segment active" type="button" data-panel="browse" role="tab" aria-selected="true">浏览课程</button>
+              <button class="segment" type="button" data-panel="selected" role="tab" aria-selected="false">已选 <span id="selected-tab-count">0</span></button>
+            </div>
+          </div>
+
+          <div id="browse-panel" class="sidebar-panel">
+            <label class="search-box">
+              <span class="sr-only">搜索课程</span>
+              <input id="course-search" type="search" placeholder="搜索课号或课程名" autocomplete="off">
+            </label>
+            <div class="filter-row" aria-label="课程类型筛选">
+              <button class="filter-pill active" type="button" data-filter="all">全部</button>
+              <button class="filter-pill" type="button" data-filter="core">核心</button>
+              <button class="filter-pill" type="button" data-filter="elective">选修</button>
+              <button class="filter-pill" type="button" data-filter="recommended">推荐</button>
+            </div>
+            <div id="course-list" class="course-list" aria-live="polite"></div>
+          </div>
+
+          <div id="selected-panel" class="sidebar-panel" hidden>
+            <div id="selected-list" class="selected-list"></div>
+          </div>
+        </aside>
+
+        <div class="timetable-panel">
+          <div class="timetable-toolbar">
+            <div>
+              <p class="eyebrow">我的课表</p>
+              <h2><span id="selected-count">0</span> 门 · <span id="credit-count">0</span> 学分</h2>
+            </div>
+            <div class="toolbar-actions">
+              <span id="conflict-status" class="conflict-status is-clear">暂无冲突</span>
+              <button id="clear-selection" class="button button-quiet" type="button">清空</button>
+            </div>
+          </div>
+          <div id="selected-chips" class="selected-chips" aria-label="已选课程快捷操作"></div>
+
+          <div class="timetable-scroll">
+            <div class="timetable" id="timetable">
+              <div class="timetable-corner">GMT+8</div>
+              <div class="day-heading" data-day="M"><strong>周一</strong><span>MON</span></div>
+              <div class="day-heading" data-day="T"><strong>周二</strong><span>TUE</span></div>
+              <div class="day-heading" data-day="W"><strong>周三</strong><span>WED</span></div>
+              <div class="day-heading" data-day="R"><strong>周四</strong><span>THU</span></div>
+              <div class="day-heading" data-day="F"><strong>周五</strong><span>FRI</span></div>
+              <div id="time-axis" class="time-axis" aria-hidden="true"></div>
+              <div id="day-columns" class="day-columns"></div>
+              <div id="empty-timetable" class="empty-timetable">
+                <span class="empty-plus">+</span>
+                <strong>从左侧加入课程</strong>
+                <p>班次可在“已选”中切换</p>
+              </div>
+            </div>
+          </div>
+          <p class="data-note">课表快照：2026-07-28 16:54（Asia/Shanghai）。名额和注册状态会变化，请以 CityU 系统为准。</p>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="assets/shared.js"></script>
+    <script src="assets/planner.js"></script>
+  </body>
+</html>
