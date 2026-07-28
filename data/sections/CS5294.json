@@ -1,0 +1,56 @@
+[
+  {
+    "crn": "15405",
+    "section": "C61",
+    "credits": 3,
+    "web": "Y",
+    "available": "224",
+    "capacity": "224",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "R",
+    "time": "20:00 - 21:50",
+    "building": "YEUNG",
+    "room": "LT-2",
+    "instructor": "ZHAO Qingchuan",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "15406",
+    "section": "T61",
+    "credits": 0,
+    "web": "Y",
+    "available": "112",
+    "capacity": "112",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "R",
+    "time": "18:00 - 18:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "ZHAO Qingchuan",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "15407",
+    "section": "T62",
+    "credits": 0,
+    "web": "Y",
+    "available": "112",
+    "capacity": "112",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "R",
+    "time": "19:00 - 19:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "ZHAO Qingchuan",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  }
+]

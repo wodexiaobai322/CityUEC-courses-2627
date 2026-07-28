@@ -1,0 +1,56 @@
+[
+  {
+    "crn": "14026",
+    "section": "SA2",
+    "credits": 3,
+    "web": "Y",
+    "available": "25",
+    "capacity": "25",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "F",
+    "time": "12:00 - 14:50",
+    "building": "YEUNG",
+    "room": "LT-14",
+    "instructor": "KONG Joseph",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  },
+  {
+    "crn": "14028",
+    "section": "SB1",
+    "credits": 3,
+    "web": "Y",
+    "available": "25",
+    "capacity": "25",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "R",
+    "time": "09:00 - 11:50",
+    "building": "YEUNG",
+    "room": "LT-10",
+    "instructor": "LI Zhiyin",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  },
+  {
+    "crn": "14027",
+    "section": "SY1",
+    "credits": 3,
+    "web": "Y",
+    "available": "20",
+    "capacity": "20",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "F",
+    "time": "19:00 - 21:50",
+    "building": "YEUNG",
+    "room": "LT-10",
+    "instructor": "LEE Wai Yu Zach",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  }
+]

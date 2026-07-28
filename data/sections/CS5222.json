@@ -1,0 +1,74 @@
+[
+  {
+    "crn": "14046",
+    "section": "C01",
+    "credits": 3,
+    "web": "Y",
+    "available": "300",
+    "capacity": "300",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "W",
+    "time": "11:00 - 12:50",
+    "building": "YEUNG",
+    "room": "LT-1",
+    "instructor": "CHEUNG Man Hon Michael",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "10439",
+    "section": "C61",
+    "credits": 3,
+    "web": "Y",
+    "available": "205",
+    "capacity": "205",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "19:00 - 20:50",
+    "building": "YEUNG",
+    "room": "LT-1",
+    "instructor": "CHEUNG Man Hon Michael",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "14047",
+    "section": "T01",
+    "credits": 0,
+    "web": "Y",
+    "available": "300",
+    "capacity": "300",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "W",
+    "time": "13:00 - 13:50",
+    "building": "YEUNG",
+    "room": "LT-1",
+    "instructor": "TBA CS015",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  },
+  {
+    "crn": "10002",
+    "section": "T61",
+    "credits": 0,
+    "web": "Y",
+    "available": "205",
+    "capacity": "205",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "T",
+    "time": "21:00 - 21:50",
+    "building": "YEUNG",
+    "room": "LT-1",
+    "instructor": "TBA CS015",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+    ]
+  }
+]

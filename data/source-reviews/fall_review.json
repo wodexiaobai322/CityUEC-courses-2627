@@ -1,0 +1,7 @@
+{
+  "source_id": "fall_review",
+  "course_reviews": {
+    "CS5481": "好课！没有attendance分数。\n分数构成：15% assignment × 2 + 30% group project + 40% final exam。Final exam占40%，不算很高的比例。\n复习的时候会觉得有点痛苦，全是英文概念，并且老师不会说得很清楚会考什么样子的题目，只告诉你5个大题，并且可能会考代码题。\n但是期末的卷子真的不算很为难人。应该一定会考B+树、SQL和正则表达式，SQL老师甚至会给hints。还有一道考data driven app，我们今年考的是social network，最后一道是杂糅概念。考概念大部分也是问怎么应用。\n\n这门课复习很痛苦，但是考的时候感觉没有那么痛苦。",
+    "EC5001": "好课！前半段有attendance分数。\n分数构成：attendance + midterm pre + final report + assignment + final exam。Exam占了50%的分数。\n这门课的IS部分占50%，我们出了2道题，都是案例分析，让你用波特五力和BMC分析，这部分比较考英语写作。CS部分会考DTD、XML，然后是概念辨析。这部分老师会划重点，建议一定要去最后一节课，当时老师讲他会考什么题时举的例子全部都考了，好老师！\n\n这门课复习很痛苦，但是考的时候感觉没有那么痛苦。"
+  }
+}

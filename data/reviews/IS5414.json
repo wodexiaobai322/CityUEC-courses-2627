@@ -1,0 +1,21 @@
+{
+  "course_code": "IS5414",
+  "level": "core",
+  "verdict": "核心课 · 注意课堂互动",
+  "summary": "历史评价称课程以 UML 图为主，常有每周小组作业和展示，期末闭卷；教师可能频繁点人回答。2025 SemA 期末为 activity、analysis class、first-cut design class 和 design system sequence diagram 四类画图题，案例正文较长、时间压力明显；不同学期安排可能变化。",
+  "tags": [
+    "核心课",
+    "小组项目",
+    "课堂互动",
+    "UML",
+    "期末闭卷"
+  ],
+  "source_ids": [
+    "ec_summary",
+    "ec_review",
+    "ec_sema_course_review",
+    "ee_mit_24fall_review",
+    "is5414_2025_sema_exam"
+  ],
+  "last_updated": "2026-07-28"
+}

@@ -1,0 +1,18 @@
+{
+  "course_code": "CS5489",
+  "level": "research",
+  "verdict": "学术向",
+  "summary": "机器学习与深度学习覆盖面广，偏应用但工作量较大，历史评价普遍认为作业频繁、考试较难；较适合准备科研或希望系统学习 ML 的同学。",
+  "tags": [
+    "难度较高",
+    "工作量较大",
+    "有回放",
+    "ML / DL"
+  ],
+  "source_ids": [
+    "overview",
+    "cs5489_guide",
+    "cs_ec_sema_review_2"
+  ],
+  "last_updated": "2026-07-28"
+}

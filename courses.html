@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CityU MSEC Semester A 2026/27 课程目录与选课评价">
+    <title>课程库 · MSEC 选课板</title>
+    <link rel="stylesheet" href="assets/styles.css?v=20260729">
+  </head>
+  <body data-page="catalog">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MSEC 选课板首页">
+        <span class="brand-mark">M</span>
+        <span><strong>MSEC 选课板</strong><small>Semester A · 2026/27</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="index.html">课程表</a>
+        <a class="active" href="courses.html">课程库</a>
+        <a class="github-link" href="https://github.com/wodexiaobai322/CityUEC-courses-2627" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上查看项目" title="GitHub 项目页面">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.23c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.47.11-3.05 0 0 .97-.31 3.16 1.18a10.93 10.93 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.4-2.72 5.38-5.3 5.67.42.36.79 1.06.79 2.14v3.18c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/>
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro catalog-intro">
+        <div>
+          <p class="eyebrow">20 门可选课程</p>
+          <h1>从时间之外，再看一层</h1>
+          <p>课表信息来自 CityU 本学期快照；难度、考勤和给分仅汇总本地收集的往届学生经验。</p>
+        </div>
+      </section>
+
+      <section class="catalog-tools" aria-label="课程筛选">
+        <label class="search-box catalog-search">
+          <span class="sr-only">搜索课程</span>
+          <input id="catalog-search" type="search" placeholder="搜索课号、课程名或教师" autocomplete="off">
+        </label>
+        <div class="filter-row" aria-label="课程标签筛选">
+          <button class="filter-pill active" type="button" data-filter="all">全部</button>
+          <button class="filter-pill" type="button" data-filter="core">必修课</button>
+          <button class="filter-pill" type="button" data-filter="strong">优先考虑</button>
+          <button class="filter-pill" type="button" data-filter="no-attendance">无考勤</button>
+          <button class="filter-pill" type="button" data-filter="no-final">无期末考</button>
+        </div>
+        <p id="catalog-result-count" class="result-count"></p>
+      </section>
+
+      <section id="catalog-grid" class="catalog-grid" aria-live="polite"></section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="assets/shared.js?v=20260728"></script>
+    <script src="assets/catalog.js?v=2026072802"></script>
+  </body>
+</html>

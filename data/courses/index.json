@@ -1,0 +1,378 @@
+{
+  "programme": "MSEC4",
+  "semester": "Semester A 2026/27",
+  "schedule_as_of": "2026-07-28 16:54 Asia/Shanghai",
+  "graduation_credit_units": 33,
+  "requirement_credit_units": {
+    "core": 15,
+    "electives": 18
+  },
+  "source_url": "https://banweb.cityu.edu.hk/pls/PROD/hwscrssh_cityu.P_GetCrse",
+  "notes": [
+    "Availability and capacity are a snapshot from the schedule timestamp and may change.",
+    "WEB=N means the section is listed but is not available for normal web registration; contact the programme or academic unit for registration arrangements.",
+    "Zero-credit section components are retained because some courses require registration in both lecture and tutorial components."
+  ],
+  "courses": [
+    {
+      "code": "AC5511",
+      "requirement_type": "elective",
+      "programme_title": "Financial and Management Accounting",
+      "schedule_title": "Financial and Management Accounting",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "477",
+        "capacity": "480",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "AC5803",
+      "requirement_type": "elective",
+      "programme_title": "Financial Statement Analysis in Global Context",
+      "schedule_title": "Financial Statement Analysis in Global Context",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "AC5815 AC5870",
+      "summary": {
+        "web": "Y",
+        "available": "255",
+        "capacity": "255",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "CS5187",
+      "requirement_type": "elective",
+      "programme_title": "Vision and Image",
+      "schedule_title": "Vision and Image",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334 or CS4335",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "345",
+        "capacity": "345",
+        "medium": "English"
+      },
+      "section_count": 4
+    },
+    {
+      "code": "CS5222",
+      "requirement_type": "elective",
+      "programme_title": "Computer Networks and Internets",
+      "schedule_title": "Computer Networks and Internets",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "505",
+        "capacity": "505",
+        "medium": "English"
+      },
+      "section_count": 4
+    },
+    {
+      "code": "CS5285",
+      "requirement_type": "core",
+      "programme_title": "Information Security for eCommerce",
+      "schedule_title": "Introduction to Cybersecurity",
+      "title_changed": true,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "550",
+        "capacity": "550",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "CS5294",
+      "requirement_type": "elective",
+      "programme_title": "Information Security Technology Management",
+      "schedule_title": "Information Security Technology Management",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "224",
+        "capacity": "224",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "CS5481",
+      "requirement_type": "elective",
+      "programme_title": "Data Engineering",
+      "schedule_title": "Data Engineering",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS2312",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "300",
+        "capacity": "300",
+        "medium": "English"
+      },
+      "section_count": 4
+    },
+    {
+      "code": "CS5486",
+      "requirement_type": "elective",
+      "programme_title": "Intelligent Systems",
+      "schedule_title": "Intelligent Systems",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS2468 or CS3334",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "260",
+        "capacity": "260",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "CS5488",
+      "requirement_type": "elective",
+      "programme_title": "Big Data Algorithms and Techniques",
+      "schedule_title": "Big Data Algorithms and Techniques",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3402 or CS5481",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "156",
+        "capacity": "156",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "CS5489",
+      "requirement_type": "elective",
+      "programme_title": "Machine Learning: Algorithms and Applications",
+      "schedule_title": "Machine Learning: Algorithms and Applications",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "376",
+        "capacity": "376",
+        "medium": "English"
+      },
+      "section_count": 6
+    },
+    {
+      "code": "CS6382",
+      "requirement_type": "elective",
+      "programme_title": "Algorithm Analysis and Game Theory",
+      "schedule_title": "Algorithm Analysis and Game Theory",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334 and (CS2402 or MA2185)",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "190",
+        "capacity": "190",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "EC5001",
+      "requirement_type": "core",
+      "programme_title": "Introduction to eCommerce",
+      "schedule_title": "Introduction to eCommerce",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC/CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "300",
+        "capacity": "300",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "IS5414",
+      "requirement_type": "core",
+      "programme_title": "Analysis and Design of ecommerce Systems",
+      "schedule_title": "Analysis and Design of ecommerce Systems",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "N",
+        "available": "236",
+        "capacity": "236",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "IS5540",
+      "requirement_type": "elective",
+      "programme_title": "Project Management and Quality Assurance",
+      "schedule_title": "Project Management and Quality Assurance",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "FB5223 FB5223A FB5223B FB5223C",
+      "summary": {
+        "web": "Y",
+        "available": "313",
+        "capacity": "313",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "IS5740",
+      "requirement_type": "elective",
+      "programme_title": "Management Support and Business Intelligence Systems",
+      "schedule_title": "Management Support and Business Intelligence Systems",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "530",
+        "capacity": "530",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "IS6335",
+      "requirement_type": "elective",
+      "programme_title": "Data Visualization",
+      "schedule_title": "Data Visualization",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "700",
+        "capacity": "700",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "IS6400",
+      "requirement_type": "elective",
+      "programme_title": "Business Data Analytics",
+      "schedule_title": "Business Data Analytics",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "510",
+        "capacity": "510",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "IS6523",
+      "requirement_type": "elective",
+      "programme_title": "Information Systems Infrastructure and Security Management",
+      "schedule_title": "Information Systems Infrastructure and Security Management",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "220",
+        "capacity": "220",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "LW5962",
+      "requirement_type": "elective",
+      "programme_title": "Law Relating to Business and Companies",
+      "schedule_title": "Law Relating to Business and Companies",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "SLW",
+      "prerequisites": "Nil",
+      "exclusive_course": "LW5924 LW5942",
+      "summary": {
+        "web": "Y",
+        "available": "730",
+        "capacity": "735",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "MKT5644",
+      "requirement_type": "elective",
+      "programme_title": "Digital Marketing",
+      "schedule_title": "Digital Marketing",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "240",
+        "capacity": "240",
+        "medium": "English"
+      },
+      "section_count": 1
+    }
+  ]
+}

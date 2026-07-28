@@ -1,0 +1,18 @@
+{
+  "course_code": "IS5740",
+  "level": "good",
+  "verdict": "方向匹配可选",
+  "summary": "多份历史经验认为课程从基础数据分析讲到 SAS Miner 实操，对零基础较友好；常见考核包含每周作业与 quiz、小组数据分析和展示，以及开卷期末，整体口碑较好。",
+  "tags": [
+    "数据分析",
+    "SAS Miner",
+    "零基础友好",
+    "历史期末开卷"
+  ],
+  "source_ids": [
+    "overview",
+    "ec_sema_course_review",
+    "dtti_is5740_review"
+  ],
+  "last_updated": "2026-07-28"
+}

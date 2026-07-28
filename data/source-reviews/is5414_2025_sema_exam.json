@@ -1,0 +1,6 @@
+{
+  "source_id": "is5414_2025_sema_exam",
+  "course_reviews": {
+    "IS5414": "关于题型：如果你见过 IS5411 2020 年的期末试卷的话，就好说了，因为题型跟那套试卷一模一样。第一题两个 activity diagram（附带一个 intermediate description，我后面答题全看这个了，正文几乎没看）；第二问 analysis class diagram，第三问 first-cut design class diagram，第四问 design system sequence diagram。其中后两问的 activity 会选择第一问要画的两个 activity 中的一个。\n\n关于难度：第一问由于有了 intermediate description（而非 use case diagram），不用分析就能直接照着画，理解难度上还是降了一些；但是由于正文将近 4 页半，很考验大家的阅读能力，尤其是后面三问。另外据同学反馈，画第一题普遍花了 1 个小时左右，因为 description 的确很多。\n\n关于题材：这次分析的内容是香港一个外卖软件，题目主要让分析两个 activity，分别是用户在平台上点餐，与外卖店家在平台上接单。正文还有很多内容，没细看，不过应该都是干扰项，考场上想全部读完不是很可行的样子。"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "crn": "10239",
+    "section": "C61",
+    "credits": 3,
+    "web": "Y",
+    "available": "300",
+    "capacity": "300",
+    "date": "31/08/2026 - 28/11/2026",
+    "day": "W",
+    "time": "19:00 - 21:50",
+    "building": "BOC",
+    "room": "LT401",
+    "instructor": "LEE Ka Chun K., BANDYOPADHYAY R.",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS2, MSCS3, MSEC4"
+    ]
+  }
+]

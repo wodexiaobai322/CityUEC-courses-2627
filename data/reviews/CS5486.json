@@ -1,0 +1,18 @@
+{
+  "course_code": "CS5486",
+  "level": "caution",
+  "verdict": "谨慎选择",
+  "summary": "历史评价认为数学推导较多、课件体量大，考试重点不够明确。对神经网络基础和线性代数不熟悉时压力可能较高。",
+  "tags": [
+    "难度较高",
+    "数学推导",
+    "MATLAB",
+    "无项目"
+  ],
+  "source_ids": [
+    "overview",
+    "sem_b_review",
+    "cs5486_guide"
+  ],
+  "last_updated": "2026-07-28"
+}

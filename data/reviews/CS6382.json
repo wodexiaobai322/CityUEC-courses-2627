@@ -1,0 +1,17 @@
+{
+  "course_code": "CS6382",
+  "level": "research",
+  "verdict": "学术向",
+  "summary": "算法分析与博弈论，先修要求较明确。少量历史评价认为难度偏高，适合有算法和数学基础、目标偏学术的同学。",
+  "tags": [
+    "难度较高",
+    "算法",
+    "博弈论",
+    "先修较强"
+  ],
+  "source_ids": [
+    "overview",
+    "cs6382_guide"
+  ],
+  "last_updated": "2026-07-28"
+}
