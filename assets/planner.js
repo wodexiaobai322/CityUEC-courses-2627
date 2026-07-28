@@ -45,7 +45,7 @@
     }
 
     listElement.innerHTML = filtered.map((course) => {
-      const rec = MSEC.getRecommendation(course.code);
+      const rec = MSEC.getRecommendation(course);
       const isAdded = Boolean(selections[course.code]);
       const primaries = course.eligible_sections.filter((item) => Number(item.credits) > 0);
       const scheduleText = primaries.map((item) => `${MSEC.DAY_NAMES[item.day]} ${item.time}`).join(" / ");
@@ -60,9 +60,13 @@
             <a class="course-title-link" href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.programme_title)}</a>
             <div class="course-meta"><span>${course.credits} 学分</span><span>${primaries.length} 个主课班次</span></div>
             <div class="course-schedule" title="${MSEC.escapeHtml(scheduleText)}">${MSEC.escapeHtml(scheduleText)}</div>
+            <div class="course-preview" aria-label="${MSEC.escapeHtml(course.code)} 课程预览">
+              <p>${MSEC.escapeHtml(rec.summary)}</p>
+              <div class="course-preview-tags">${rec.tags.slice(0, 3).map((tag) => `<span>${MSEC.escapeHtml(tag)}</span>`).join("") || `<span>${MSEC.escapeHtml(rec.verdict)}</span>`}</div>
+            </div>
             ${primaries.length > 1 ? `<label class="quick-section-picker"><span>选择时间</span><select data-quick-section="${MSEC.escapeHtml(course.code)}" aria-label="选择 ${MSEC.escapeHtml(course.code)} 上课时间">${sectionOptions(primaries, selectedPrimary || MSEC.sectionKey(primaries[0]))}</select></label>` : ""}
           </div>
-          <button class="add-course ${isAdded ? "is-added" : ""}" type="button" data-code="${MSEC.escapeHtml(course.code)}" aria-label="${isAdded ? "移除" : "加入"} ${MSEC.escapeHtml(course.code)}">${isAdded ? "✓" : "+"}</button>
+          ${isAdded ? `<span class="add-course is-added" aria-label="${MSEC.escapeHtml(course.code)} 已在课表">✓</span>` : `<button class="add-course" type="button" data-code="${MSEC.escapeHtml(course.code)}" aria-label="加入 ${MSEC.escapeHtml(course.code)}">+</button>`}
         </article>`;
     }).join("");
   }
@@ -90,7 +94,6 @@
         <article class="selected-course">
           <div class="selected-course-head">
             <div><a href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.code)}</a><small>${MSEC.escapeHtml(course.programme_title)}</small></div>
-            <button class="remove-course" type="button" data-remove="${MSEC.escapeHtml(course.code)}" aria-label="移除 ${MSEC.escapeHtml(course.code)}">×</button>
           </div>
           <div class="section-selects">
             <label>主课<select data-code="${MSEC.escapeHtml(course.code)}" data-kind="primary">${sectionOptions(primaries, selected.primaryCrn)}</select></label>
@@ -104,13 +107,13 @@
     const selectedCourses = courses.filter((course) => selections[course.code]);
     const container = document.getElementById("selected-chips");
     if (!selectedCourses.length) {
-      container.innerHTML = '<span class="selected-chips-empty">加入课程后，可在这里单独删除</span>';
+      container.innerHTML = '<span class="selected-chips-empty">加入课程后，可点击课表块查看详情</span>';
       return;
     }
     container.innerHTML = selectedCourses.map((course) => `
       <span class="selected-chip">
         <a href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.code)}</a>
-        <button type="button" data-chip-remove="${MSEC.escapeHtml(course.code)}" aria-label="从课表删除 ${MSEC.escapeHtml(course.code)}">×</button>
+        <span aria-hidden="true">·</span>
       </span>`).join("");
   }
 
@@ -186,17 +189,19 @@
         const room = [event.section.building, event.section.room].filter(Boolean).join(" ");
         const recommendation = MSEC.getRecommendation(event.course);
         const tooltipTags = recommendation.tags.slice(0, 3).map((tag) => `<span class="event-tooltip-tag">${MSEC.escapeHtml(tag)}</span>`).join("");
-        return `<button class="course-event ${event.conflict ? "is-conflict" : ""} ${event.start >= 19 * 60 ? "tooltip-up" : ""} ${event.section.day === "F" ? "tooltip-left" : ""}" type="button"
+        return `<div class="course-event ${event.conflict ? "is-conflict" : ""} ${event.start >= 19 * 60 ? "tooltip-up" : ""} ${event.section.day === "F" ? "tooltip-left" : ""}" role="button" tabindex="0"
           data-event-code="${MSEC.escapeHtml(event.course.code)}"
           aria-label="查看 ${MSEC.escapeHtml(event.course.code)} 详情：${MSEC.escapeHtml(recommendation.verdict)}"
-          title="${MSEC.escapeHtml(`${event.course.code} ${event.course.programme_title} · ${MSEC.DAY_NAMES[event.section.day]} ${event.section.time} · ${recommendation.verdict}`)}"
           style="top:${top}px;height:${height}px;left:calc(${left}% + 3px);width:calc(${width}% - 6px);--event-bg:${event.color[0]};--event-accent:${event.color[1]};--event-ink:${event.color[2]}">
           <span class="event-label"><strong>${MSEC.escapeHtml(event.course.code)} · ${MSEC.escapeHtml(event.section.section)}</strong>
             <span>${MSEC.escapeHtml(event.section.time)}</span>
             <span>${MSEC.escapeHtml(room)}</span>
           </span>
-          <span class="event-tooltip" role="tooltip"><strong>${MSEC.escapeHtml(event.course.programme_title)}</strong><span>${MSEC.escapeHtml(MSEC.DAY_NAMES[event.section.day])} · ${MSEC.escapeHtml(event.section.time)}</span><span>${MSEC.escapeHtml(room || "地点待定")}</span><span class="event-tooltip-tags">${tooltipTags || `<span class="event-tooltip-tag">${MSEC.escapeHtml(recommendation.verdict)}</span>`}</span></span>
-        </button>`;
+          <span class="event-overlay" role="tooltip">
+            <span class="event-overlay-content"><strong>${MSEC.escapeHtml(event.course.programme_title)}</strong><span>${MSEC.escapeHtml(MSEC.DAY_NAMES[event.section.day])} · ${MSEC.escapeHtml(event.section.time)}</span><span>${MSEC.escapeHtml(room || "地点待定")}</span><span class="event-tooltip-tags">${tooltipTags || `<span class="event-tooltip-tag">${MSEC.escapeHtml(recommendation.verdict)}</span>`}</span></span>
+            <span class="event-overlay-actions"><a href="course.html?code=${encodeURIComponent(event.course.code)}" data-event-link>详情</a><button type="button" data-event-remove="${MSEC.escapeHtml(event.course.code)}">删除</button></span>
+          </span>
+        </div>`;
       }).join("");
       return `<div class="day-column" data-day-column="${day}">${blocks}</div>`;
     }).join("");
@@ -300,16 +305,6 @@
       MSEC.showToast(`已切换 ${course.code} 班次`);
     });
 
-    selectedListElement.addEventListener("click", (event) => {
-      const button = event.target.closest("[data-remove]");
-      if (button) toggleCourse(button.dataset.remove);
-    });
-
-    document.getElementById("selected-chips").addEventListener("click", (event) => {
-      const button = event.target.closest("[data-chip-remove]");
-      if (button) toggleCourse(button.dataset.chipRemove);
-    });
-
     selectedListElement.addEventListener("change", (event) => {
       const select = event.target.closest("select[data-code]");
       if (!select) return;
@@ -325,8 +320,23 @@
     });
 
     document.getElementById("day-columns").addEventListener("click", (event) => {
+      const removeButton = event.target.closest("[data-event-remove]");
+      if (removeButton) {
+        event.stopPropagation();
+        toggleCourse(removeButton.dataset.eventRemove);
+        return;
+      }
+      if (event.target.closest("[data-event-link]")) return;
       const block = event.target.closest("[data-event-code]");
       if (block) window.location.href = `course.html?code=${encodeURIComponent(block.dataset.eventCode)}`;
+    });
+
+    document.getElementById("day-columns").addEventListener("keydown", (event) => {
+      const block = event.target.closest("[data-event-code]");
+      if (!block || (event.key !== "Enter" && event.key !== " ")) return;
+      if (event.target.closest("[data-event-remove]") || event.target.closest("[data-event-link]")) return;
+      event.preventDefault();
+      window.location.href = `course.html?code=${encodeURIComponent(block.dataset.eventCode)}`;
     });
 
     document.getElementById("clear-selection").addEventListener("click", () => {

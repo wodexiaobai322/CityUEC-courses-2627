@@ -72,6 +72,12 @@ foreach ($htmlFile in $htmlFiles) {
 Assert-Check (Test-Path (Join-Path $projectRoot '.github/workflows/pages.yml')) '缺少 GitHub Pages 部署工作流'
 Assert-Check (Test-Path (Join-Path $projectRoot 'data/raw/choice.txt')) '缺少原始 choice.txt 副本'
 
+$plannerScript = Get-Content -Raw (Join-Path $projectRoot 'assets/planner.js')
+Assert-Check ($plannerScript -match 'class="course-preview"') '左侧课程缺少悬停预览内容'
+Assert-Check ($plannerScript -match 'class="event-overlay-actions"') '右侧课表缺少悬停操作层'
+Assert-Check ($plannerScript -match 'data-event-remove=') '右侧课表缺少单课删除入口'
+Assert-Check ($plannerScript -notmatch 'data-remove=') '左侧已选面板不应包含删除入口'
+
 if ($failures.Count -gt 0) {
     $failures | ForEach-Object { Write-Error $_ }
     exit 1

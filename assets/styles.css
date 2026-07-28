@@ -324,11 +324,17 @@ main {
 }
 
 .course-row {
+  position: relative;
   display: grid;
   grid-template-columns: 1fr 32px;
   gap: 10px;
   padding: 13px 2px;
   border-top: 1px solid var(--line);
+}
+
+.course-row:hover,
+.course-row:focus-within {
+  z-index: 15;
 }
 
 .course-row:first-child {
@@ -389,6 +395,49 @@ main {
   line-height: 1.55;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
+}
+
+.course-preview {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% - 6px);
+  right: 36px;
+  left: 0;
+  display: none;
+  padding: 11px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  background: white;
+  color: var(--ink);
+  box-shadow: 0 10px 24px rgba(25, 48, 39, 0.15);
+}
+
+.course-row:hover .course-preview,
+.course-row:focus-within .course-preview {
+  display: block;
+}
+
+.course-preview p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.course-preview-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.course-preview-tags span {
+  padding: 3px 6px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--green-deep);
+  font-size: 9px;
+  font-weight: 700;
 }
 
 .quick-section-picker {
@@ -841,7 +890,7 @@ main {
   line-height: 1.25;
 }
 
-.event-tooltip {
+.event-overlay {
   position: absolute;
   z-index: 30;
   top: calc(100% + 8px);
@@ -858,38 +907,39 @@ main {
   text-align: left;
   white-space: normal;
   box-shadow: 0 10px 25px rgba(25, 48, 39, 0.17);
-  pointer-events: none;
+  pointer-events: auto;
 }
 
-.course-event:hover .event-tooltip,
-.course-event:focus-visible .event-tooltip {
+.course-event:hover .event-overlay,
+.course-event:focus-within .event-overlay {
   display: block;
 }
 
-.course-event.tooltip-up .event-tooltip {
+.course-event.tooltip-up .event-overlay {
   top: auto;
   bottom: calc(100% + 8px);
 }
 
-.course-event.tooltip-left .event-tooltip {
+.course-event.tooltip-left .event-overlay {
   right: -4px;
   left: auto;
 }
 
-.event-tooltip strong,
-.event-tooltip > span {
+.event-overlay-content,
+.event-overlay-content strong,
+.event-overlay-content > span {
   display: block;
   overflow: visible;
   text-overflow: clip;
   white-space: normal;
 }
 
-.event-tooltip strong {
+.event-overlay-content strong {
   font-size: 12px;
   line-height: 1.4;
 }
 
-.event-tooltip > span:not(.event-tooltip-tags) {
+.event-overlay-content > span:not(.event-tooltip-tags) {
   margin-top: 4px;
   color: var(--muted);
   font-size: 10px;
@@ -912,6 +962,43 @@ main {
   color: var(--green-deep) !important;
   font-size: 9px !important;
   line-height: 1.2 !important;
+}
+
+.event-overlay-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.event-overlay-actions a,
+.event-overlay-actions button {
+  min-height: 27px;
+  padding: 5px 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: 5px;
+  background: white;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.event-overlay-actions a {
+  color: var(--green-deep);
+}
+
+.event-overlay-actions a:hover {
+  border-color: var(--green);
+  background: var(--mint);
+}
+
+.event-overlay-actions button {
+  color: var(--red);
+}
+
+.event-overlay-actions button:hover {
+  border-color: var(--red);
+  background: var(--red-soft);
 }
 
 .empty-timetable {
