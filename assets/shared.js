@@ -23,14 +23,25 @@
       courseDataPromise = Promise.all([
         getJson("data/courses/index.json"),
         getJson("data/sources.json")
-      ]).then(([index, sources]) => Promise.all(index.courses.map((course) => Promise.all([
-        getJson(`data/sections/${encodeURIComponent(course.code)}.json`),
-        getJson(`data/reviews/${encodeURIComponent(course.code)}.json`)
-      ]).then(([eligibleSections, recommendation]) => ({
-        ...course,
-        eligible_sections: eligibleSections,
-        recommendation
-      })))).then((courses) => ({ ...index, sources, courses })));
+      ]).then(([index, sources]) => Promise.all([
+        Promise.all(index.courses.map((course) => Promise.all([
+          getJson(`data/sections/${encodeURIComponent(course.code)}.json`),
+          getJson(`data/reviews/${encodeURIComponent(course.code)}.json`)
+        ]).then(([eligibleSections, recommendation]) => ({
+          ...course,
+          eligible_sections: eligibleSections,
+          recommendation
+        })))),
+        Promise.all(Object.keys(sources).map((sourceId) =>
+          getJson(`data/source-reviews/${encodeURIComponent(sourceId)}.json`)
+            .then((sourceReview) => [sourceId, sourceReview])
+        ))
+      ]).then(([courses, sourceReviewEntries]) => ({
+        ...index,
+        sources,
+        sourceReviews: Object.fromEntries(sourceReviewEntries),
+        courses
+      })));
     }
     return courseDataPromise;
   }

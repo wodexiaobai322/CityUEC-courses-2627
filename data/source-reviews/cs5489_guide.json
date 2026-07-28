@@ -1,0 +1,6 @@
+{
+  "source_id": "cs5489_guide",
+  "course_reviews": {
+    "CS5489": "教授：4/5\n难度：5/5\n分数构成：tutorial、assignment、midterm、final、project。\n\nSemA比较难的一门课，内容涵盖机器学习方法、神经网络等等。tutorial每节课后都有，每次耗费半小时到三小时不等；assignment共两个；project和assignment类似。assignment按照要求做就会有高分，几乎都是tutorial中做过的，不需要太多创新；midterm和final都难，需要对课里的概念和应用理解透彻，但考察原理和开放题很少，比如问GAN的结构和原理，课上会讲。教授语速也比较快，内容多。学期最后几节课神经网络尤其难，好在final也就考一道题。（reading week一共6天，这门课复习了4天，复习起来有点煎熬。）\n\n虽然这门课很难，但是我感觉是很有用的一门课，和SemB的NLP、Data Mining一样可以扩展知识广度，学完我感觉大受裨益。"
+  }
+}

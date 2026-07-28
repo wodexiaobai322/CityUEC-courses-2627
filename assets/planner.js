@@ -361,7 +361,6 @@
 
   MSEC.loadCourseData().then((data) => {
     courses = data.courses;
-    document.getElementById("available-count").textContent = courses.length;
     renderTimeAxis();
     bindEvents();
     renderAll();

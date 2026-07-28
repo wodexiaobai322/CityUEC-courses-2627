@@ -19,6 +19,7 @@ function Assert-Check {
 
 $dataPath = Join-Path $projectRoot 'data/courses/index.json'
 $sourcesPath = Join-Path $projectRoot 'data/sources.json'
+$sourceReviewsDir = Join-Path $projectRoot 'data/source-reviews'
 $data = Get-Content -Raw $dataPath | ConvertFrom-Json -Depth 20
 $sources = Get-Content -Raw $sourcesPath | ConvertFrom-Json -Depth 20
 $courses = @($data.courses)
@@ -29,6 +30,18 @@ Assert-Check ([bool]$data.source_url) '缺少官方课表来源链接'
 
 $validDays = @('M', 'T', 'W', 'R', 'F')
 $allCrns = [System.Collections.Generic.List[string]]::new()
+$sourceReviewDocuments = @{}
+foreach ($sourceProperty in $sources.PSObject.Properties) {
+    $sourceId = $sourceProperty.Name
+    $sourceReviewPath = Join-Path $sourceReviewsDir "$sourceId.json"
+    Assert-Check (Test-Path $sourceReviewPath) "来源 $sourceId 缺少课程原文摘录文件"
+    if (Test-Path $sourceReviewPath) {
+        $sourceReviewDocument = Get-Content -Raw $sourceReviewPath | ConvertFrom-Json -Depth 20
+        Assert-Check ($sourceReviewDocument.source_id -eq $sourceId) "来源 $sourceId 的摘录文件 source_id 不一致"
+        $sourceReviewDocuments[$sourceId] = $sourceReviewDocument
+    }
+}
+
 foreach ($course in $courses) {
     $sectionPath = Join-Path $projectRoot "data/sections/$($course.code).json"
     $reviewPath = Join-Path $projectRoot "data/reviews/$($course.code).json"
@@ -41,6 +54,13 @@ foreach ($course in $courses) {
     Assert-Check ($review.course_code -eq $course.code) "$($course.code) 评价文件课号不一致"
     foreach ($sourceId in @($review.source_ids)) {
         Assert-Check ($null -ne $sources.PSObject.Properties[$sourceId]) "$($course.code) 引用了不存在的来源 $sourceId"
+        $sourceReviewDocument = $sourceReviewDocuments[$sourceId]
+        $courseReviewProperty = if ($null -ne $sourceReviewDocument) {
+            $sourceReviewDocument.course_reviews.PSObject.Properties[$course.code]
+        } else {
+            $null
+        }
+        Assert-Check ($null -ne $courseReviewProperty -and [bool]$courseReviewProperty.Value) "$($course.code) 在来源 $sourceId 中缺少对应的原文摘录"
     }
     Assert-Check (($sections | Where-Object { [int]$_.credits -gt 0 }).Count -gt 0) "$($course.code) 缺少主课班次"
 
@@ -74,6 +94,7 @@ Assert-Check (Test-Path (Join-Path $projectRoot 'data/raw/choice.txt')) '缺少�
 
 $plannerScript = Get-Content -Raw (Join-Path $projectRoot 'assets/planner.js')
 $plannerHtml = Get-Content -Raw (Join-Path $projectRoot 'index.html')
+$courseScript = Get-Content -Raw (Join-Path $projectRoot 'assets/course.js')
 Assert-Check ($plannerScript -match 'class="course-preview"') '左侧课程缺少悬停预览内容'
 Assert-Check ($plannerScript -match 'class="event-overlay-actions"') '右侧课表缺少悬停操作层'
 Assert-Check ($plannerScript -match 'data-event-remove=') '右侧课表缺少单课删除入口'
@@ -81,6 +102,9 @@ Assert-Check ($plannerScript -notmatch 'data-remove=') '左侧已选面板不应
 Assert-Check ($plannerHtml -match 'data-day-filter="M"' -and $plannerHtml -match 'data-day-filter="F"') '左侧缺少完整的星期筛选控件'
 Assert-Check ($plannerScript -match 'primaryDays\.includes\(activeDay\)') '星期筛选未覆盖课程的全部主课班次'
 Assert-Check ($plannerScript -match 'primaries\.map\(\(item\) =>') '课程行未保留全部可选日期显示'
+Assert-Check ($courseScript -match 'data/source-reviews/' -or (Get-Content -Raw (Join-Path $projectRoot 'assets/shared.js')) -match 'data/source-reviews/') '课程详情未加载来源原文摘录'
+Assert-Check ($courseScript.IndexOf('<h2>可选班次</h2>') -lt $courseScript.IndexOf('<h2>原始来源与评价原文</h2>')) '原始来源板块必须位于可选班次下方'
+Assert-Check ($courseScript -match 'source\.review') '学生来源未展示课程对应的原文摘录'
 
 if ($failures.Count -gt 0) {
     $failures | ForEach-Object { Write-Error $_ }

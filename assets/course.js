@@ -11,7 +11,16 @@
   function renderCourse(data, course) {
     const rec = MSEC.getRecommendation(course);
     const sourceStore = data.sources || {};
-    const sources = (rec.source_ids || rec.sourceIds || []).map((id) => sourceStore[id]).filter(Boolean);
+    const sourceReviewStore = data.sourceReviews || {};
+    const sources = (rec.source_ids || rec.sourceIds || []).map((id) => {
+      const source = sourceStore[id];
+      if (!source) return null;
+      return {
+        ...source,
+        id,
+        review: sourceReviewStore[id]?.course_reviews?.[course.code] || ""
+      };
+    }).filter(Boolean);
     const selections = MSEC.getStoredSelections();
     const isAdded = Boolean(selections[course.code]);
     const instructors = [...new Set(course.eligible_sections.map((section) => section.instructor).filter(Boolean))].join("；");
@@ -75,28 +84,29 @@
               </table>
             </div>
           </section>
-        </div>
 
-        <aside class="detail-aside">
-          <section class="detail-section">
-            <h2>原始来源</h2>
-            <div class="source-list">
-              <a class="source-item" href="${MSEC.escapeHtml(data.source_url)}" target="_blank" rel="noreferrer">
-                <strong>CityU Class Schedule</strong>
-                <span>官方课表 · 新窗口打开</span>
-                <p>课程班次、时间、教师、名额与注册限制的原始查询入口。</p>
-              </a>
-              ${sources.map((source) => `
-                <a class="source-item" href="${MSEC.escapeHtml(source.url)}" target="_blank" rel="noreferrer">
-                  <strong>${MSEC.escapeHtml(source.title)}</strong>
-                  <span>${MSEC.escapeHtml(source.platform)} · 学生经验</span>
-                  <p>${MSEC.escapeHtml(source.note)}</p>
-                </a>`).join("")}
-              ${sources.length ? "" : '<div class="notice">除官方课表外，本地资料暂未找到可核对的学生评价来源。</div>'}
-            </div>
+          <section class="detail-section source-section">
+            <h2>原始来源与评价原文</h2>
+            <p class="source-section-intro">以下内容按课程从原始帖子中摘录，保留原作者信息与措辞，仅整理换行和标点；无关课程、话题标签和无关评论未收录。</p>
+            <a class="source-item official-source" href="${MSEC.escapeHtml(data.source_url)}" target="_blank" rel="noreferrer">
+              <strong>CityU Class Schedule</strong>
+              <span>官方课表 · 新窗口打开</span>
+              <p>课程班次、时间、教师、名额与注册限制的原始查询入口。</p>
+            </a>
+            ${sources.length ? `<div class="source-list">${sources.map((source) => `
+              <article class="source-review">
+                <div class="source-review-header">
+                  <div>
+                    <strong>${MSEC.escapeHtml(source.title)}</strong>
+                    <span>${MSEC.escapeHtml(source.platform)} · 学生经验</span>
+                  </div>
+                  <a class="source-review-link" href="${MSEC.escapeHtml(source.url)}" target="_blank" rel="noreferrer">查看原文</a>
+                </div>
+                <p>${MSEC.escapeHtml(source.review)}</p>
+              </article>`).join("")}</div>` : '<div class="notice source-empty">除官方课表外，本地资料暂未找到可核对的学生评价来源。</div>'}
+            <div class="notice source-notice"><strong>阅读提示：</strong>学生经验对应往届课程，考核方式、教师与难度可能变化。当前班次事实来自 2026-07-28 的课表快照。</div>
           </section>
-          <div class="notice"><strong>阅读提示：</strong>学生经验对应往届课程，考核方式、教师与难度可能变化。当前班次事实来自 2026-07-28 的课表快照。</div>
-        </aside>
+        </div>
       </div>`;
 
     document.getElementById("detail-add").addEventListener("click", () => {

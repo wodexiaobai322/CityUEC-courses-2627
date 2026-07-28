@@ -1302,9 +1302,6 @@ main {
 }
 
 .detail-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.75fr);
-  gap: 44px;
   padding-top: 36px;
 }
 
@@ -1312,8 +1309,7 @@ main {
   margin-bottom: 40px;
 }
 
-.detail-section h2,
-.detail-aside h2 {
+.detail-section h2 {
   margin: 0 0 16px;
   font-size: 17px;
   letter-spacing: 0;
@@ -1441,7 +1437,8 @@ main {
 
 .source-list {
   display: grid;
-  gap: 10px;
+  gap: 14px;
+  margin-top: 14px;
 }
 
 .source-item {
@@ -1478,8 +1475,74 @@ main {
   line-height: 1.6;
 }
 
-.detail-aside {
-  align-self: start;
+.source-section-intro {
+  max-width: 760px;
+  margin: -6px 0 16px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.official-source {
+  background: #fbfcfb;
+}
+
+.source-review {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: white;
+}
+
+.source-review-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--line);
+}
+
+.source-review-header strong,
+.source-review-header span {
+  display: block;
+}
+
+.source-review-header strong {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.source-review-header span {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.source-review-link {
+  flex: 0 0 auto;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.source-review-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.source-review > p {
+  margin: 14px 0 0;
+  color: #435049;
+  font-size: 12px;
+  line-height: 1.85;
+  white-space: pre-line;
+}
+
+.source-notice,
+.source-empty {
+  margin-top: 14px;
 }
 
 .notice {
@@ -1643,6 +1706,16 @@ main {
   .detail-layout {
     gap: 10px;
   }
+
+  .source-review-header {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .source-review-link {
+    align-self: flex-start;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1656,7 +1729,7 @@ main {
 
   .intro-stats {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .intro-stats div {
