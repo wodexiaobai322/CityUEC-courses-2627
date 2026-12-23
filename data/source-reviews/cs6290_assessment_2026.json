@@ -1,0 +1,6 @@
+{
+  "source_id": "cs6290_assessment_2026",
+  "course_reviews": {
+    "CS6290": "首先这个课程会在 semester b 和 summer term 开课，授课的老师人也比较nice，比较推崇你在课程中使用 AI 进行辅助学习（会教 spec development 开发项目\n\n其次课程的平时分有：\n- 四次 paper 阅读 占比 20%\n- 四次随堂 quiz 占比20%\n- 小组项目 20%\n\n期末考试开卷，可带两张A4手写笔记。占比40%\n\n考试内容回忆大概如下：\n\n五个部分\n第一部分是 十道概念题 每个3分\ncommon input ownership and pay join\nNothing at stake problem\nOver collateralization\nHow to defense sandwich attack\nMPC ceremony\nCasper FFG slashing\ntrusted setup\n\n第二部分 monero 概念及理解\n四个小问\n\n第三部 AMM 概念及计算 15分\n1.AMM definition and compare to ordered book exchange\n2.calculuatio\n3.impermanent loss\n\n第四部分是consensus\n首先是Pos比Pow的三个优势\n\n第五部分是rollup这块\nOptimistic rollup and ZK rollup 优劣势\nzcash 的zkp主要的技术实现的困难是什么\n使用这个之后能不能防MEV\n\n总体来即使是0基础 考前把PoS/AMM/Rollup/Ethurerm这块的知识理解清楚混个及格没有问题"
+  }
+}

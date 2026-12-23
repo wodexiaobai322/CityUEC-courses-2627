@@ -156,10 +156,12 @@
     "note": "涉及 CS5296、CS5483、CS5489、CS5491 与 CS6493 的考核构成、考试内容和个人体验。"
   },
   "cs_course_feedback_6": {
-    "title": "CityU CS 选课血泪史 6",
-    "url": "https://xhslink.com/o/AjeuvWMIAa",
+    "title": "CityU CS 选课血泪史6️⃣",
+    "url": "https://www.xiaohongshu.com/explore/68a5b6d5000000001d00171a",
     "platform": "小红书",
-    "note": "涉及 CS5483 与 CS6290 的课堂、作业、项目和考试体验。"
+    "note": "涉及 CS5483 与 CS6290 的课堂、作业、项目和考试体验。",
+    "author": "别叫我姐妹了Orz",
+    "published_at": "2025-08-20"
   },
   "bda_iam_semb_review": {
     "title": "港城 BDA-IAM 英语垃圾测评版（下）",
@@ -280,5 +282,37 @@
     "note": "数据挖掘的每周练习、项目组队和机考检查机制。",
     "author": "Elona",
     "published_at": "2026-08-06"
+  },
+  "cs6290_summer_2025": {
+    "title": "Cityu Msc CS St 课程评价",
+    "url": "https://www.xiaohongshu.com/explore/68a545a7000000001c030804",
+    "platform": "小红书",
+    "note": "2025 暑期的授课节奏、阅读测验、四人项目和闭卷期末。",
+    "author": "Restraint丶",
+    "published_at": "2025-08-20"
+  },
+  "cs6290_summer_exam": {
+    "title": "香港城市大学 CS6290 隐私强化技术测评",
+    "url": "https://www.xiaohongshu.com/explore/6888c001000000000500b6a5",
+    "platform": "小红书",
+    "note": "暑期论文阅读、课堂练习、项目选择和考后补充。",
+    "author": "Richett_L",
+    "published_at": "2025-07-29"
+  },
+  "cs6290_summer_survey": {
+    "title": "港城计算机 CityU CS 学期A & ST 选课",
+    "url": "https://www.xiaohongshu.com/explore/68c2dbe2000000001d00a87b",
+    "platform": "小红书",
+    "note": "暑期区块链论文调研和个人给分感受。",
+    "author": "晶彦_Kayaba",
+    "published_at": "2025-09-11"
+  },
+  "cs6290_assessment_2026": {
+    "title": "CityU CS6290 课程锐评",
+    "url": "https://www.xiaohongshu.com/explore/69f71f83000000003703582c",
+    "platform": "小红书",
+    "note": "2026 年 5 月发布的考核占比和期末回忆，未明确修读学期。",
+    "author": "efan404",
+    "published_at": "2026-05-03"
   }
 }
