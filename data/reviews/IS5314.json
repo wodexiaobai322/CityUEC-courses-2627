@@ -1,16 +1,17 @@
 {
   "course_code": "IS5314",
   "level": "good",
-  "verdict": "课程压力较轻",
-  "summary": "一份 SemB 体验称课程节奏轻松、无期末考试，课堂以案例和视频为主，考核为两次小组 presentation 与个人结课论文。分享者认为课堂互动可能有助于平时表现，且给分不错。",
+  "verdict": "留意平时任务",
+  "summary": "两份 SemB 经验都提到小组展示和论文，均无期末考。EC 学生还提到每周 Python 作业、课堂在线测验计考勤和小组论文。BIS 学生则经历了两次小组展示和一篇个人论文。",
   "tags": [
-    "无期末考试",
+    "无期末考",
     "小组展示",
-    "个人论文",
-    "压力较轻"
+    "论文",
+    "课堂测验"
   ],
   "source_ids": [
-    "bis_semb_fit_review"
+    "bis_semb_fit_review",
+    "ec_semb_web_project"
   ],
   "last_updated": "2026-12-23"
 }

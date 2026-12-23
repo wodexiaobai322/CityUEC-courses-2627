@@ -1,9 +1,15 @@
 {
   "course_code": "IS6640",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "core",
+  "verdict": "平时要签到和写报告",
+  "summary": "一位 DTTI 学生觉得课程难度不高，但课堂吸引力有限。该班每次课纸质签到，考勤和参与占 10%，个人短报告占 20%，小组展示和报告占 30%，开卷期末占 40%。",
+  "tags": [
+    "课堂签到",
+    "个人与小组报告",
+    "期末开卷"
+  ],
+  "source_ids": [
+    "dtti_semb_three_courses"
+  ],
   "last_updated": "2026-12-23"
 }

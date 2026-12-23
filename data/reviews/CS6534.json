@@ -1,9 +1,16 @@
 {
   "course_code": "CS6534",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "research",
+  "verdict": "先和导师谈好选题与进度",
+  "summary": "两位往届学生都经历了联系导师、开题、中期报告、终稿和线上答辩。一位提到终稿约 30 页，另一位觉得论文工作量大。导师对组会频率的要求各异，建议提前确认，给期末写作和约答辩留出时间。",
+  "tags": [
+    "自主选题",
+    "分阶段报告",
+    "线上答辩"
+  ],
+  "source_ids": [
+    "cs6534_guided_study",
+    "ec_project_defence"
+  ],
   "last_updated": "2026-12-23"
 }

@@ -1,16 +1,16 @@
 {
   "course_code": "CS6290",
-  "level": "caution",
-  "verdict": "阅读与考试负担较重",
-  "summary": "课程涉及区块链、以太坊和 DeFi，包含 paper 阅读、quiz 与 project。分享者认为 PPT 较长且不易理解，期末题量大、难题较多，不过期末占比不高；survey project 可不写代码。",
+  "level": "core",
+  "verdict": "平时阅读多，期末题量大",
+  "summary": "两位学生都提到区块链、阅读任务、测验和项目。SemB 学生经历了四份阅读报告、四次小测和一个小组作业，期末可带两张 A4 纸。另一份暑期经验提到可选文献综述。两人对考试难度看法不同，都觉得题量大。",
   "tags": [
-    "区块链 / DeFi",
-    "阅读量大",
-    "期末题量大",
-    "可做 survey"
+    "区块链",
+    "阅读报告",
+    "期末题量大"
   ],
   "source_ids": [
-    "cs_course_feedback_6"
+    "cs_course_feedback_6",
+    "cs_semb_four_courses"
   ],
   "last_updated": "2026-12-23"
 }

@@ -1,9 +1,16 @@
 {
   "course_code": "CS5281",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "core",
+  "verdict": "适合入门 Web 开发",
+  "summary": "两位往届学生都提到 HTML、CSS 和 JavaScript 练习，以及用 PHP 做小组网站、录制演示视频。两人的期中和期末都开卷。一位认为讲解细致，适合初学者，另一位提到每周有小作业、没有考勤。",
+  "tags": [
+    "PHP 小组项目",
+    "期中期末开卷",
+    "无考勤"
+  ],
+  "source_ids": [
+    "cs5281_web_review",
+    "ec_semb_web_project"
+  ],
   "last_updated": "2026-12-23"
 }

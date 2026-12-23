@@ -1,9 +1,17 @@
 {
   "course_code": "EC6001",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "core",
+  "verdict": "提前组队并联系导师",
+  "summary": "同一位 EC 学生在 SemB 结束时已交两份报告。答辩后补充说，整个项目由 5 至 7 人组队开发网站，共交开题、中期和期末三份报告，还要录制功能演示和答辩视频。该组全程线上完成，无考勤。",
+  "tags": [
+    "小组网站",
+    "三份报告",
+    "录制视频",
+    "无考勤"
+  ],
+  "source_ids": [
+    "ec_semb_web_project",
+    "ec_project_defence"
+  ],
   "last_updated": "2026-12-23"
 }

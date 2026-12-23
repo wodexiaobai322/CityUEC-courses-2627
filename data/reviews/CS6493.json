@@ -1,16 +1,17 @@
 {
   "course_code": "CS6493",
   "level": "core",
-  "verdict": "复习范围较广",
-  "summary": "一份 SemB 体验称期末闭卷、题型包含概念、代码补全与计算，覆盖 NLP、LLM、微调、并行和偏好优化等主题。review PPT 可作为主要复习材料，争取高分还需熟悉 tutorial 代码。",
+  "verdict": "复习时动手练代码",
+  "summary": "两份 SemB 经验均提到两次作业、项目和期末代码题。一位学生建议项目多花时间做实验设计和数据分析。另一位回忆闭卷期末涵盖语言模型、微调等内容，除了复习课件，还要熟悉习题课代码。",
   "tags": [
     "闭卷",
-    "范围较广",
-    "代码题",
+    "代码与计算",
+    "实验设计",
     "LLM"
   ],
   "source_ids": [
-    "cs_semb_review"
+    "cs_semb_review",
+    "cs_semb_ai_nlp"
   ],
   "last_updated": "2026-12-23"
 }

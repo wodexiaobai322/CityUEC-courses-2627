@@ -1,15 +1,17 @@
 {
   "course_code": "IS6941",
   "level": "core",
-  "verdict": "开卷计算选择题",
-  "summary": "一份个人体验称课程重点为情感分析和机器学习，期末是 1 小时 25 道开卷选择题，主要为计算题。TF-IDF 可结合词位置与频次判断，逐题计算可能有时间压力。",
+  "verdict": "机考和期末分别准备",
+  "summary": "一份经验提到无考勤，但有随堂练习和一次侧重综合应用的课堂机考。两位学生都提到期末开卷，其中一位回忆考了 25 道计算类选择题，限时一小时，建议练习快速比较 TF-IDF 数值。",
   "tags": [
-    "开卷",
+    "开卷期末",
+    "课堂机考",
     "计算题",
-    "时间管理"
+    "无考勤"
   ],
   "source_ids": [
-    "bda_iam_semb_review"
+    "bda_iam_semb_review",
+    "is_semb_blockchain_analytics"
   ],
   "last_updated": "2026-12-23"
 }

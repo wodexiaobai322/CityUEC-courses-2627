@@ -87,13 +87,13 @@
 
           <section class="detail-section source-section">
             <h2>原始来源与评价原文</h2>
-            <p class="source-section-intro">以下内容按课程从原始帖子中摘录，保留原作者信息与措辞，仅整理换行和标点；无关课程、话题标签和无关评论未收录。</p>
+            <p class="source-section-intro">以下为往届学生分享的原文摘录或整理摘要。日期为笔记发布日期，实际修读学期可能更早。</p>
             ${sources.length ? `<div class="source-list">${sources.map((source) => `
               <article class="source-review">
                 <div class="source-review-header">
                   <div>
                     <strong>${MSEC.escapeHtml(source.title)}</strong>
-                    <span>${MSEC.escapeHtml(source.platform)} · 学生经验</span>
+                    <span>${MSEC.escapeHtml([source.platform, source.author || "学生经验", source.published_at].filter(Boolean).join(" · "))}</span>
                   </div>
                   <a class="source-review-link" href="${MSEC.escapeHtml(source.url)}" target="_blank" rel="noreferrer">查看原文</a>
                 </div>

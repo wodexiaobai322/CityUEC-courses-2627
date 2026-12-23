@@ -1,9 +1,15 @@
 {
   "course_code": "MS6721",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "caution",
+  "verdict": "案例和计算都要准备",
+  "summary": "一位 OSCM 学生回忆，当年随机分组完成七个案例，占 30%，课堂扫码答题占 20%。期末占 50%，选择和计算各占一半。分享者觉得正式考试比复习题难。",
+  "tags": [
+    "小组案例",
+    "课堂答题",
+    "期末计算题"
+  ],
+  "source_ids": [
+    "oscm_semb_supply_chain"
+  ],
   "last_updated": "2026-12-23"
 }

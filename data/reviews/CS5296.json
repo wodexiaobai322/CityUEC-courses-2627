@@ -1,15 +1,16 @@
 {
   "course_code": "CS5296",
   "level": "caution",
-  "verdict": "谨慎选择",
-  "summary": "开卷期末的回忆显示计算、画图和调度题较多，课件练习有限且时间压力明显。作业、paper review 与 project 占 60%，但分享者认为整体不适合只想轻松过课的同学。",
+  "verdict": "期末时间紧",
+  "summary": "两份 SemB 经验都提到开卷期末计算和画图题多，课件例题有限。有人建议把常用公式和作图步骤整理到一页，减少翻资料的时间。一份回忆中作业、论文评阅和项目合计占 60%。",
   "tags": [
-    "期末难度较高",
+    "期末开卷",
     "计算与画图",
-    "project"
+    "论文评阅"
   ],
   "source_ids": [
-    "cs_semb_review"
+    "cs_semb_review",
+    "cs_semb_four_courses"
   ],
   "last_updated": "2026-12-23"
 }
