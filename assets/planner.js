@@ -62,7 +62,7 @@
               <span class="course-code">${MSEC.escapeHtml(course.code)}</span>
               ${course.requirement_type === "core" ? '<span class="mini-badge core">核心</span>' : MSEC.recommendationBadge(rec, true)}
             </div>
-            <a class="course-title-link" href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.programme_title)}</a>
+            <a class="course-title-link" href="${MSEC.pageUrl("course.html", course.code)}">${MSEC.escapeHtml(course.programme_title)}</a>
             <div class="course-meta"><span>${course.credits} 学分</span><span>${primaries.length} 个主课班次</span></div>
             <div class="course-schedule" title="${MSEC.escapeHtml(scheduleText)}">${MSEC.escapeHtml(scheduleText)}</div>
             <div class="course-preview" aria-label="${MSEC.escapeHtml(course.code)} 课程预览">
@@ -98,7 +98,7 @@
       return `
         <article class="selected-course">
           <div class="selected-course-head">
-            <div><a href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.code)}</a><small>${MSEC.escapeHtml(course.programme_title)}</small></div>
+            <div><a href="${MSEC.pageUrl("course.html", course.code)}">${MSEC.escapeHtml(course.code)}</a><small>${MSEC.escapeHtml(course.programme_title)}</small></div>
           </div>
           <div class="section-selects">
             <label>主课<select data-code="${MSEC.escapeHtml(course.code)}" data-kind="primary">${sectionOptions(primaries, selected.primaryCrn)}</select></label>
@@ -117,7 +117,7 @@
     }
     container.innerHTML = selectedCourses.map((course) => `
       <span class="selected-chip">
-        <a href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.code)}</a>
+        <a href="${MSEC.pageUrl("course.html", course.code)}">${MSEC.escapeHtml(course.code)}</a>
         <span aria-hidden="true">·</span>
       </span>`).join("");
   }
@@ -204,7 +204,7 @@
           </span>
           <span class="event-overlay" role="tooltip">
             <span class="event-overlay-content"><strong>${MSEC.escapeHtml(event.course.programme_title)}</strong><span>${MSEC.escapeHtml(MSEC.DAY_NAMES[event.section.day])} · ${MSEC.escapeHtml(event.section.time)}</span><span>${MSEC.escapeHtml(room || "地点待定")}</span><span class="event-tooltip-tags">${tooltipTags || `<span class="event-tooltip-tag">${MSEC.escapeHtml(recommendation.verdict)}</span>`}</span></span>
-            <span class="event-overlay-actions"><a href="course.html?code=${encodeURIComponent(event.course.code)}" data-event-link>详情</a><button type="button" data-event-remove="${MSEC.escapeHtml(event.course.code)}">删除</button></span>
+            <span class="event-overlay-actions"><a href="${MSEC.pageUrl("course.html", event.course.code)}" data-event-link>详情</a><button type="button" data-event-remove="${MSEC.escapeHtml(event.course.code)}">删除</button></span>
           </span>
         </div>`;
       }).join("");
@@ -348,7 +348,7 @@
       }
       if (event.target.closest("[data-event-link]")) return;
       const block = event.target.closest("[data-event-code]");
-      if (block) window.location.href = `course.html?code=${encodeURIComponent(block.dataset.eventCode)}`;
+      if (block) window.location.href = MSEC.pageUrl("course.html", block.dataset.eventCode);
     });
 
     document.getElementById("day-columns").addEventListener("keydown", (event) => {
@@ -356,7 +356,7 @@
       if (!block || (event.key !== "Enter" && event.key !== " ")) return;
       if (event.target.closest("[data-event-remove]") || event.target.closest("[data-event-link]")) return;
       event.preventDefault();
-      window.location.href = `course.html?code=${encodeURIComponent(block.dataset.eventCode)}`;
+      window.location.href = MSEC.pageUrl("course.html", block.dataset.eventCode);
     });
 
     document.getElementById("clear-selection").addEventListener("click", () => {
@@ -367,7 +367,11 @@
   }
 
   MSEC.loadCourseData().then((data) => {
+    if (!data.courses.length) return MSEC.renderEmptySemester();
     courses = data.courses;
+    if (data.schedule_as_of) {
+      document.getElementById("schedule-snapshot").textContent = `课表快照：${data.schedule_as_of}。`;
+    }
     renderTimeAxis();
     bindEvents();
     renderAll();

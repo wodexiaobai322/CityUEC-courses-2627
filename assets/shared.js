@@ -1,7 +1,27 @@
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "msec-planner-selections-v1";
+  const SEMESTERS = [
+    { id: "a", name: "Semester A", path: "data" },
+    { id: "b", name: "Semester B", path: "data/semester-b" },
+    { id: "summer", name: "Summer Term", path: "data/summer" }
+  ];
+  const SEMESTER_KEY = "msec-planner-semester-2026-27";
+  const params = new URLSearchParams(window.location.search);
+  let semesterId = params.get("semester");
+  // Keep old course links tied to the original Semester A data.
+  if (!semesterId && !params.has("code")) {
+    try {
+      semesterId = localStorage.getItem(SEMESTER_KEY);
+    } catch {
+      // The URL also carries the semester when storage is unavailable.
+    }
+  }
+  const semester = SEMESTERS.find((item) => item.id === semesterId) || SEMESTERS[0];
+  const semesterLabel = `${semester.name} 2026/27`;
+  const STORAGE_KEY = semester.id === "a"
+    ? "msec-planner-selections-v1"
+    : `msec-planner-selections-v1-2026-27-${semester.id}`;
   const DAY_NAMES = { M: "周一", T: "周二", W: "周三", R: "周四", F: "周五" };
   let courseDataPromise;
 
@@ -14,36 +34,83 @@
       .replaceAll("'", "&#039;");
   }
 
+  function pageUrl(page, code) {
+    const query = new URLSearchParams();
+    if (code) query.set("code", code);
+    query.set("semester", semester.id);
+    return `${page}?${query}`;
+  }
+
+  function semesterUrl(id) {
+    const url = new URL(window.location.href);
+    url.searchParams.set("semester", id);
+    return url.href;
+  }
+
+  const picker = document.getElementById("semester-select");
+  SEMESTERS.forEach(({ name, id }) => picker.add(new Option(name, id, id === semester.id, id === semester.id)));
+  picker.addEventListener("change", () => {
+    // Pin the previous semester so Back also works on links without a semester.
+    if (!params.has("semester")) {
+      history.replaceState(history.state, "", semesterUrl(semester.id));
+    }
+    window.location.href = semesterUrl(picker.value);
+  });
+  window.addEventListener("pageshow", () => {
+    picker.value = semester.id;
+    try {
+      localStorage.setItem(SEMESTER_KEY, semester.id);
+    } catch {
+      // Navigation still works via the semester query parameter.
+    }
+  });
+  document.title += ` · ${semesterLabel}`;
+  document.querySelectorAll(".site-header a:not(.github-link)").forEach((link) => {
+    link.href = pageUrl(link.getAttribute("href"));
+  });
+
+  function renderEmptySemester() {
+    document.querySelector("main").innerHTML = `
+      <section class="empty-semester">
+        <p class="eyebrow">${semesterLabel}</p>
+        <h1>本学期的课程数据尚未收录</h1>
+        <p>切换学期不会影响已保存的课表。</p>
+        <a class="button button-primary" href="${escapeHtml(semesterUrl("a"))}">切换到 Semester A</a>
+      </section>`;
+  }
+
   function loadCourseData() {
     if (!courseDataPromise) {
-      const getJson = (url) => fetch(url).then((response) => {
-        if (!response.ok) throw new Error(`数据读取失败：${url}`);
-        return response.json();
-      });
-      courseDataPromise = Promise.all([
-        getJson("data/courses/index.json"),
-        getJson("data/sources.json")
-      ]).then(([index, sources]) => Promise.all([
-        Promise.all(index.courses.map((course) => Promise.all([
-          getJson(`data/sections/${encodeURIComponent(course.code)}.json`),
-          getJson(`data/reviews/${encodeURIComponent(course.code)}.json`)
-        ]).then(([eligibleSections, recommendation]) => ({
-          ...course,
-          eligible_sections: eligibleSections,
-          recommendation
-        })))),
-        Promise.all(Object.keys(sources).map((sourceId) =>
-          getJson(`data/source-reviews/${encodeURIComponent(sourceId)}.json`)
-            .then((sourceReview) => [sourceId, sourceReview])
-        ))
-      ]).then(([courses, sourceReviewEntries]) => ({
-        ...index,
-        sources,
-        sourceReviews: Object.fromEntries(sourceReviewEntries),
-        courses
-      })));
+      courseDataPromise = fetchCourseData();
     }
     return courseDataPromise;
+  }
+
+  async function getJson(url) {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`数据读取失败：${url}`);
+    return response.json();
+  }
+
+  async function fetchCourseData() {
+    const index = await getJson(`${semester.path}/courses/index.json`);
+    if (!index.courses.length) return index;
+    const sources = await getJson("data/sources.json");
+    const [courses, sourceReviewEntries] = await Promise.all([
+      Promise.all(index.courses.map(async (course) => {
+        const code = encodeURIComponent(course.code);
+        const [eligibleSections, recommendation] = await Promise.all([
+          getJson(`${semester.path}/sections/${code}.json`),
+          getJson(`data/reviews/${code}.json`)
+        ]);
+        return { ...course, eligible_sections: eligibleSections, recommendation };
+      })),
+      Promise.all(Object.keys(sources).map(async (sourceId) => {
+        const review = await getJson(`data/source-reviews/${encodeURIComponent(sourceId)}.json`);
+        return [sourceId, review];
+      }))
+    ]);
+    return { ...index, sources, sourceReviews: Object.fromEntries(sourceReviewEntries), courses };
   }
 
   function getRecommendation(course) {
@@ -67,7 +134,11 @@
   }
 
   function saveSelections(selections) {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(selections));
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(selections));
+    } catch {
+      showToast("浏览器无法保存课表，请检查本地存储设置");
+    }
   }
 
   function sectionKey(section) {
@@ -130,7 +201,10 @@
     getStoredSelections,
     loadCourseData,
     makeDefaultSelection,
+    pageUrl,
     recommendationBadge,
+    renderEmptySemester,
+    semesterLabel,
     saveSelections,
     sectionKey,
     showToast

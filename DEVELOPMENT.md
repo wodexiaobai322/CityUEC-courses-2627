@@ -18,15 +18,27 @@
 ├── data/
 │   ├── courses/index.json        # 项目信息和课程基本资料索引
 │   ├── sections/<课程代码>.json  # 每门课的可选主课与 tutorial
+│   ├── semester-b/               # Semester B 的 courses/index.json 和 sections/
+│   ├── summer/                   # Summer Term 的 courses/index.json 和 sections/
 │   ├── reviews/<课程代码>.json   # 每门课的推荐等级、摘要和标签
 │   ├── sources.json              # 评价所引用的原始链接
 │   └── source-reviews/<来源ID>.json # 每个来源按课程拆分的评价原文
 └── .github/workflows/pages.yml   # GitHub Pages 部署工作流
 ```
 
-`assets/shared.js` 首先读取 `data/courses/index.json` 和 `data/sources.json`，再读取对应的班次、评价与来源原文文件，最终组合成页面使用的完整课程对象。因此，索引中的每门课程都必须同时存在同名的班次文件和评价文件；每个来源也必须存在同名的来源原文文件。
+### 学期和数据目录
 
-用户选择的课程和班次保存在浏览器 `localStorage` 中，键名为 `msec-planner-selections-v1`。修改课程代码或 CRN 后，旧的本地选择可能无法匹配；测试时可在页面点击“清空课表”，或在浏览器开发者工具中删除该键。
+`assets/shared.js` 中的 `SEMESTERS` 定义学期选项和对应的数据目录。以下维护示例均以 Semester A 为例。
+
+| 学期 | URL 参数 | 课程索引 | 班次目录 |
+| --- | --- | --- | --- |
+| Semester A | `semester=a` | `data/courses/index.json` | `data/sections/` |
+| Semester B | `semester=b` | `data/semester-b/courses/index.json` | `data/semester-b/sections/` |
+| Summer Term | `semester=summer` | `data/summer/courses/index.json` | `data/summer/sections/` |
+
+新学期尚未收录数据时，保持索引中的 `courses` 为空数组，页面会显示提示。发布课表时，按下文格式填写该学期的课程索引和 `schedule_as_of`，创建对应的 `sections/` 目录并添加各课号的班次文件。各学期共用 `data/reviews/`、`data/sources.json` 和 `data/source-reviews/`。每门课都需要同名评价文件，每个来源都需要同名原文文件。
+
+浏览器使用 `localStorage` 的 `msec-planner-semester-2026-27` 记住学期。URL 中的学期参数优先，未带学期参数的旧课程详情链接仍打开 Semester A。Semester A 沿用 `msec-planner-selections-v1` 保存选课，另两个学期分别追加 `-2026-27-b` 和 `-2026-27-summer`。更改课号或 CRN 后，旧的本地选择可能无法匹配。页面上的“清空”只影响当前学期。
 
 ## 2. 本地运行与检查
 
@@ -283,7 +295,7 @@ git diff --check
 - 三个页面都先加载 `assets/shared.js`，再加载各自的页面脚本。
 - 课程详情页按“学生经验摘要 → 课程事实 → 可选班次 → 原始来源与评价原文”排列；来源板块保持在班次下方。
 - 页面输出外部数据时使用 `MSEC.escapeHtml`，避免课程资料被当作 HTML 执行。
-- 课程详情链接使用 `course.html?code=<课程代码>`。
+- 站内链接通过 `MSEC.pageUrl` 保留当前学期，例如 `course.html?code=CS5187&semester=a`。
 - 星期显示统一使用 `MSEC.DAY_NAMES`，新增星期编码时需同时更新课表布局。
 - 选课保存结构以课程代码为键，记录 `primaryCrn` 和 `tutorialCrn`；修改该结构时应更换 localStorage 键版本或提供迁移逻辑。
 - 保持项目无构建依赖；新增静态资源时使用相对路径，确保 GitHub Pages 子路径部署可用。
@@ -297,6 +309,7 @@ git diff --check
 - 所有 `source_ids` 都能在 `data/sources.json` 中找到。
 - 每个 `source_id` 都有同名来源原文文件，并包含当前课程的非空摘录。
 - 原始链接可打开，评价摘要没有把主观经验写成官方事实。
+- 三个页面可以切换学期，跳转和刷新后学期一致，切回原学期可恢复已选班次。
 - 首页可筛选并添加课程，多班次可以切换，课表时间位置正确。
 - 课程库和详情页能显示评价、班次与来源。
 - 桌面和窄屏下没有遮挡或溢出。

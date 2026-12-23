@@ -40,7 +40,7 @@
           <div class="course-card-top">
             <div>
               <span class="course-code">${MSEC.escapeHtml(course.code)}</span>
-              <h2><a href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.programme_title)}</a></h2>
+              <h2><a href="${MSEC.pageUrl("course.html", course.code)}">${MSEC.escapeHtml(course.programme_title)}</a></h2>
             </div>
             ${course.requirement_type === "core" ? '<span class="verdict-badge core">必修课</span>' : MSEC.recommendationBadge(rec)}
           </div>
@@ -74,7 +74,7 @@
     const course = courses.find((item) => item.code === code);
     if (!course) return;
     if (selections[code]) {
-      window.location.href = "index.html";
+      window.location.href = MSEC.pageUrl("index.html");
       return;
     }
     selections[code] = MSEC.makeDefaultSelection(course);
@@ -84,7 +84,9 @@
   });
 
   MSEC.loadCourseData().then((data) => {
+    if (!data.courses.length) return MSEC.renderEmptySemester();
     courses = data.courses;
+    document.getElementById("catalog-total").textContent = `${courses.length} 门可选课程`;
     render();
   }).catch((error) => {
     grid.innerHTML = `<div class="error-state">${MSEC.escapeHtml(error.message)}</div>`;
