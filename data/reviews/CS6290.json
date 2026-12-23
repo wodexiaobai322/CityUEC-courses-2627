@@ -2,15 +2,20 @@
   "course_code": "CS6290",
   "level": "core",
   "verdict": "平时阅读多，期末题量大",
-  "summary": "两位学生都提到区块链、阅读任务、测验和项目。SemB 学生经历了四份阅读报告、四次小测和一个小组作业，期末可带两张 A4 纸。另一份暑期经验提到可选文献综述。两人对考试难度看法不同，都觉得题量大。",
+  "summary": "2025 暑期每周上两次课，学生要读区块链论文、写摘要，随堂小测会考论文细节，缺席可能要补测。小组可做开发或文献综述。多位学生觉得期末题量大。Yuefeng DU 的暑期班考闭卷，另有 Sem B 学生可带两张 A4 纸，复习前请核对当期要求。",
   "tags": [
     "区块链",
-    "阅读报告",
-    "期末题量大"
+    "阅读小测",
+    "期末题量大",
+    "往届可做综述"
   ],
   "source_ids": [
+    "cs6290_summer_2025",
+    "cs6290_summer_exam",
+    "cs6290_summer_survey",
     "cs_course_feedback_6",
-    "cs_semb_four_courses"
+    "cs_semb_four_courses",
+    "cs6290_assessment_2026"
   ],
   "last_updated": "2026-12-23"
 }

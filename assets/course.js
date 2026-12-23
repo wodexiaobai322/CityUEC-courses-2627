@@ -26,6 +26,8 @@
     const instructors = [...new Set(course.eligible_sections.map((section) => section.instructor).filter(Boolean))].join("；");
     const webStatus = course.eligible_sections.some((section) => section.web === "Y") ? "有班次可网页注册" : "不可正常网页注册，请联系课程单位";
     const titleNote = course.title_changed ? `本学期课表名称：${course.schedule_title}` : "课程名称与课表一致";
+    const requirements = [course.prerequisites, course.additional_requirements]
+      .filter((item) => item && item !== "Nil").join("；");
 
     document.title = `${course.code} ${course.programme_title} · MSEC 选课板 · ${MSEC.semesterLabel}`;
     detail.innerHTML = `
@@ -60,7 +62,7 @@
             <h2>课程事实</h2>
             <div class="fact-grid">
               ${fact("课程类型", course.requirement_type === "core" ? "核心课" : "选修课")}
-              ${fact("先修要求", course.prerequisites === "Nil" ? "无" : course.prerequisites)}
+              ${fact("先修要求", requirements)}
               ${fact("互斥课程", course.exclusive_course === "Nil" ? "无" : course.exclusive_course)}
               ${fact("授课语言", course.summary?.medium)}
               ${fact("授课教师", instructors)}

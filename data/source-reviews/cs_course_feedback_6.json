@@ -2,6 +2,6 @@
   "source_id": "cs_course_feedback_6",
   "course_reviews": {
     "CS5483": "分享者称课程约九成内容围绕 data mining。教师来自 MIT，课堂互动较多，PPT 留空需要课上补充笔记。作业在 JupyterLab 完成，涉及 Python 与 Weka，作业指引较详细；Problem Sets 和 Project 1 工作量不大，Project 2 相对更重。期中和期末为线下机考，提供模拟考；每题可独立 check，检查失败会扣该题分数范围内的分。",
-    "CS6290": "课程主要讲区块链（比特币、以太坊）和 DeFi。分享者觉得 PPT 篇幅较长、理解吃力；tutorial 会一起读 paper，课堂提问也要求用英语。作业允许使用 AI，Summer Term 增设的 quiz 基于作业阅读材料，分享者提醒 quiz 当天缺课可能遇到签到或补考安排。project 可选 survey，免写代码但选题重要。分享者认为期末题量大、难题较多，不过考试占比不算高。"
+    "CS6290": "CS6290 Privacy-enhancing Technologies\n\n主要讲区块链（比特币、以太坊）和 DeFi 相关的技术\n\n老师想讲的东西肯定是好东西，但斯密马赛，您的课我是真有点上不明白，PPT 也有点看不懂（虽然每个 lecture 平均下来100多页），可能是我太菜了\n\nTutorial 上老师会带着大家一起读 paper，每个同学读一句，以此往复，课下提问也会被要求用英语，可能比较想练口语\n\n作业允许使用 AI，quiz（Summer Term 新增）基于作业的阅读材料出题，quiz 当天不去上课有一定风险（第二次 quiz 那天人比较少，老师搞了一次签到，没去的人只能补考了）\n\nproject 可以选 survey，没有代码，但选题比较重要\n\n期末题量很大，也有很多不会做的题，但好在考试占比不算很高，不会太影响最后得分"
   }
 }

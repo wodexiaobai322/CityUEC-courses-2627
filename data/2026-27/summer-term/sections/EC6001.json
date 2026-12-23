@@ -1,0 +1,23 @@
+[
+  {
+    "crn": "10057",
+    "section": "D01",
+    "credits": 3,
+    "web": "N",
+    "available": "120",
+    "capacity": "120",
+    "waitlist_available": "N",
+    "campus": "Main Campus",
+    "level": "P",
+    "date": "07/06/2027 - 24/07/2027",
+    "day": "R",
+    "time": "15:00 - 17:50",
+    "building": "YEUNG",
+    "room": "LT-11",
+    "instructor": "BANDYOPADHYAY R., CHAN Wing Kwong",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  }
+]

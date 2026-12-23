@@ -172,9 +172,18 @@
     return course.eligible_sections.find((section) => sectionKey(section) === String(key));
   }
 
+  function sectionMeetings({ additional_meetings = [], ...first }) {
+    return [first, ...additional_meetings.map((meeting) => ({ ...first, ...meeting }))];
+  }
+
   function formatTime(section) {
-    if (!section.day || !section.time) return "时间待定";
-    return `${DAY_NAMES[section.day] || section.day} ${section.time}`;
+    const meetings = sectionMeetings(section);
+    const dayName = ({ day }) => DAY_NAMES[day] || day;
+    if (section.time && meetings.every(({ day, time }) => day && time === section.time)) {
+      return `${meetings.map(dayName).join("、")} ${section.time}`;
+    }
+    return meetings.map((meeting) => meeting.day && meeting.time
+      ? `${dayName(meeting)} ${meeting.time}` : "时间待定").join("、");
   }
 
   function formatLocation(section) {
@@ -227,6 +236,7 @@
     semesterLabel,
     saveSelections,
     sectionKey,
+    sectionMeetings,
     showToast
   };
 })();

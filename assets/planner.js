@@ -36,6 +36,7 @@
         || (activeFilter === "recommended" && ["strong", "good"].includes(rec.level));
       const primaryDays = course.eligible_sections
         .filter((section) => Number(section.credits) > 0)
+        .flatMap(MSEC.sectionMeetings)
         .map((section) => section.day);
       const matchesDay = activeDay === "all" || primaryDays.includes(activeDay);
       return matchesSearch && matchesFilter && matchesDay;
@@ -134,18 +135,21 @@
       if (!selected) return;
       [selected.primaryCrn, selected.tutorialCrn].filter(Boolean).forEach((key) => {
         const section = MSEC.findSection(course, key);
-        if (!section || !section.time || !DAYS.includes(section.day)) return;
-        const [startText, endText] = section.time.split(" - ");
-        events.push({
-          id: `${course.code}-${key}`,
-          course,
-          section,
-          start: minutes(startText),
-          end: minutes(endText),
-          color: COLORS[courseIndex % COLORS.length],
-          conflict: false,
-          lane: 0,
-          laneCount: 1
+        if (!section) return;
+        MSEC.sectionMeetings(section).forEach((meeting, index) => {
+          if (!meeting.time || !DAYS.includes(meeting.day)) return;
+          const [startText, endText] = meeting.time.split(" - ");
+          events.push({
+            id: `${course.code}-${key}-${index}`,
+            course,
+            section: meeting,
+            start: minutes(startText),
+            end: minutes(endText),
+            color: COLORS[courseIndex % COLORS.length],
+            conflict: false,
+            lane: 0,
+            laneCount: 1
+          });
         });
       });
     });
