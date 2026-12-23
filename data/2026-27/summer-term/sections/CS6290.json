@@ -1,0 +1,56 @@
+[
+  {
+    "crn": "10424",
+    "section": "C01",
+    "credits": 3,
+    "web": "Y",
+    "available": "140",
+    "capacity": "140",
+    "waitlist_available": "N",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "07/06/2027 - 24/07/2027",
+    "day": "T",
+    "time": "15:00 - 16:50",
+    "building": "LI",
+    "room": "5012",
+    "instructor": "CHEN Yufei",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+    ],
+    "additional_meetings": [
+      {
+        "day": "W",
+        "time": "15:00 - 16:50"
+      }
+    ]
+  },
+  {
+    "crn": "10425",
+    "section": "T01",
+    "credits": 0,
+    "web": "Y",
+    "available": "140",
+    "capacity": "140",
+    "waitlist_available": "N",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "07/06/2027 - 24/07/2027",
+    "day": "T",
+    "time": "17:00 - 17:50",
+    "building": "LI",
+    "room": "5012",
+    "instructor": "CHEN Yufei",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS2, MSCS3, MSCYBE, MSEC4"
+    ],
+    "additional_meetings": [
+      {
+        "day": "W",
+        "time": "17:00 - 17:50"
+      }
+    ]
+  }
+]

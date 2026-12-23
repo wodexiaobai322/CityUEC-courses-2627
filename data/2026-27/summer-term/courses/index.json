@@ -1,6 +1,87 @@
 {
   "programme": "MSEC4",
   "semester": "Summer Term 2026/27",
-  "schedule_as_of": null,
-  "courses": []
+  "schedule_as_of": "2026-12-23 14:38 Asia/Hong_Kong",
+  "graduation_credit_units": 33,
+  "requirement_credit_units": {
+    "core": 15,
+    "electives": 18
+  },
+  "source_url": "https://banweb.cityu.edu.hk/pls/PROD/hwscrssh_cityu.P_GetCrse",
+  "programme_url": "https://www.cityu.edu.hk/catalogue/pg/202627/programme/MSEC4.htm",
+  "notes": [
+    "Summer 2027. The rendered Banweb list covered all subjects, academic units, campuses, levels, sessions, days and times, with no WEB or seat filter. The single page contained 324 distinct course codes.",
+    "Of 52 MSEC4 programme courses, 4 matched (5 CRNs). All 4 detail pages were checked. Only 3 courses (4 CRNs) explicitly list MSEC4. CS6534 D61 (10569) is restricted to MSCS2.",
+    "The list timestamp is shown above. Section snapshots on the same date were taken at 14:40 for CS6290 and 14:41 for CS6534, CS6538 and EC6001 (Asia/Hong_Kong). Course totals cover all programmes. Availability and registration status may change.",
+    "CS6290 C01 and T01 each meet on Tuesday and Wednesday. The zero-credit tutorial is retained. Default pairing by section number is a suggestion.",
+    "WEB=N for CS6538 and EC6001. Contact the programme or academic unit for registration arrangements. CS6538 has no published day, time or room and is excluded from timetable conflict checks.",
+    "CS6538: Students should have completed at least 24 credit units (including all required courses) for the MSEC programme or at least 21 credit units (including all required courses) for the MSCS programme",
+    "EC6001: Student must have accumulated at least 15 credit units towards the MSEC award. The programme lists 6 credits and the summer schedule lists 3.",
+    "Programme courses absent from this Summer 2027 snapshot: EC5001, CS5281, CS5285, IS5314, IS5414, AC5511, AC5803, CS5187, CS5188, CS5222, CS5286, CS5288, CS5293, CS5294, CS5296, CS5481, CS5483, CS5486, CS5487, CS5488, CS5489, CS5491, CS6288, CS6382, CS6480, CS6491, CS6493, CS6521, EF5010, EF5042, IS5540, IS5740, IS5743, IS6200, IS6321, IS6335, IS6400, IS6523, IS6640, IS6921, IS6940C, IS6941, LW5643, LW5962, LW6113E, SYE6012, MKT5644, MS6721."
+  ],
+  "courses": [
+    {
+      "code": "CS6290",
+      "requirement_type": "elective",
+      "programme_title": "Privacy-enhancing Technologies",
+      "schedule_title": "Privacy-enhancing Technologies",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS5285",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "140",
+        "capacity": "140",
+        "waitlist_available": "N",
+        "level": "P R",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "CS6538",
+      "requirement_type": "elective",
+      "programme_title": "Research/Internship Project",
+      "schedule_title": "Research/Internship Project",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "additional_requirements": "须已修满至少 24 个 MSEC 学分，包括全部必修课。",
+      "exclusive_course": "CS6520 CS6521 EC6001",
+      "summary": {
+        "web": "N",
+        "available": "20",
+        "capacity": "20",
+        "waitlist_available": "N",
+        "level": "P",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "EC6001",
+      "requirement_type": "elective",
+      "programme_title": "eCommerce Project",
+      "schedule_title": "eCommerce Project",
+      "title_changed": false,
+      "credits": 6,
+      "schedule_credits": 3,
+      "remarks": "CC/CB",
+      "prerequisites": "Nil",
+      "additional_requirements": "须已累计至少 15 个可计入 MSEC 学位的学分。",
+      "exclusive_course": "CS6521 CS6538",
+      "summary": {
+        "web": "N",
+        "available": "120",
+        "capacity": "120",
+        "waitlist_available": "N",
+        "level": "P",
+        "medium": "English"
+      },
+      "section_count": 1
+    }
+  ]
 }
