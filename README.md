@@ -5,7 +5,8 @@
 ## 功能
 
 - 课程表、课程库和详情页均可切换 Semester A、Semester B 和 Summer Term，浏览器会记住上次选择的学期
-- 各学期单独保存课程和班次。默认学期为 Semester A，Semester B 和 Summer Term 暂未收录课程数据
+- 各学期单独保存课程和班次。默认学期为 Semester A，Summer Term 暂未收录课程数据
+- [Semester B](index.html?semester=b) 已收录 22 门课程、44 个 MSEC4 班次，快照时间为香港时间 2026 年 12 月 23 日 09:59。CS6521 和 EC6001 的培养方案学分均为 6，本学期各计 3 学分。CS6521 和 CS6534 时间待定，暂不参与冲突检查
 - 首页为交互式周课表；左侧悬停预览并添加，右侧课表覆盖层查看详情或删除
 - 课程列表直接展示全部可选星期和时间，支持按星期筛选并切换主课 / tutorial 班次
 - 自动标记时间冲突，选择保存在浏览器本地
@@ -31,9 +32,13 @@ python -m http.server 4173
 
 ## 数据结构
 
-- `data/courses/index.json`：Semester A 的 20 门课程索引
-- `data/sections/<课号>.json`：Semester A 每门课程的可选班次
-- `data/semester-b/` 和 `data/summer/`：另两个学期各自的课程索引和班次，往届评价按课号共享
+课程按学年和学期存放。2026/27 学年包含三个目录，分别为 `data/2026-27/semester-a/`、`data/2026-27/semester-b/` 和 `data/2026-27/summer-term/`。
+
+- `courses/index.json` 保存该学期的课程索引和课表快照时间
+- `sections/<课号>.json` 保存该学期的可选班次
+
+以下评价和来源由各学期共享。
+
 - `data/reviews/<课号>.json`：每门课程独立的评价摘要和标签
 - `data/sources.json`：学生经验的原始来源链接
 - `data/source-reviews/<来源ID>.json`：从每个原始来源中按课程提取的评价原文

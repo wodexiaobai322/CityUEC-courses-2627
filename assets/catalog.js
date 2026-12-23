@@ -33,7 +33,7 @@
     grid.innerHTML = filtered.map((course) => {
       const rec = MSEC.getRecommendation(course);
       const primaries = course.eligible_sections.filter((section) => Number(section.credits) > 0);
-      const schedule = primaries.map((section) => `${MSEC.DAY_NAMES[section.day]} ${section.time}`).join(" / ");
+      const schedule = primaries.map(MSEC.formatTime).join(" / ");
       const isAdded = Boolean(selections[course.code]);
       return `
         <article class="course-card">
@@ -47,7 +47,7 @@
           <p class="course-card-summary">${MSEC.escapeHtml(rec.summary)}</p>
           <div class="tag-list">${rec.tags.map((tag) => `<span class="tag">${MSEC.escapeHtml(tag === "核心课" ? "必修课" : tag)}</span>`).join("")}</div>
           <div class="course-card-footer">
-            <span>${course.credits} 学分 · ${primaries.length} 个主课班次<br>${MSEC.escapeHtml(schedule || "时间待定")}</span>
+            <span>${MSEC.escapeHtml(MSEC.formatCredits(course))} · ${primaries.length} 个主课班次<br>${MSEC.escapeHtml(schedule || "时间待定")}</span>
             <button class="button ${isAdded ? "button-quiet" : "button-primary"}" type="button" data-add="${MSEC.escapeHtml(course.code)}">${isAdded ? "已在课表" : "加入课表"}</button>
           </div>
         </article>`;

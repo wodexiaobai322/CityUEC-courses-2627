@@ -37,7 +37,7 @@
             ${course.requirement_type === "core" ? '<span class="verdict-badge core">核心课</span>' : MSEC.recommendationBadge(rec)}
           </div>
           <h1>${MSEC.escapeHtml(course.programme_title)}</h1>
-          <p>${course.credits} 学分 · ${MSEC.escapeHtml(course.remarks)} · ${MSEC.escapeHtml(titleNote)}</p>
+          <p>${MSEC.escapeHtml(MSEC.formatCredits(course))} · ${MSEC.escapeHtml(course.remarks)} · ${MSEC.escapeHtml(titleNote)}</p>
         </div>
         <div class="detail-actions">
           <button id="detail-add" class="button ${isAdded ? "button-quiet" : "button-primary"}" type="button">${isAdded ? "已加入课表" : "加入课表"}</button>
@@ -76,8 +76,8 @@
                 <tbody>${course.eligible_sections.map((section) => `
                   <tr>
                     <td><strong>${MSEC.escapeHtml(section.section)}</strong><span>${Number(section.credits) === 0 ? "Tutorial · 0 学分" : `${section.credits} 学分`}</span></td>
-                    <td><strong>${MSEC.escapeHtml(MSEC.DAY_NAMES[section.day] || section.day)} ${MSEC.escapeHtml(section.time)}</strong><span>${MSEC.escapeHtml(section.date)}</span></td>
-                    <td><strong>${MSEC.escapeHtml([section.building, section.room].filter(Boolean).join(" "))}</strong></td>
+                    <td><strong>${MSEC.escapeHtml(MSEC.formatTime(section))}</strong><span>${MSEC.escapeHtml(section.date)}</span></td>
+                    <td><strong>${MSEC.escapeHtml(MSEC.formatLocation(section))}</strong></td>
                     <td><strong>${MSEC.escapeHtml(section.instructor)}</strong></td>
                     <td><strong>${MSEC.escapeHtml(section.crn)}</strong><span>${section.web === "Y" ? "可网页注册" : "WEB=N"}</span></td>
                   </tr>`).join("")}</tbody>

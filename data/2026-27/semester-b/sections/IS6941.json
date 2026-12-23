@@ -1,0 +1,44 @@
+[
+  {
+    "crn": "13920",
+    "section": "SA1",
+    "credits": 3,
+    "web": "Y",
+    "available": "10",
+    "capacity": "10",
+    "waitlist_available": "2",
+    "campus": "Main Campus",
+    "level": "P",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "F",
+    "time": "15:00 - 17:50",
+    "building": "LI",
+    "room": "3508",
+    "instructor": "LAU Yiu Keung R.",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  },
+  {
+    "crn": "13921",
+    "section": "SP1",
+    "credits": 3,
+    "web": "Y",
+    "available": "5",
+    "capacity": "5",
+    "waitlist_available": "1",
+    "campus": "Main Campus",
+    "level": "P",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "W",
+    "time": "19:00 - 21:50",
+    "building": "YEUNG",
+    "room": "LT-5",
+    "instructor": "LAU Yiu Keung R.",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  }
+]

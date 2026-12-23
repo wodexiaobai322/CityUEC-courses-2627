@@ -3,7 +3,7 @@
 
   const DAYS = ["M", "T", "W", "R", "F"];
   const START_HOUR = 9;
-  const END_HOUR = 22;
+  const END_HOUR = 23;
   const COLORS = [
     ["#dceee6", "#145f49", "#0e4938"],
     ["#e1ecf4", "#275b83", "#204c6c"],
@@ -53,7 +53,7 @@
       const rec = MSEC.getRecommendation(course);
       const isAdded = Boolean(selections[course.code]);
       const primaries = course.eligible_sections.filter((item) => Number(item.credits) > 0);
-      const scheduleText = primaries.map((item) => `${MSEC.DAY_NAMES[item.day]} ${item.time}`).join(" / ");
+      const scheduleText = primaries.map(MSEC.formatTime).join(" / ");
       const selectedPrimary = selections[course.code]?.primaryCrn;
       return `
         <article class="course-row">
@@ -63,7 +63,7 @@
               ${course.requirement_type === "core" ? '<span class="mini-badge core">核心</span>' : MSEC.recommendationBadge(rec, true)}
             </div>
             <a class="course-title-link" href="${MSEC.pageUrl("course.html", course.code)}">${MSEC.escapeHtml(course.programme_title)}</a>
-            <div class="course-meta"><span>${course.credits} 学分</span><span>${primaries.length} 个主课班次</span></div>
+            <div class="course-meta"><span>${MSEC.escapeHtml(MSEC.formatCredits(course))}</span><span>${primaries.length} 个主课班次</span></div>
             <div class="course-schedule" title="${MSEC.escapeHtml(scheduleText)}">${MSEC.escapeHtml(scheduleText)}</div>
             <div class="course-preview" aria-label="${MSEC.escapeHtml(course.code)} 课程预览">
               <p>${MSEC.escapeHtml(rec.summary)}</p>
@@ -118,7 +118,7 @@
     container.innerHTML = selectedCourses.map((course) => `
       <span class="selected-chip">
         <a href="${MSEC.pageUrl("course.html", course.code)}">${MSEC.escapeHtml(course.code)}</a>
-        <span aria-hidden="true">·</span>
+        <button type="button" data-remove="${MSEC.escapeHtml(course.code)}" aria-label="移除 ${MSEC.escapeHtml(course.code)}">×</button>
       </span>`).join("");
   }
 
@@ -191,7 +191,7 @@
         const height = Math.max(34, ((event.end - event.start) / 60) * 60);
         const width = 100 / event.laneCount;
         const left = event.lane * width;
-        const room = [event.section.building, event.section.room].filter(Boolean).join(" ");
+        const room = MSEC.formatLocation(event.section);
         const recommendation = MSEC.getRecommendation(event.course);
         const tooltipTags = recommendation.tags.slice(0, 3).map((tag) => `<span class="event-tooltip-tag">${MSEC.escapeHtml(tag)}</span>`).join("");
         return `<div class="course-event ${event.conflict ? "is-conflict" : ""} ${event.start >= 19 * 60 ? "tooltip-up" : ""} ${event.section.day === "F" ? "tooltip-left" : ""}" role="button" tabindex="0"
@@ -211,7 +211,7 @@
       return `<div class="day-column" data-day-column="${day}">${blocks}</div>`;
     }).join("");
 
-    document.getElementById("empty-timetable").hidden = events.length > 0;
+    document.getElementById("empty-timetable").hidden = courses.some((course) => selections[course.code]);
     const conflicts = events.filter((event) => event.conflict);
     const status = document.getElementById("conflict-status");
     if (conflicts.length) {
@@ -219,7 +219,9 @@
       status.textContent = `${new Set(conflicts.map((event) => event.course.code)).size} 门课程冲突`;
     } else {
       status.className = "conflict-status is-clear";
-      status.textContent = "暂无冲突";
+      const pending = courses.filter((course) => selections[course.code]
+        && !MSEC.findSection(course, selections[course.code].primaryCrn)?.time);
+      status.textContent = pending.length ? `${pending.length} 门时间待定，未检查冲突` : "暂无冲突";
     }
   }
 
@@ -227,7 +229,7 @@
     const selectedCourses = courses.filter((course) => selections[course.code]);
     const coreCourses = selectedCourses.filter((course) => course.requirement_type === "core");
     const electiveCourses = selectedCourses.filter((course) => course.requirement_type === "elective");
-    const sumCredits = (items) => items.reduce((sum, course) => sum + Number(course.credits || 0), 0);
+    const sumCredits = (items) => items.reduce((sum, course) => sum + Number(course.schedule_credits ?? course.credits), 0);
 
     document.getElementById("core-count").textContent = coreCourses.length;
     document.getElementById("core-credit-count").textContent = sumCredits(coreCourses);
@@ -274,6 +276,11 @@
   }
 
   function bindEvents() {
+    document.getElementById("selected-chips").addEventListener("click", (event) => {
+      const button = event.target.closest("[data-remove]");
+      if (button) toggleCourse(button.dataset.remove);
+    });
+
     document.getElementById("course-search").addEventListener("input", (event) => {
       searchTerm = event.target.value.trim();
       renderCourseList();

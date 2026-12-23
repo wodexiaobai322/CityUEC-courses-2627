@@ -1,12 +1,13 @@
 (function () {
   "use strict";
 
+  const ACADEMIC_YEAR = "2026-27";
   const SEMESTERS = [
-    { id: "a", name: "Semester A", path: "data" },
-    { id: "b", name: "Semester B", path: "data/semester-b" },
-    { id: "summer", name: "Summer Term", path: "data/summer" }
+    { id: "a", name: "Semester A", directory: "semester-a" },
+    { id: "b", name: "Semester B", directory: "semester-b" },
+    { id: "summer", name: "Summer Term", directory: "summer-term" }
   ];
-  const SEMESTER_KEY = "msec-planner-semester-2026-27";
+  const SEMESTER_KEY = `msec-planner-semester-${ACADEMIC_YEAR}`;
   const params = new URLSearchParams(window.location.search);
   let semesterId = params.get("semester");
   // Keep old course links tied to the original Semester A data.
@@ -18,10 +19,12 @@
     }
   }
   const semester = SEMESTERS.find((item) => item.id === semesterId) || SEMESTERS[0];
-  const semesterLabel = `${semester.name} 2026/27`;
-  const STORAGE_KEY = semester.id === "a"
+  const semesterPath = `data/${ACADEMIC_YEAR}/${semester.directory}`;
+  const semesterLabel = `${semester.name} ${ACADEMIC_YEAR.replace("-", "/")}`;
+  // Preserve the original Semester A selections from before term switching.
+  const STORAGE_KEY = ACADEMIC_YEAR === "2026-27" && semester.id === "a"
     ? "msec-planner-selections-v1"
-    : `msec-planner-selections-v1-2026-27-${semester.id}`;
+    : `msec-planner-selections-v1-${ACADEMIC_YEAR}-${semester.id}`;
   const DAY_NAMES = { M: "周一", T: "周二", W: "周三", R: "周四", F: "周五" };
   let courseDataPromise;
 
@@ -93,14 +96,14 @@
   }
 
   async function fetchCourseData() {
-    const index = await getJson(`${semester.path}/courses/index.json`);
+    const index = await getJson(`${semesterPath}/courses/index.json`);
     if (!index.courses.length) return index;
     const sources = await getJson("data/sources.json");
     const [courses, sourceReviewEntries] = await Promise.all([
       Promise.all(index.courses.map(async (course) => {
         const code = encodeURIComponent(course.code);
         const [eligibleSections, recommendation] = await Promise.all([
-          getJson(`${semester.path}/sections/${code}.json`),
+          getJson(`${semesterPath}/sections/${code}.json`),
           getJson(`data/reviews/${code}.json`)
         ]);
         return { ...course, eligible_sections: eligibleSections, recommendation };
@@ -147,14 +150,11 @@
 
   function pickTutorial(primary, tutorials) {
     if (!tutorials.length) return null;
-    const suffix = primary?.section?.match(/(\d+)$/)?.[1];
-    if (suffix) {
-      const exact = tutorials.find((item) => item.section.endsWith(suffix));
-      if (exact) return exact;
-      const family = tutorials.find((item) => item.section.slice(1, 2) === primary.section.slice(1, 2));
-      if (family) return family;
-    }
-    return tutorials[0];
+    // A standalone lecture (e.g. CS5487 C01) need not have a tutorial.
+    const suffix = primary.section.slice(1);
+    return tutorials.find((item) => item.section.slice(1) === suffix)
+      || tutorials.find((item) => item.section[1] === suffix[0])
+      || null;
   }
 
   function makeDefaultSelection(course) {
@@ -172,9 +172,26 @@
     return course.eligible_sections.find((section) => sectionKey(section) === String(key));
   }
 
+  function formatTime(section) {
+    if (!section.day || !section.time) return "时间待定";
+    return `${DAY_NAMES[section.day] || section.day} ${section.time}`;
+  }
+
+  function formatLocation(section) {
+    return [section, ...(section.additional_locations || [])]
+      .map((place) => [place.building, place.room].filter(Boolean).join(" "))
+      .filter(Boolean).join(" / ") || "地点待定";
+  }
+
+  function formatCredits(course) {
+    return course.schedule_credits == null
+      ? `${course.credits} 学分`
+      : `本学期 ${course.schedule_credits} 学分（课程共 ${course.credits} 学分）`;
+  }
+
   function formatSection(section) {
     if (!section) return "";
-    return `${section.section} · ${DAY_NAMES[section.day] || section.day} ${section.time}`;
+    return `${section.section} · ${formatTime(section)}`;
   }
 
   function showToast(message) {
@@ -196,7 +213,10 @@
     STORAGE_KEY,
     escapeHtml,
     findSection,
+    formatCredits,
+    formatLocation,
     formatSection,
+    formatTime,
     getRecommendation,
     getStoredSelections,
     loadCourseData,

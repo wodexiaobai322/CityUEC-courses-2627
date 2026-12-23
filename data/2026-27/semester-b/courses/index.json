@@ -1,0 +1,420 @@
+{
+  "programme": "MSEC4",
+  "semester": "Semester B 2026/27",
+  "schedule_as_of": "2026-12-23 09:59 Asia/Hong_Kong",
+  "graduation_credit_units": 33,
+  "requirement_credit_units": {
+    "core": 15,
+    "electives": 18
+  },
+  "source_url": "https://banweb.cityu.edu.hk/pls/PROD/hwscrssh_cityu.P_GetCrse",
+  "notes": [
+    "Availability and capacity are a snapshot from the schedule timestamp and may change.",
+    "WEB=N means the section is listed but is not available for normal web registration; contact the programme or academic unit for registration arrangements.",
+    "Zero-credit section components are retained because some courses require registration in both lecture and tutorial components.",
+    "The rendered Banweb table contained 632 course rows in 746 rows including headings and separators. Only sections listing MSEC4 are included. Course summaries show Banweb totals across programmes.",
+    "CS6521 and EC6001 each carry 6 credits in the programme. Banweb lists 3 credits for each in Semester B.",
+    "Banweb lists no day, time or room for CS6521 and CS6534. These sections are excluded from timetable conflict checks.",
+    "Programme courses absent from this Semester B snapshot: EC5001, CS5285, IS5414, AC5511, AC5803, CS5187, CS5188, CS5222, CS5286, CS5294, CS5481, CS5486, CS5488, CS5489, CS6288, CS6382, CS6480, CS6538, EF5010, IS5740, IS5743, IS6321, IS6335, IS6400, IS6523, IS6921, LW5643, LW5962, LW6113E, MKT5644."
+  ],
+  "courses": [
+    {
+      "code": "CS5281",
+      "requirement_type": "core",
+      "programme_title": "Internet Application Development",
+      "schedule_title": "Internet Application Development",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "48",
+        "capacity": "240",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "CS5288",
+      "requirement_type": "elective",
+      "programme_title": "Cryptography: Theory and Practice",
+      "schedule_title": "Cryptography: Theory and Practice",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS5222 and MA2144",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "280",
+        "capacity": "280",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "CS5293",
+      "requirement_type": "elective",
+      "programme_title": "Topics in Information Security and Privacy",
+      "schedule_title": "Topics in Information Security and Privacy",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS5285",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "110",
+        "capacity": "218",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "CS5296",
+      "requirement_type": "elective",
+      "programme_title": "Cloud Computing: Theory and Practice",
+      "schedule_title": "Cloud Computing: Theory and Practice",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS5222",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "228",
+        "capacity": "228",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "CS5483",
+      "requirement_type": "elective",
+      "programme_title": "Data Warehousing and Data Mining",
+      "schedule_title": "Data Warehousing and Data Mining",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3402 or CS5481",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "300",
+        "capacity": "300",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "CS5487",
+      "requirement_type": "elective",
+      "programme_title": "Machine Learning: Principles and Practice",
+      "schedule_title": "Machine Learning: Principles and Practice",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334 and (MA2176 or MA2170 or MA2172)",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "339",
+        "capacity": "340",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "CS5491",
+      "requirement_type": "elective",
+      "programme_title": "Artificial Intelligence",
+      "schedule_title": "Artificial Intelligence",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS3334 or CS4335",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "320",
+        "capacity": "490",
+        "medium": "English"
+      },
+      "section_count": 4
+    },
+    {
+      "code": "CS6290",
+      "requirement_type": "elective",
+      "programme_title": "Privacy-enhancing Technologies",
+      "schedule_title": "Privacy-enhancing Technologies",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS5285",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "278",
+        "capacity": "280",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "CS6491",
+      "requirement_type": "elective",
+      "programme_title": "Topics in Optimization and its Applications in Computer Science",
+      "schedule_title": "Topics in Optimization and its Applications in Computer Science",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS4335 and (MA2170 or MA2176)",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "98",
+        "capacity": "100",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "CS6493",
+      "requirement_type": "elective",
+      "programme_title": "Natural Language Processing",
+      "schedule_title": "Natural Language Processing",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "CS5481 or CS5487 or CS5489 or CS5491 or SDSC5001 or SDSC6001 or SDSC8007",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "426",
+        "capacity": "430",
+        "medium": "English"
+      },
+      "section_count": 6
+    },
+    {
+      "code": "CS6521",
+      "requirement_type": "elective",
+      "programme_title": "Research/Internship Project",
+      "schedule_title": "Research/Internship Project",
+      "title_changed": false,
+      "credits": 6,
+      "schedule_credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "CS6520 CS6538 EC6001",
+      "summary": {
+        "web": "N",
+        "available": "4",
+        "capacity": "20",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "CS6534",
+      "requirement_type": "elective",
+      "programme_title": "Guided Study",
+      "schedule_title": "Guided Study",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CC",
+      "prerequisites": "Nil",
+      "exclusive_course": "CS6535 CS6536 CS6537",
+      "summary": {
+        "web": "N",
+        "available": "5",
+        "capacity": "5",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "EC6001",
+      "requirement_type": "elective",
+      "programme_title": "eCommerce Project",
+      "schedule_title": "eCommerce Project",
+      "title_changed": false,
+      "credits": 6,
+      "schedule_credits": 3,
+      "remarks": "CC/CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "CS6521 CS6538",
+      "summary": {
+        "web": "Y",
+        "available": "120",
+        "capacity": "120",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "EF5042",
+      "requirement_type": "elective",
+      "programme_title": "Corporate Finance",
+      "schedule_title": "Corporate Finance",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "FB5040",
+      "summary": {
+        "web": "Y",
+        "available": "175",
+        "capacity": "265",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "IS5314",
+      "requirement_type": "core",
+      "programme_title": "eBusiness System Integration",
+      "schedule_title": "eBusiness System Integration",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "123",
+        "capacity": "315",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "IS5540",
+      "requirement_type": "elective",
+      "programme_title": "Project Management and Quality Assurance",
+      "schedule_title": "Project Management and Quality Assurance",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "FB5223 FB5223A FB5223B FB5223C",
+      "summary": {
+        "web": "Y",
+        "available": "215",
+        "capacity": "223",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "IS6200",
+      "requirement_type": "elective",
+      "programme_title": "Blockchain Technology and Business Applications",
+      "schedule_title": "Blockchain Technology and Business Applications",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "162",
+        "capacity": "322",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "IS6640",
+      "requirement_type": "elective",
+      "programme_title": "Information Systems Planning and Strategy",
+      "schedule_title": "Information Systems Planning and Strategy",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "286",
+        "capacity": "398",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "IS6940C",
+      "requirement_type": "elective",
+      "programme_title": "Information Technology Leadership Forum",
+      "schedule_title": "Information Technology Leadership Forum",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "240",
+        "capacity": "240",
+        "medium": "English"
+      },
+      "section_count": 1
+    },
+    {
+      "code": "IS6941",
+      "requirement_type": "elective",
+      "programme_title": "Machine Learning and Social Media Analytics",
+      "schedule_title": "Machine Learning and Social Media Analytics",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "175",
+        "capacity": "347",
+        "medium": "English"
+      },
+      "section_count": 2
+    },
+    {
+      "code": "MS6721",
+      "requirement_type": "elective",
+      "programme_title": "Supply Chain Management",
+      "schedule_title": "Supply Chain Management",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CB",
+      "prerequisites": "Nil",
+      "exclusive_course": "FB6721 FB6721B",
+      "summary": {
+        "web": "Y",
+        "available": "37",
+        "capacity": "284",
+        "medium": "English"
+      },
+      "section_count": 3
+    },
+    {
+      "code": "SYE6012",
+      "requirement_type": "elective",
+      "programme_title": "Technological Innovation and Entrepreneurship",
+      "schedule_title": "Technological Innovation and Entrepreneurship",
+      "title_changed": false,
+      "credits": 3,
+      "remarks": "CENG",
+      "prerequisites": "SYE5010 or ADSE5010 or SEEM5010",
+      "exclusive_course": "Nil",
+      "summary": {
+        "web": "Y",
+        "available": "118",
+        "capacity": "420",
+        "medium": "English"
+      },
+      "section_count": 1
+    }
+  ]
+}

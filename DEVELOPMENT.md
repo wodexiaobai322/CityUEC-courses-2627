@@ -16,10 +16,12 @@
 │   ├── course.js                 # 课程详情、班次和来源渲染
 │   └── styles.css                # 全站样式及响应式布局
 ├── data/
-│   ├── courses/index.json        # 项目信息和课程基本资料索引
-│   ├── sections/<课程代码>.json  # 每门课的可选主课与 tutorial
-│   ├── semester-b/               # Semester B 的 courses/index.json 和 sections/
-│   ├── summer/                   # Summer Term 的 courses/index.json 和 sections/
+│   ├── 2026-27/                  # 学年
+│   │   ├── semester-a/
+│   │   │   ├── courses/index.json       # 本学期课程索引和课表快照
+│   │   │   └── sections/<课程代码>.json # 本学期主课与 tutorial
+│   │   ├── semester-b/           # 与 semester-a 结构相同
+│   │   └── summer-term/          # 与 semester-a 结构相同
 │   ├── reviews/<课程代码>.json   # 每门课的推荐等级、摘要和标签
 │   ├── sources.json              # 评价所引用的原始链接
 │   └── source-reviews/<来源ID>.json # 每个来源按课程拆分的评价原文
@@ -28,15 +30,15 @@
 
 ### 学期和数据目录
 
-`assets/shared.js` 中的 `SEMESTERS` 定义学期选项和对应的数据目录。以下维护示例均以 Semester A 为例。
+每学年使用一个目录，例如 `data/2026-27/`。每个学期独立维护 `courses/index.json` 和 `sections/`，即使课号相同，班次、名额和快照时间也可能不同。`assets/shared.js` 中的 `ACADEMIC_YEAR` 指定当前学年，`SEMESTERS` 将学期参数映射到子目录。以下维护示例均以 2026/27 学年的 Semester A 为例。
 
 | 学期 | URL 参数 | 课程索引 | 班次目录 |
 | --- | --- | --- | --- |
-| Semester A | `semester=a` | `data/courses/index.json` | `data/sections/` |
-| Semester B | `semester=b` | `data/semester-b/courses/index.json` | `data/semester-b/sections/` |
-| Summer Term | `semester=summer` | `data/summer/courses/index.json` | `data/summer/sections/` |
+| Semester A | `semester=a` | `data/2026-27/semester-a/courses/index.json` | `data/2026-27/semester-a/sections/` |
+| Semester B | `semester=b` | `data/2026-27/semester-b/courses/index.json` | `data/2026-27/semester-b/sections/` |
+| Summer Term | `semester=summer` | `data/2026-27/summer-term/courses/index.json` | `data/2026-27/summer-term/sections/` |
 
-新学期尚未收录数据时，保持索引中的 `courses` 为空数组，页面会显示提示。发布课表时，按下文格式填写该学期的课程索引和 `schedule_as_of`，创建对应的 `sections/` 目录并添加各课号的班次文件。各学期共用 `data/reviews/`、`data/sources.json` 和 `data/source-reviews/`。每门课都需要同名评价文件，每个来源都需要同名原文文件。
+新学期尚未收录数据时，保持索引中的 `courses` 为空数组，页面会显示提示。发布课表时，按下文格式填写该学期的课程索引和 `schedule_as_of`，在同一学期的 `sections/` 目录中添加各课号的班次文件。各学期共用 `data/reviews/`、`data/sources.json` 和 `data/source-reviews/`。每门课都需要同名评价文件，每个来源都需要同名原文文件。
 
 浏览器使用 `localStorage` 的 `msec-planner-semester-2026-27` 记住学期。URL 中的学期参数优先，未带学期参数的旧课程详情链接仍打开 Semester A。Semester A 沿用 `msec-planner-selections-v1` 保存选课，另两个学期分别追加 `-2026-27-b` 和 `-2026-27-summer`。更改课号或 CRN 后，旧的本地选择可能无法匹配。页面上的“清空”只影响当前学期。
 
@@ -60,13 +62,13 @@ git diff --check
 
 ## 3. 推荐的数据维护方式
 
-日常增加或修改少量课程时，直接编辑 `data/courses/`、`data/sections/`、`data/reviews/`、`data/sources.json` 和 `data/source-reviews/`。这种方式文件较小，修改容易审查，也不会影响其他课程。
+日常增加或修改少量课程时，直接编辑 `data/2026-27/semester-a/courses/`、`data/2026-27/semester-a/sections/`、`data/reviews/`、`data/sources.json` 和 `data/source-reviews/`。这种方式文件较小，修改容易审查，也不会影响其他课程。
 
 一次完整的新课程至少涉及三个位置：
 
-1. 在 `data/courses/index.json` 的 `courses` 数组中增加课程。
-2. 新建 `data/sections/<课程代码>.json`。
-3. 新建 `data/reviews/<课程代码>.json`。
+1. 在 `data/2026-27/semester-a/courses/index.json` 的 `courses` 数组中增加课程。
+2. 新建 `data/2026-27/semester-a/sections/<课程代码>.json`。
+3. 检查共享的 `data/reviews/<课程代码>.json`，仅在缺失时新建。
 
 如果评价引用了新的资料，还要在 `data/sources.json` 增加来源。文件名和各处课程代码应完全一致，并统一使用大写，例如 `CS5187`。
 
@@ -74,7 +76,7 @@ git diff --check
 
 ### 4.1 增加课程索引
 
-在 `data/courses/index.json` 的 `courses` 数组加入：
+在 `data/2026-27/semester-a/courses/index.json` 的 `courses` 数组加入：
 
 ```json
 {
@@ -104,7 +106,8 @@ git diff --check
 | `programme_title` | 培养方案中的课程名，页面主要显示此字段 |
 | `schedule_title` | 官方课表中的课程名 |
 | `title_changed` | 两个课程名是否不同，布尔值 |
-| `credits` | 课程总学分 |
+| `credits` | 培养方案中的课程总学分 |
+| `schedule_credits` | 本学期课表学分，和总学分不同时填写，排课合计优先使用此值 |
 | `remarks` | 开课院系或官方备注的简写 |
 | `prerequisites` | 先修要求；没有时写 `Nil` |
 | `exclusive_course` | 互斥课程；没有时写 `Nil` |
@@ -113,7 +116,7 @@ git diff --check
 
 ### 4.2 新建班次文件
 
-新建 `data/sections/XX5000.json`。根节点必须始终是数组，即使只有一个班次：
+新建 `data/2026-27/semester-a/sections/XX5000.json`。根节点必须始终是数组，即使只有一个班次：
 
 ```json
 [
@@ -156,22 +159,24 @@ git diff --check
 
 | 字段 | 说明 |
 | --- | --- |
-| `crn` | 班次唯一标识；全站不能重复，建议保留为字符串 |
+| `crn` | 班次唯一标识，同一学期内不能重复，建议保留为字符串 |
 | `section` | 班次名称，如 `C01`、`C61`、`T01` |
 | `credits` | 大于 0 时视为主课，等于 0 时视为 tutorial/附属班次 |
 | `web` | `Y` 表示可网页注册，`N` 表示需要其他注册安排 |
 | `available` / `capacity` | 课表快照中的余量和容量，可保留为字符串 |
 | `date` | 授课日期范围，供详情页显示 |
 | `day` | `M` 周一、`T` 周二、`W` 周三、`R` 周四、`F` 周五 |
-| `time` | 必须为 `HH:mm - HH:mm`，例如 `09:00 - 10:50` |
+| `time` | 有排课时为 `HH:mm - HH:mm`，例如 `09:00 - 10:50` |
 | `building` / `room` | 教学楼和教室 |
 | `instructor` | 教师姓名 |
 | `medium` | 授课语言 |
 | `notes` | 字符串数组，可为空数组 |
 
-一门课程有多个可选时间时，把每个主课班次分别写成一个对象。首页会展示所有主课日期，并允许用户选择其中一个。Tutorial 同样逐个添加；现有代码会优先按班次数字后缀匹配主课与 tutorial，例如 `C01` 默认配对 `T01`。
+只收录对 MSEC4 开放的班次。课程索引中的名额汇总沿用 Banweb 课程列表的数值，可能包含其他专业的名额。若 Banweb 未列时间，保留空的 `day` 和 `time`，页面显示“时间待定”并跳过冲突检查。同一班次同一时段有多个地点时，将其余地点写入 `additional_locations` 数组，每项包含 `building` 和 `room`。
 
-当前数据模型的每条班次记录只支持一个 `day` 和一个 `time`，并要求 CRN 全站唯一。如果同一个 CRN 固定跨多个星期或时段上课，不能仅靠增加重复 CRN 的对象来表示，需要先扩展班次结构、课表渲染和冲突检测。
+一门课程有多个可选时间时，把每个主课班次分别写成一个对象。首页会展示所有主课日期，并允许用户选择其中一个。Tutorial 同样逐个添加。默认先匹配去掉首字母后的完整班次后缀，例如 `C01` 配对 `T01`，再尝试匹配班次的第二个字符。两者都不匹配时留空。
+
+当前数据模型的每条班次记录只支持一个 `day` 和一个 `time`，并要求 CRN 在同一学期内唯一。如果同一个 CRN 固定跨多个星期或时段上课，不能仅靠增加重复 CRN 的对象来表示，需要先扩展班次结构、课表渲染和冲突检测。
 
 ### 4.3 添加初始评价
 
@@ -277,11 +282,11 @@ git diff --check
 3. 不把原文改写成项目维护者的判断；必要的空白、标点和大小写规范化应不改变原意。
 4. 每个 `course_reviews` 字段必须能与评价文件中的 `source_ids` 一一对应。
 
-来源应尽量指向原始内容，而不是搜索结果、转载或截图。官方课表链接不放在这里，它由 `data/courses/index.json` 根级的 `source_url` 统一管理。
+来源应尽量指向原始内容，而不是搜索结果、转载或截图。官方课表链接不放在这里，它由 `data/2026-27/semester-a/courses/index.json` 根级的 `source_url` 统一管理。
 
 ## 7. 修改现有班次或增加新班次
 
-只修改某门课的时间、教师、地点或名额时，编辑对应的 `data/sections/<课程代码>.json`，并同步更新课程索引中的：
+只修改某门课的时间、教师、地点或名额时，编辑对应的 `data/2026-27/semester-a/sections/<课程代码>.json`，并同步更新课程索引中的：
 
 - `section_count`：班次文件中的对象总数。
 - `summary.available` 和 `summary.capacity`：如果官方汇总数据发生变化。
@@ -305,7 +310,7 @@ git diff --check
 - 新课程已同时加入索引、班次文件和评价文件。
 - `section_count` 等于班次文件中的对象数。
 - 每门课至少有一个 `credits > 0` 的主课班次。
-- 所有 CRN 唯一，星期代码和时间格式正确。
+- 同一学期内所有 CRN 唯一，星期代码和时间格式正确。
 - 所有 `source_ids` 都能在 `data/sources.json` 中找到。
 - 每个 `source_id` 都有同名来源原文文件，并包含当前课程的非空摘录。
 - 原始链接可打开，评价摘要没有把主观经验写成官方事实。

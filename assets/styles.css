@@ -900,7 +900,7 @@ main {
   position: relative;
   display: grid;
   grid-template-columns: 60px repeat(5, minmax(132px, 1fr));
-  grid-template-rows: 52px calc(13 * var(--hour-height));
+  grid-template-rows: 52px calc(14 * var(--hour-height));
   min-width: 760px;
 }
 
@@ -969,7 +969,7 @@ main {
 
 .day-column {
   position: relative;
-  height: calc(13 * var(--hour-height));
+  height: 100%;
   border-right: 1px solid var(--line);
   background-image: linear-gradient(to bottom, transparent calc(100% - 1px), #e5e9e7 1px);
   background-size: 100% var(--hour-height);
