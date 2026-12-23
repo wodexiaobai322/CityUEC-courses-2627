@@ -1,9 +1,16 @@
 {
   "course_code": "IS5314",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "good",
+  "verdict": "课程压力较轻",
+  "summary": "一份 SemB 体验称课程节奏轻松、无期末考试，课堂以案例和视频为主，考核为两次小组 presentation 与个人结课论文。分享者认为课堂互动可能有助于平时表现，且给分不错。",
+  "tags": [
+    "无期末考试",
+    "小组展示",
+    "个人论文",
+    "压力较轻"
+  ],
+  "source_ids": [
+    "bis_semb_fit_review"
+  ],
   "last_updated": "2026-12-23"
 }

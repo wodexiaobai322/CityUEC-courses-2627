@@ -1,9 +1,15 @@
 {
   "course_code": "IS6941",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "core",
+  "verdict": "开卷计算选择题",
+  "summary": "一份个人体验称课程重点为情感分析和机器学习，期末是 1 小时 25 道开卷选择题，主要为计算题。TF-IDF 可结合词位置与频次判断，逐题计算可能有时间压力。",
+  "tags": [
+    "开卷",
+    "计算题",
+    "时间管理"
+  ],
+  "source_ids": [
+    "bda_iam_semb_review"
+  ],
   "last_updated": "2026-12-23"
 }

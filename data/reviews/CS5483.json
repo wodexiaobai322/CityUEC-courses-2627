@@ -1,9 +1,17 @@
 {
   "course_code": "CS5483",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "core",
+  "verdict": "考核与任务较多",
+  "summary": "课程内容以 data mining 为主，包含 Python、Weka 作业及两个 project。不同分享对 tutorial 工作量评价有差异，一份认为 tutorial 难且耗时，另一份认为 Problem Sets 和 Project 1 工作量不大、Project 2 较重。考试为线下机考，提供模拟考并有逐题 check 机制。",
+  "tags": [
+    "Data Mining",
+    "Python / Weka",
+    "机考",
+    "项目"
+  ],
+  "source_ids": [
+    "cs_semb_review",
+    "cs_course_feedback_6"
+  ],
   "last_updated": "2026-12-23"
 }

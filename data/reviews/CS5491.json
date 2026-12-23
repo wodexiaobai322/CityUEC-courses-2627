@@ -1,9 +1,15 @@
 {
   "course_code": "CS5491",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "good",
+  "verdict": "考试资料明确",
+  "summary": "一份 SemB 体验称教师友善，期中和期末均围绕 tutorial，考试开卷，考核由作业、期中、项目和期末组成。该评价基于单次个人体验，实际难度与给分仍可能随学期变化。",
+  "tags": [
+    "开卷考试",
+    "tutorial重点",
+    "项目"
+  ],
+  "source_ids": [
+    "cs_semb_review"
+  ],
   "last_updated": "2026-12-23"
 }

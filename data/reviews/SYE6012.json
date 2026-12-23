@@ -1,9 +1,16 @@
 {
   "course_code": "SYE6012",
-  "level": "unknown",
-  "verdict": "暂无评价",
-  "summary": "暂未收录这门课的学生评价。",
-  "tags": [],
-  "source_ids": [],
+  "level": "core",
+  "verdict": "注意出勤与阶段任务",
+  "summary": "一份个人体验提到教师强调 80% 出勤，课程包含前期个人任务、第 12 周小组 presentation 和第 13 周课堂 individual report。分享者认为报告时间充足，具体任务安排以当学期通知为准。",
+  "tags": [
+    "80%出勤",
+    "个人任务",
+    "presentation",
+    "课堂报告"
+  ],
+  "source_ids": [
+    "em_semb_review"
+  ],
   "last_updated": "2026-12-23"
 }
