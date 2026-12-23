@@ -1,0 +1,10 @@
+{
+  "source_id": "cs_semb_review",
+  "course_reviews": {
+    "CS5296": "考核为 3 次作业（20%）、2 次 paper review（15%）、project（25%）和期末（40%）。分享者认为开卷期末难度大，课件例题少，计算和画图相关内容基本都考到，时间紧且有较多不会做的题。回忆题目包括 cloud service、platform、CPU virtualization、调度问题、Chord（P2P）、WFQ scheduling 和 token bucket。分享者建议只想轻松过课的同学谨慎选择。",
+    "CS5483": "考核为 10 次 tutorial（5%）、个人 project（10%）、group project（15%）、期中（20%）和期末（50%）。分享者觉得 tutorial 耗时且难，性价比低；个人 project 答案和期中试卷已上传 GitHub。其体验中期中和期末较简单，期末涉及 DBSCAN、BUC 排序题、DBSCAN 与 OPTICS 对比、single linkage、k-means、Apriori、association rules、FOIL 和 information gain，未考数据仓库第 12 章。",
+    "CS5489": "考核为 10 次 tutorial（10%）、2 次作业（20%）、project（30%）、期中（10%）和期末（30%）。分享者认为内容覆盖广、难度不大但内容多，期末至少有约 30% 内容与期中重合，回忆题目包括 RBF kernel、朴素贝叶斯、GAN 与梯度消失、RANSAC 和 transformer。该体验认为出题不完全按既往套路，和其他学期“作业频繁、考试较难”的评价有所不同。",
+    "CS5491": "考核为 assignment（20%）、期中（20%）、project（30%）和期末（30%）。分享者称教师友善、教学水平好，期中和期末内容都来自 tutorial，考试开卷；带上 tutorial 资料有助于应试。分享者认为即使计算题失误较多也有机会取得 B。",
+    "CS6493": "考核为 2 次作业（30%）、group project（30%）和期末（40%）。分享者称期末闭卷，复习 PPT 的 review 部分基本够用；考试有 5 道大题，涉及 prompt 类型、skip-gram 与 CBOW、RAG 检索、代码补全、tensor parallelism、PEFT（adapter 和 LoRA）、LLM agents、PPO/DPO/DRPO 以及 BLEU 和 cross-entropy 计算。想争取高分可额外复习 tutorial 代码。该次考试未考 transformer。"
+  }
+}

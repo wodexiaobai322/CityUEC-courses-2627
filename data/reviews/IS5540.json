@@ -1,15 +1,18 @@
 {
   "course_code": "IS5540",
-  "level": "good",
-  "verdict": "方向匹配可选",
-  "summary": "本地信息认为项目管理内容实用，对 PMP 备考可能有帮助；考勤相对严格，历史期末形式为开卷。",
+  "level": "core",
+  "verdict": "考勤与项目需留意",
+  "summary": "项目管理课程内容偏概念，也包含 MS Project 实操。不同分享所述考核和工作量有所差异，包括随堂练习或作业、quiz、小组展示、线上题目、开卷期末和较大型的小组项目；一份 SemB 体验认为平时压力不大但期末题目发散、给分一般，另一份提到签到较严且项目文档工作量较大。",
   "tags": [
     "项目管理",
     "考勤较严",
-    "历史期末开卷"
+    "开卷期末",
+    "小组项目"
   ],
   "source_ids": [
-    "overview"
+    "overview",
+    "bis_semb_fit_review",
+    "is5540_sema_review"
   ],
-  "last_updated": "2026-07-28"
+  "last_updated": "2026-12-23"
 }

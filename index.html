@@ -3,16 +3,20 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CityU MSEC Semester A 2026/27 静态排课与选课参考工具">
-    <title>MSEC 选课板 · Semester A 2026/27</title>
-    <link rel="stylesheet" href="assets/styles.css?v=20260729">
+    <meta name="description" content="CityU MSEC 2026/27 静态排课与选课参考工具">
+    <title>MSEC 选课板</title>
+    <link rel="stylesheet" href="assets/styles.css?v=2026122303">
   </head>
   <body data-page="planner">
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="MSEC 选课板首页">
         <span class="brand-mark">M</span>
-        <span><strong>MSEC 选课板</strong><small>Semester A · 2026/27</small></span>
+        <span><strong>MSEC 选课板</strong><small>2026/27 学年</small></span>
       </a>
+      <label class="semester-picker">
+        <span>学期</span>
+        <select id="semester-select" aria-label="选择学期" autocomplete="off"></select>
+      </label>
       <nav class="main-nav" aria-label="主导航">
         <a class="active" href="index.html">课程表</a>
         <a href="courses.html">课程库</a>
@@ -112,13 +116,13 @@
               </div>
             </div>
           </div>
-          <p class="data-note">课表快照：2026-07-28 16:54（Asia/Shanghai）。名额和注册状态会变化，请以 CityU 系统为准。</p>
+          <p class="data-note"><span id="schedule-snapshot"></span>名额和注册状态会变化，请以 CityU 系统为准。</p>
         </div>
       </section>
     </main>
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
-    <script src="assets/shared.js?v=20260728"></script>
-    <script src="assets/planner.js?v=20260728"></script>
+    <script src="assets/shared.js?v=2026122303"></script>
+    <script src="assets/planner.js?v=2026122303"></script>
   </body>
 </html>

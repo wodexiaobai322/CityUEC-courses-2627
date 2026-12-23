@@ -148,5 +148,137 @@
     "url": "http://xhslink.cn/o/7qDmSDPMlBa",
     "platform": "小红书",
     "note": "回忆 2025 SemA IS5414 期末的四类 UML 题型、阅读量、作答耗时与外卖平台题材。"
+  },
+  "cs_semb_review": {
+    "title": "CityU CS SemB 课程测评",
+    "url": "https://xhslink.com/o/59Da4KDzss6",
+    "platform": "小红书",
+    "note": "涉及 CS5296、CS5483、CS5489、CS5491 与 CS6493 的考核构成、考试内容和个人体验。"
+  },
+  "cs_course_feedback_6": {
+    "title": "CityU CS 选课血泪史 6",
+    "url": "https://xhslink.com/o/AjeuvWMIAa",
+    "platform": "小红书",
+    "note": "涉及 CS5483 与 CS6290 的课堂、作业、项目和考试体验。"
+  },
+  "bda_iam_semb_review": {
+    "title": "港城 BDA-IAM 英语垃圾测评版（下）",
+    "url": "https://xhslink.com/o/A8oxzzrvHzL",
+    "platform": "小红书",
+    "note": "评价 IS6941 的课程重点与期末考试形式。"
+  },
+  "em_semb_review": {
+    "title": "CityU EM SemB 纯主观大测评",
+    "url": "https://xhslink.com/o/3jgCq9DrpG4",
+    "platform": "小红书",
+    "note": "评价 SYE6012 的任务安排、出勤要求和课堂报告。"
+  },
+  "bis_semb_fit_review": {
+    "title": "CityU BIS SemB 课程测评（FIT方向）",
+    "url": "https://xhslink.com/o/7VE9SKjokvR",
+    "platform": "小红书",
+    "note": "涉及 IS5314 与 IS5540 的 SemB 课堂体验、作业、考试和给分情况。"
+  },
+  "is5540_sema_review": {
+    "title": "CityU 26 学年 A 学期选课参考",
+    "url": "https://xhslink.com/o/9XrNGVFgOiF",
+    "platform": "小红书",
+    "note": "补充 IS5540 的随堂练习、签到、考试和小组项目工作量体验。"
+  },
+  "cs5281_web_review": {
+    "title": "香港城市大学 CS5281评测",
+    "url": "https://www.xiaohongshu.com/explore/681a04320000000012000c26",
+    "platform": "小红书",
+    "note": "CS5281 的课堂内容、项目技术栈与两次考试。",
+    "author": "Richett_L",
+    "published_at": "2025-05-06"
+  },
+  "ec_semb_web_project": {
+    "title": "cityU ec选课分享（semB篇",
+    "url": "https://www.xiaohongshu.com/explore/6a0e6a760000000007023161",
+    "platform": "小红书",
+    "note": "EC 学生记录 IS5314、CS5281 的平时任务及 EC6001 在 B 学期的进度。",
+    "author": "kk脆汁机",
+    "published_at": "2026-05-21"
+  },
+  "cs_semb_security": {
+    "title": "港城Msc CS SemesterB 冷门课程评价",
+    "url": "https://www.xiaohongshu.com/explore/6a0f8368000000003700faf0",
+    "platform": "小红书",
+    "note": "CS5293 的作业量、考核占比和期末体验。",
+    "author": "高手乘低手",
+    "published_at": "2026-05-22"
+  },
+  "cs_semb_security_2025": {
+    "title": "Cityu Msc CS SemB课程评价（上）",
+    "url": "https://www.xiaohongshu.com/explore/68346d6e000000002102f801",
+    "platform": "小红书",
+    "note": "CS5293 的实践作业、项目安排和考试题量。",
+    "author": "Restraint丶",
+    "published_at": "2025-05-26"
+  },
+  "cs_semb_ai_nlp": {
+    "title": "Cityu Msc CS SemB课程评价（下）",
+    "url": "https://www.xiaohongshu.com/explore/683476a700000000220270f9",
+    "platform": "小红书",
+    "note": "CS5491 与 CS6493 的作业、项目和复习建议。",
+    "author": "Restraint丶",
+    "published_at": "2025-05-26"
+  },
+  "cs_semb_four_courses": {
+    "title": "CityU MSc CS Sem B课程评价（全A上岸啦）",
+    "url": "https://www.xiaohongshu.com/explore/6a0be1210000000035024644",
+    "platform": "小红书",
+    "note": "CS5293、CS5296、CS6290 与 CS6491 的项目、复习和考试体验。",
+    "author": "Huh",
+    "published_at": "2026-05-19"
+  },
+  "cs6534_guided_study": {
+    "title": "CityU CS6534 guided study课程经验分享",
+    "url": "https://www.xiaohongshu.com/explore/68456d78000000002001ef1d",
+    "platform": "小红书",
+    "note": "CS6534 的选题、联系导师、分阶段报告与线上答辩经验。",
+    "author": "风压新枝",
+    "published_at": "2025-06-08"
+  },
+  "ec_project_defence": {
+    "title": "港城ec选课 ec6001 & Guided Study",
+    "url": "https://www.xiaohongshu.com/explore/6b0d7393000000002b0295dc",
+    "platform": "小红书",
+    "note": "EC 学生在答辩后补充 EC6001 和 CS6534 的任务与时间安排。",
+    "author": "kk脆汁机",
+    "published_at": "2026-11-30"
+  },
+  "dtti_semb_three_courses": {
+    "title": "cityu IS系dtti semB完结（选课红黑榜）",
+    "url": "https://www.xiaohongshu.com/explore/6a3b88560000000008026145",
+    "platform": "小红书",
+    "note": "DTTI 学生记录 IS6200、IS6640 和 IS6940C 的签到、个人作业与团队任务。",
+    "author": "椰耶耶耶(身体健康好运连连版)",
+    "published_at": "2026-06-24"
+  },
+  "oscm_semb_supply_chain": {
+    "title": "Cityu oscm选课攻略（SemB+ST）",
+    "url": "https://www.xiaohongshu.com/explore/695570a3000000001e032c3a",
+    "platform": "小红书",
+    "note": "OSCM 学生回忆 MS6721 的小组案例、课堂答题与期末难度。",
+    "author": "月亮可颂",
+    "published_at": "2026-01-01"
+  },
+  "is_semb_blockchain_analytics": {
+    "title": "给26CityUer的选课参考（B学期）",
+    "url": "https://www.xiaohongshu.com/explore/6a759d660000000022013e19",
+    "platform": "小红书",
+    "note": "IS6200 的智能合约小组作业与 IS6941 的课堂机考。",
+    "author": "良心市民刘某",
+    "published_at": "2026-08-07"
+  },
+  "cs_semb_mining_exam": {
+    "title": "港城cs samB选课体验 上",
+    "url": "https://www.xiaohongshu.com/explore/6a747666000000002800101d",
+    "platform": "小红书",
+    "note": "数据挖掘的每周练习、项目组队和机考检查机制。",
+    "author": "Elona",
+    "published_at": "2026-08-06"
   }
 }

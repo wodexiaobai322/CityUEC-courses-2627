@@ -33,21 +33,21 @@
     grid.innerHTML = filtered.map((course) => {
       const rec = MSEC.getRecommendation(course);
       const primaries = course.eligible_sections.filter((section) => Number(section.credits) > 0);
-      const schedule = primaries.map((section) => `${MSEC.DAY_NAMES[section.day]} ${section.time}`).join(" / ");
+      const schedule = primaries.map(MSEC.formatTime).join(" / ");
       const isAdded = Boolean(selections[course.code]);
       return `
         <article class="course-card">
           <div class="course-card-top">
             <div>
               <span class="course-code">${MSEC.escapeHtml(course.code)}</span>
-              <h2><a href="course.html?code=${encodeURIComponent(course.code)}">${MSEC.escapeHtml(course.programme_title)}</a></h2>
+              <h2><a href="${MSEC.pageUrl("course.html", course.code)}">${MSEC.escapeHtml(course.programme_title)}</a></h2>
             </div>
             ${course.requirement_type === "core" ? '<span class="verdict-badge core">必修课</span>' : MSEC.recommendationBadge(rec)}
           </div>
           <p class="course-card-summary">${MSEC.escapeHtml(rec.summary)}</p>
           <div class="tag-list">${rec.tags.map((tag) => `<span class="tag">${MSEC.escapeHtml(tag === "核心课" ? "必修课" : tag)}</span>`).join("")}</div>
           <div class="course-card-footer">
-            <span>${course.credits} 学分 · ${primaries.length} 个主课班次<br>${MSEC.escapeHtml(schedule || "时间待定")}</span>
+            <span>${MSEC.escapeHtml(MSEC.formatCredits(course))} · ${primaries.length} 个主课班次<br>${MSEC.escapeHtml(schedule || "时间待定")}</span>
             <button class="button ${isAdded ? "button-quiet" : "button-primary"}" type="button" data-add="${MSEC.escapeHtml(course.code)}">${isAdded ? "已在课表" : "加入课表"}</button>
           </div>
         </article>`;
@@ -74,7 +74,7 @@
     const course = courses.find((item) => item.code === code);
     if (!course) return;
     if (selections[code]) {
-      window.location.href = "index.html";
+      window.location.href = MSEC.pageUrl("index.html");
       return;
     }
     selections[code] = MSEC.makeDefaultSelection(course);
@@ -84,7 +84,9 @@
   });
 
   MSEC.loadCourseData().then((data) => {
+    if (!data.courses.length) return MSEC.renderEmptySemester();
     courses = data.courses;
+    document.getElementById("catalog-total").textContent = `${courses.length} 门可选课程`;
     render();
   }).catch((error) => {
     grid.innerHTML = `<div class="error-state">${MSEC.escapeHtml(error.message)}</div>`;

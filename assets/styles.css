@@ -126,6 +126,47 @@ select:focus-visible {
   font-size: 11px;
 }
 
+.semester-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto 0 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.semester-picker select {
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--green-deep);
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.semester-picker select:hover {
+  border-color: var(--green);
+}
+
+.empty-semester {
+  padding: clamp(56px, 12vh, 140px) 16px;
+  text-align: center;
+}
+
+.empty-semester h1 {
+  margin: 12px 0;
+  font-size: clamp(21px, 4vw, 32px);
+}
+
+.empty-semester p:not(.eyebrow) {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
 .main-nav {
   display: flex;
   align-items: center;
@@ -859,7 +900,7 @@ main {
   position: relative;
   display: grid;
   grid-template-columns: 60px repeat(5, minmax(132px, 1fr));
-  grid-template-rows: 52px calc(13 * var(--hour-height));
+  grid-template-rows: 52px calc(14 * var(--hour-height));
   min-width: 760px;
 }
 
@@ -928,7 +969,7 @@ main {
 
 .day-column {
   position: relative;
-  height: calc(13 * var(--hour-height));
+  height: 100%;
   border-right: 1px solid var(--line);
   background-image: linear-gradient(to bottom, transparent calc(100% - 1px), #e5e9e7 1px);
   background-size: 100% var(--hour-height);
@@ -1738,6 +1779,28 @@ main {
 
   .source-review-link {
     align-self: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .semester-picker {
+    order: 1;
+    width: 100%;
+    margin: 0;
+  }
+
+  .semester-picker select {
+    flex: 1;
+    min-height: 38px;
+  }
+
+  .brand small {
+    display: block;
   }
 }
 

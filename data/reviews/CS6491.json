@@ -1,0 +1,14 @@
+{
+  "course_code": "CS6491",
+  "level": "research",
+  "verdict": "重视数学推导",
+  "summary": "一位 SemB 学生很喜欢教师在课堂上逐步推导课件中的公式并补充细节。该生认为当年期中和期末与往年试题接近，但提醒后续题型可能变化，数学基础薄弱时需谨慎。",
+  "tags": [
+    "数学推导",
+    "期中与期末"
+  ],
+  "source_ids": [
+    "cs_semb_four_courses"
+  ],
+  "last_updated": "2026-12-23"
+}

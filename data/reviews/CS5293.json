@@ -1,0 +1,17 @@
+{
+  "course_code": "CS5293",
+  "level": "caution",
+  "verdict": "给实践作业留足时间",
+  "summary": "三份评价都提到课程覆盖面广或考试题量大。两位学生觉得实践作业耗时，其中一位当年的四次任务合计占 50%，包含一次按项目计的作业。对期末难度的看法不一，有人认为学过 CS5285 会有帮助。",
+  "tags": [
+    "实践作业",
+    "期末题量大",
+    "涉及网络安全"
+  ],
+  "source_ids": [
+    "cs_semb_security",
+    "cs_semb_security_2025",
+    "cs_semb_four_courses"
+  ],
+  "last_updated": "2026-12-23"
+}

@@ -27,9 +27,9 @@
     const webStatus = course.eligible_sections.some((section) => section.web === "Y") ? "有班次可网页注册" : "不可正常网页注册，请联系课程单位";
     const titleNote = course.title_changed ? `本学期课表名称：${course.schedule_title}` : "课程名称与课表一致";
 
-    document.title = `${course.code} ${course.programme_title} · MSEC 选课板`;
+    document.title = `${course.code} ${course.programme_title} · MSEC 选课板 · ${MSEC.semesterLabel}`;
     detail.innerHTML = `
-      <a class="back-link" href="courses.html">← 返回课程库</a>
+      <a class="back-link" href="${MSEC.pageUrl("courses.html")}">← 返回课程库</a>
       <section class="detail-hero">
         <div>
           <div class="detail-code-row">
@@ -37,11 +37,11 @@
             ${course.requirement_type === "core" ? '<span class="verdict-badge core">核心课</span>' : MSEC.recommendationBadge(rec)}
           </div>
           <h1>${MSEC.escapeHtml(course.programme_title)}</h1>
-          <p>${course.credits} 学分 · ${MSEC.escapeHtml(course.remarks)} · ${MSEC.escapeHtml(titleNote)}</p>
+          <p>${MSEC.escapeHtml(MSEC.formatCredits(course))} · ${MSEC.escapeHtml(course.remarks)} · ${MSEC.escapeHtml(titleNote)}</p>
         </div>
         <div class="detail-actions">
           <button id="detail-add" class="button ${isAdded ? "button-quiet" : "button-primary"}" type="button">${isAdded ? "已加入课表" : "加入课表"}</button>
-          <a class="button button-quiet" href="index.html">查看课表</a>
+          <a class="button button-quiet" href="${MSEC.pageUrl("index.html")}">查看课表</a>
         </div>
       </section>
 
@@ -76,8 +76,8 @@
                 <tbody>${course.eligible_sections.map((section) => `
                   <tr>
                     <td><strong>${MSEC.escapeHtml(section.section)}</strong><span>${Number(section.credits) === 0 ? "Tutorial · 0 学分" : `${section.credits} 学分`}</span></td>
-                    <td><strong>${MSEC.escapeHtml(MSEC.DAY_NAMES[section.day] || section.day)} ${MSEC.escapeHtml(section.time)}</strong><span>${MSEC.escapeHtml(section.date)}</span></td>
-                    <td><strong>${MSEC.escapeHtml([section.building, section.room].filter(Boolean).join(" "))}</strong></td>
+                    <td><strong>${MSEC.escapeHtml(MSEC.formatTime(section))}</strong><span>${MSEC.escapeHtml(section.date)}</span></td>
+                    <td><strong>${MSEC.escapeHtml(MSEC.formatLocation(section))}</strong></td>
                     <td><strong>${MSEC.escapeHtml(section.instructor)}</strong></td>
                     <td><strong>${MSEC.escapeHtml(section.crn)}</strong><span>${section.web === "Y" ? "可网页注册" : "WEB=N"}</span></td>
                   </tr>`).join("")}</tbody>
@@ -87,19 +87,19 @@
 
           <section class="detail-section source-section">
             <h2>原始来源与评价原文</h2>
-            <p class="source-section-intro">以下内容按课程从原始帖子中摘录，保留原作者信息与措辞，仅整理换行和标点；无关课程、话题标签和无关评论未收录。</p>
+            <p class="source-section-intro">以下为往届学生分享的原文摘录或整理摘要。日期为笔记发布日期，实际修读学期可能更早。</p>
             ${sources.length ? `<div class="source-list">${sources.map((source) => `
               <article class="source-review">
                 <div class="source-review-header">
                   <div>
                     <strong>${MSEC.escapeHtml(source.title)}</strong>
-                    <span>${MSEC.escapeHtml(source.platform)} · 学生经验</span>
+                    <span>${MSEC.escapeHtml([source.platform, source.author || "学生经验", source.published_at].filter(Boolean).join(" · "))}</span>
                   </div>
                   <a class="source-review-link" href="${MSEC.escapeHtml(source.url)}" target="_blank" rel="noreferrer">查看原文</a>
                 </div>
                 <p>${MSEC.escapeHtml(source.review)}</p>
               </article>`).join("")}</div>` : '<div class="notice source-empty">本地资料暂未找到可核对的学生评价来源。</div>'}
-            <div class="notice source-notice"><strong>阅读提示：</strong>学生经验对应往届课程，考核方式、教师与难度可能变化。当前班次事实来自 2026-07-28 的课表快照。</div>
+            <div class="notice source-notice"><strong>阅读提示：</strong>学生经验对应往届课程，考核方式、教师与难度可能变化。${data.schedule_as_of ? `当前班次来自 ${MSEC.escapeHtml(data.schedule_as_of)} 的课表快照。` : ""}</div>
           </section>
         </div>
       </div>`;
@@ -107,7 +107,7 @@
     document.getElementById("detail-add").addEventListener("click", () => {
       const current = MSEC.getStoredSelections();
       if (current[course.code]) {
-        window.location.href = "index.html";
+        window.location.href = MSEC.pageUrl("index.html");
         return;
       }
       current[course.code] = MSEC.makeDefaultSelection(course);
@@ -120,15 +120,16 @@
   }
 
   if (!code) {
-    detail.innerHTML = '<div class="error-state">缺少课程编号。<br><a class="text-link" href="courses.html">返回课程库</a></div>';
+    detail.innerHTML = `<div class="error-state">缺少课程编号。<br><a class="text-link" href="${MSEC.pageUrl("courses.html")}">返回课程库</a></div>`;
     return;
   }
 
   MSEC.loadCourseData().then((data) => {
+    if (!data.courses.length) return MSEC.renderEmptySemester();
     const course = data.courses.find((item) => item.code === code);
-    if (!course) throw new Error("没有找到这门课程");
+    if (!course) throw new Error(`${MSEC.semesterLabel} 未收录这门课程`);
     renderCourse(data, course);
   }).catch((error) => {
-    detail.innerHTML = `<div class="error-state">${MSEC.escapeHtml(error.message)}<br><a class="text-link" href="courses.html">返回课程库</a></div>`;
+    detail.innerHTML = `<div class="error-state">${MSEC.escapeHtml(error.message)}<br><a class="text-link" href="${MSEC.pageUrl("courses.html")}">返回课程库</a></div>`;
   });
 })();

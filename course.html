@@ -5,14 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="CityU MSEC 课程详情、班次和学生评价">
     <title>课程详情 · MSEC 选课板</title>
-    <link rel="stylesheet" href="assets/styles.css?v=20260729">
+    <link rel="stylesheet" href="assets/styles.css?v=2026122303">
   </head>
   <body data-page="course">
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="MSEC 选课板首页">
         <span class="brand-mark">M</span>
-        <span><strong>MSEC 选课板</strong><small>Semester A · 2026/27</small></span>
+        <span><strong>MSEC 选课板</strong><small>2026/27 学年</small></span>
       </a>
+      <label class="semester-picker">
+        <span>学期</span>
+        <select id="semester-select" aria-label="选择学期" autocomplete="off"></select>
+      </label>
       <nav class="main-nav" aria-label="主导航">
         <a href="index.html">课程表</a>
         <a href="courses.html">课程库</a>
@@ -29,7 +33,7 @@
     </main>
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
-    <script src="assets/shared.js?v=20260728"></script>
-    <script src="assets/course.js?v=2026072802"></script>
+    <script src="assets/shared.js?v=2026122303"></script>
+    <script src="assets/course.js?v=2026122304"></script>
   </body>
 </html>

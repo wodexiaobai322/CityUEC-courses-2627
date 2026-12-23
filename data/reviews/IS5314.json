@@ -1,0 +1,17 @@
+{
+  "course_code": "IS5314",
+  "level": "good",
+  "verdict": "留意平时任务",
+  "summary": "两份 SemB 经验都提到小组展示和论文，均无期末考。EC 学生还提到每周 Python 作业、课堂在线测验计考勤和小组论文。BIS 学生则经历了两次小组展示和一篇个人论文。",
+  "tags": [
+    "无期末考",
+    "小组展示",
+    "论文",
+    "课堂测验"
+  ],
+  "source_ids": [
+    "bis_semb_fit_review",
+    "ec_semb_web_project"
+  ],
+  "last_updated": "2026-12-23"
+}

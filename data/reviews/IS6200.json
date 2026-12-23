@@ -1,0 +1,17 @@
+{
+  "course_code": "IS6200",
+  "level": "good",
+  "verdict": "适合入门区块链",
+  "summary": "两位往届学生都提到无考勤，有测验和小组项目，期末可带一张笔记，考点较细。一位觉得零基础也能参与，但要留时间写代码和测试。另一位的小组需要部署智能合约，录屏并展示。",
+  "tags": [
+    "无考勤",
+    "智能合约",
+    "小组编程",
+    "测验"
+  ],
+  "source_ids": [
+    "dtti_semb_three_courses",
+    "is_semb_blockchain_analytics"
+  ],
+  "last_updated": "2026-12-23"
+}

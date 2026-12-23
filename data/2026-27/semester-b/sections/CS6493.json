@@ -1,0 +1,128 @@
+[
+  {
+    "crn": "15350",
+    "section": "C01",
+    "credits": 3,
+    "web": "Y",
+    "available": "205",
+    "capacity": "208",
+    "waitlist_available": "N",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "W",
+    "time": "11:00 - 12:50",
+    "building": "YEUNG",
+    "room": "LT-2",
+    "instructor": "SONG Linqi, LI Jie",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  },
+  {
+    "crn": "12005",
+    "section": "C61",
+    "credits": 3,
+    "web": "Y",
+    "available": "181",
+    "capacity": "182",
+    "waitlist_available": "54",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "W",
+    "time": "19:00 - 20:50",
+    "building": "LI",
+    "room": "3505",
+    "instructor": "SONG Linqi, LI Jie",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  },
+  {
+    "crn": "14004",
+    "section": "T01",
+    "credits": 0,
+    "web": "Y",
+    "available": "101",
+    "capacity": "104",
+    "waitlist_available": "14",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "W",
+    "time": "13:00 - 13:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "SONG Linqi, LI Jie",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  },
+  {
+    "crn": "15355",
+    "section": "T02",
+    "credits": 0,
+    "web": "Y",
+    "available": "104",
+    "capacity": "104",
+    "waitlist_available": "N",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "W",
+    "time": "17:00 - 17:50",
+    "building": "YEUNG",
+    "room": "B7701",
+    "instructor": "SONG Linqi, LI Jie",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  },
+  {
+    "crn": "12050",
+    "section": "T61",
+    "credits": 0,
+    "web": "Y",
+    "available": "101",
+    "capacity": "102",
+    "waitlist_available": "20",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "W",
+    "time": "21:00 - 21:50",
+    "building": "LI",
+    "room": "G600",
+    "instructor": "SONG Linqi",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  },
+  {
+    "crn": "12942",
+    "section": "T62",
+    "credits": 0,
+    "web": "Y",
+    "available": "80",
+    "capacity": "80",
+    "waitlist_available": "20",
+    "campus": "Main Campus",
+    "level": "P R",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "W",
+    "time": "21:00 - 21:50",
+    "building": "LI",
+    "room": "4412",
+    "instructor": "LI Jie",
+    "medium": "English",
+    "notes": [
+      "only for Programme: CS3/C, CS3/M, CS3/P, MSAI, MSCS2, MSCS3, MSEC4"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "crn": "11078",
+    "section": "CP3",
+    "credits": 3,
+    "web": "Y",
+    "available": "15",
+    "capacity": "15",
+    "waitlist_available": "1",
+    "campus": "Main Campus",
+    "level": "P",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "M",
+    "time": "19:00 - 21:50",
+    "building": "YEUNG",
+    "room": "LT-4",
+    "instructor": "YAU Hon Keung",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSEC4"
+    ]
+  }
+]

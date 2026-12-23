@@ -1,0 +1,23 @@
+[
+  {
+    "crn": "15614",
+    "section": "D61",
+    "credits": 3,
+    "web": "N",
+    "available": "4",
+    "capacity": "20",
+    "waitlist_available": "N",
+    "campus": "Main Campus",
+    "level": "P",
+    "date": "11/01/2027 - 17/04/2027",
+    "day": "",
+    "time": "",
+    "building": "",
+    "room": "",
+    "instructor": "MA Kede",
+    "medium": "English",
+    "notes": [
+      "only for Programme: MSCS3, MSEC4"
+    ]
+  }
+]
